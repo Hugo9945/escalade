@@ -17593,9 +17593,7 @@
     "orientation": "",
     "duree": "1/2 journée",
     "ambiance": "Granite rugueux des Alabama Hills ; escalade de face.",
-    "statut": "a_etudier",
-    "statut_suggere": "engagee",
-    "raison_suggestion": "5.7 équipé mais L2 jugée run-out par un grimpeur (chute râpeuse possible) ; avis partagés.",
+    "statut": "engagee",
     "equipement": "equipee",
     "cote_equipement": "",
     "projet": "Road trip USA",
@@ -17632,12 +17630,13 @@
     "sources": [
       "Mountain Project, voie 106810685 (https://www.mountainproject.com/route/106810685/eye-for-an-eye), consultée le 18/12/2026",
       "Commentaires Mountain Project (jusqu'au 23/10/2024)"
-    ]
+    ],
+    "envie": 1
   },
   {
     "massif": "Nevada (États-Unis)",
     "projet": "Road trip USA",
-    "statut": "a_etudier",
+    "statut": "engagee",
     "notes": "",
     "images": [],
     "parkings": [],
@@ -17707,8 +17706,6 @@
     "nb_longueurs": "4",
     "duree": "1 jour",
     "ambiance": "Grès de Red Rocks : double fissure puis fissure unique, dièdre sombre, dalle ; un peu de rocher douteux en L2.",
-    "statut_suggere": "engagee",
-    "raison_suggestion": "5.7 dans le niveau, mais la L3 est une dalle facile peu protégée avec un itinéraire à trouver.",
     "equipement": "trad",
     "cote_equipement": "P3",
     "approche": "Comme pour Solar Slab Gully : depuis le parking d'Oak Creek Canyon, suivre le sentier évident (45 min à 1 h) jusqu'au grand couloir à droite. Johnny Vegas part juste à gauche de Solar Slab Gully (face à la paroi), derrière un bloc perché sur un petit piédestal.",
@@ -17718,12 +17715,13 @@
       "Mountain Project, voie 105732251 (https://www.mountainproject.com/route/105732251/johnny-vegas), consultée le 18/12/2026",
       "Commentaires Mountain Project (jusqu'au 13/10/2025)",
       "Camptocamp, itinéraire 614981 (combinaison Johnny Vegas + Solar Slab) et sortie 616573, consultés le 18/12/2026"
-    ]
+    ],
+    "envie": 2
   },
   {
     "massif": "Nevada (États-Unis)",
     "projet": "Road trip USA",
-    "statut": "a_etudier",
+    "statut": "faisable",
     "notes": "",
     "images": [],
     "parkings": [],
@@ -17780,8 +17778,6 @@
     "nb_longueurs": "2",
     "duree": "1/2 journée",
     "ambiance": "Grès : dalle blanche en L1, rocher rouge ondulé en L2 ; belle vue.",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "Voie sportive en 5.7 très équipée, deux bons relais : bonne première grande voie à Red Rocks.",
     "equipement": "equipee",
     "cote_equipement": "P1",
     "approche": "À env. 150 m du parking de Sandstone Quarry ; la L1 est cachée par l'aileron rocheux qui forme la paroi E du Front Corridor. Du bord du parking côté route panoramique, traverser les buissons jusqu'à l'aileron, repérer un couloir buissonneux avec un bloc carré à l'entrée, et prendre le couloir SUIVANT jusqu'à une très courte désescalade, puis rejoindre la voie.",
@@ -17791,12 +17787,13 @@
       "Mountain Project, voie 106070440 (https://www.mountainproject.com/route/106070440/mans-best-friend), consultée le 18/12/2026",
       "Commentaires Mountain Project (jusqu'au 16/06/2026)",
       "Camptocamp, itinéraire 1168250 et sortie 1168251, consultés le 18/12/2026"
-    ]
+    ],
+    "envie": 2
   },
   {
     "massif": "Nevada (États-Unis)",
     "projet": "Road trip USA",
-    "statut": "a_etudier",
+    "statut": "faisable",
     "notes": "",
     "images": [],
     "parkings": [],
@@ -17868,8 +17865,6 @@
     "nb_longueurs": "5",
     "duree": "1/2 journée",
     "ambiance": "Grès : couloir, cheminées (une cheminée verticale large souvent mouillée), zone polie par l'eau ; relais variés possibles.",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "Facile (5.1 à 5.4) avec des relais en place, mais cheminées parfois jugées sous-cotées.",
     "equipement": "trad",
     "cote_equipement": "",
     "approche": "Depuis le parking d'Oak Creek Canyon, suivre le sentier évident 45 min à 1 h jusqu'à un énorme couloir à droite.",
@@ -17878,12 +17873,13 @@
     "sources": [
       "Mountain Project, voie 105732227 (https://www.mountainproject.com/route/105732227/solar-slab-gully), consultée le 18/12/2026",
       "Commentaires Mountain Project (jusqu'au 25/11/2026)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "massif": "Nevada (États-Unis)",
     "projet": "Road trip USA",
-    "statut": "a_etudier",
+    "statut": "engagee",
     "notes": "",
     "images": [],
     "parkings": [
@@ -17947,8 +17943,6 @@
     "nb_longueurs": "2",
     "duree": "1/2 journée",
     "ambiance": "Grès : fissure couchée sur face bien prisue, puis cheminée large en tranchée type canyon.",
-    "statut_suggere": "engagee",
-    "raison_suggestion": "Facile (5.3) mais la L2 était décrite peu protégeable avec un relais final délicat ; son équipement récent reste à vérifier.",
     "equipement": "trad",
     "cote_equipement": "P3+",
     "approche": "Depuis le parking de Red Springs (Calico Basin), env. 10 min : accès par le secteur de couenne The Slab, puis longer la paroi vers la droite (C2C). Repérer la fente qui coupe le Tuna & Chips Wall ; la voie part derrière un gros bloc au bas de la fente, dans une fissure couchée. Waterstreak monte à droite sur le relief poli.",
@@ -17958,12 +17952,13 @@
       "Mountain Project, voie 105732620 (https://www.mountainproject.com/route/105732620/chips-and-salsa), consultée le 18/12/2026",
       "Commentaires Mountain Project (jusqu'au 30/11/2026)",
       "Camptocamp, itinéraire 1163686, sortie 1163687 et point d'accès 1077817, consultés le 18/12/2026"
-    ]
+    ],
+    "envie": 1
   },
   {
     "massif": "Nevada (États-Unis)",
     "projet": "Road trip USA",
-    "statut": "a_etudier",
+    "statut": "faisable",
     "notes": "",
     "images": [],
     "parkings": [],
@@ -18021,8 +18016,6 @@
     "nb_longueurs": "2",
     "duree": "1/2 journée",
     "ambiance": "Grès : dièdre prisu avec gros bacs et petit toit, puis fissure à coincements qui se couche.",
-    "statut_suggere": "engagee",
-    "raison_suggestion": "Bien protégeable dans la fissure, mais fin de L2 peu protégée et C2C la cote 5b.",
     "equipement": "trad",
     "cote_equipement": "",
     "approche": "Au bord gauche du Riding Hood Wall (Red Spring, Calico Basin), départ dans la fissure raide entourée de gros bacs ; Big Bad Wolf part env. 10 m à gauche.",
@@ -18032,12 +18025,13 @@
       "Mountain Project, voie 105732266 (https://www.mountainproject.com/route/105732266/physical-graffiti), consultée le 18/12/2026",
       "Commentaires Mountain Project (jusqu'au 12/11/2026)",
       "Camptocamp, itinéraire 1162764 et sortie 1162765, consultés le 18/12/2026"
-    ]
+    ],
+    "envie": 2
   },
   {
     "massif": "Nevada (États-Unis)",
     "projet": "Road trip USA",
-    "statut": "a_etudier",
+    "statut": "faisable",
     "notes": "",
     "images": [],
     "parkings": [],
@@ -18073,8 +18067,6 @@
     "nb_longueurs": "2",
     "duree": "1/2 journée",
     "ambiance": "Grès : fissures sur face peu raide.",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "5.4 en fissures bien protégeables, courte, relais en place.",
     "equipement": "trad",
     "cote_equipement": "",
     "approche": "Moderate Mecca (Red Spring, Calico Basin). Départ à droite de la dalle de Fleet Street, à gauche du dièdre-couloir ; des fissures remontent la face couchée (MP).",
@@ -18084,12 +18076,13 @@
       "Mountain Project, voie 105733046 (https://www.mountainproject.com/route/105733046/abbey-road), consultée le 18/12/2026",
       "Commentaires Mountain Project (jusqu'au 26/03/2026)",
       "Parking de Red Springs : point d'accès Camptocamp 1077817, consulté le 18/12/2026"
-    ]
+    ],
+    "envie": 2
   },
   {
     "massif": "Nevada (États-Unis)",
     "projet": "Road trip USA",
-    "statut": "a_etudier",
+    "statut": "bientot",
     "notes": "",
     "images": [],
     "parkings": [],
@@ -18125,8 +18118,6 @@
     "nb_longueurs": "7",
     "duree": "1 jour",
     "ambiance": "Grès : cheminées, petit toit, fissures à mains et à doigts sur rocher noir, dalle zébrée, section de III au milieu.",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "5.7 bien protégeable, mais longue journée avec un retour à pied par Juniper Canyon.",
     "equipement": "trad",
     "cote_equipement": "",
     "approche": "Juniper Canyon. Départ dans une petite grotte avec un arbre env. 5 m au-dessus, en sortie du couloir buissonneux bien visible (MP).",
@@ -18135,12 +18126,13 @@
     "sources": [
       "Mountain Project, voie 105732365 (https://www.mountainproject.com/route/105732365/myster-z), consultée le 18/12/2026",
       "Commentaires Mountain Project (jusqu'au 19/01/2026)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "massif": "Nevada (États-Unis)",
     "projet": "Road trip USA",
-    "statut": "a_etudier",
+    "statut": "bientot",
     "notes": "",
     "images": [],
     "parkings": [],
@@ -18242,8 +18234,6 @@
     "nb_longueurs": "9 (plus 4 à 5 pour l'accès)",
     "duree": "1 jour",
     "ambiance": "Grès : dalle dorée bien prisue, fissures à mains, cheminées, dièdres patinés noirs.",
-    "statut_suggere": "bientot",
-    "raison_suggestion": "Cotation abordable, mais très longue journée (12 à 14 longueurs, nombreux rappels) avec des dalles peu protégées.",
     "equipement": "trad",
     "cote_equipement": "P3",
     "approche": "Depuis le parking d'Oak Creek Canyon, sentier évident 45 min à 1 h jusqu'au couloir de Solar Slab Gully à droite. Rejoindre la terrasse (150 m) par Johnny Vegas (5.7, 3-4 longueurs), Solar Slab Gully (5.3, 5 longueurs) ou une autre voie du gradin inférieur.",
@@ -18254,12 +18244,13 @@
       "Commentaires Mountain Project (jusqu'au 03/11/2026)",
       "Camptocamp, itinéraire 614981 (combinaison Johnny Vegas + Solar Slab) et sortie 616573, consultés le 18/12/2026",
       "Livre cité par MP (non consulté) : Red Rock Odyssey"
-    ]
+    ],
+    "envie": 2
   },
   {
     "massif": "Nevada (États-Unis)",
     "projet": "Road trip USA",
-    "statut": "a_etudier",
+    "statut": "engagee",
     "notes": "",
     "images": [],
     "parkings": [],
@@ -18310,8 +18301,6 @@
     "nb_longueurs": "2",
     "duree": "1/2 journée",
     "ambiance": "Grès : face, courte fissure au départ, goujons.",
-    "statut_suggere": "engagee",
-    "raison_suggestion": "5.7 dans le niveau, mais peu de goujons sur de longues longueurs.",
     "equipement": "trad",
     "cote_equipement": "",
     "approche": "Avant d'entrer dans le Black Corridor, prendre à droite le canyon et le remonter env. 180 m. Env. 45 m avant le haut du canyon, regarder en haut à gauche une face de 90 m ; monter à sa base et repérer une fissure de 5-6 m en ascendant à droite : départ juste en dessous (MP).",
@@ -18320,12 +18309,13 @@
     "sources": [
       "Mountain Project, voie 105851602 (https://www.mountainproject.com/route/105851602/retirement-plan), consultée le 18/12/2026",
       "Commentaires Mountain Project (jusqu'au 28/12/2016)"
-    ]
+    ],
+    "envie": 1
   },
   {
     "massif": "Nevada (États-Unis)",
     "projet": "Road trip USA",
-    "statut": "a_etudier",
+    "statut": "materiel",
     "notes": "",
     "images": [],
     "parkings": [],
@@ -18388,8 +18378,6 @@
     "nb_longueurs": "5 (MP ; la description va jusqu'à L7)",
     "duree": "1 jour",
     "ambiance": "Grès : face, fissures, toit en vague, rocher patiné brun ; arêtes et contreforts dans le haut ; prises parfois friables.",
-    "statut_suggere": "materiel",
-    "raison_suggestion": "5.6 abordable, mais MP demande un rack jusqu'à 4\" (friend #4 qu'on n'a pas) et tout est à protéger soi-même.",
     "equipement": "trad",
     "cote_equipement": "",
     "approche": "Juste à gauche du couloir de Hotflash, sur un éperon bordé à gauche par un couloir buissonneux (First Creek Slabs, MP).",
@@ -18398,12 +18386,13 @@
     "sources": [
       "Mountain Project, voie 106121316 (https://www.mountainproject.com/route/106121316/romanian-rib-left-side), consultée le 18/12/2026",
       "Commentaires Mountain Project (jusqu'au 21/10/2016)"
-    ]
+    ],
+    "envie": 1
   },
   {
     "massif": "Nevada (États-Unis)",
     "projet": "Road trip USA",
-    "statut": "a_etudier",
+    "statut": "materiel",
     "notes": "",
     "images": [],
     "parkings": [],
@@ -18474,8 +18463,6 @@
     "nb_longueurs": "6",
     "duree": "1 jour",
     "ambiance": "Grès de bonne qualité, ambiance « alpine » dans un cadre grandiose (MP).",
-    "statut_suggere": "materiel",
-    "raison_suggestion": "Niveau abordable, mais rack jusqu'au friend #4 (absent), longue approche et itinéraire difficile à suivre.",
     "equipement": "trad",
     "cote_equipement": "",
     "approche": "Juniper Canyon, Brownstone Wall : départ env. 60 m à droite d'Armatron (MP). Longue approche selon un retour.",
@@ -18484,12 +18471,13 @@
     "sources": [
       "Mountain Project, voie 106409783 (https://www.mountainproject.com/route/106409783/birthday-cake), consultée le 18/12/2026",
       "Commentaires Mountain Project (jusqu'au 05/12/2025)"
-    ]
+    ],
+    "envie": 1
   },
   {
     "massif": "Nevada (États-Unis)",
     "projet": "Road trip USA",
-    "statut": "a_etudier",
+    "statut": "faisable",
     "notes": "",
     "images": [],
     "parkings": [],
@@ -18524,8 +18512,6 @@
     "nb_longueurs": "2",
     "duree": "1/2 journée",
     "ambiance": "Grès : départ physique, rétablissement sur une vire, puis dalle.",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "Voie équipée et courte ; le premier pas (≈ 5c) reste dans votre niveau en couenne.",
     "equipement": "equipee",
     "cote_equipement": "",
     "approche": "Voie la plus à droite du J Wall (MP).",
@@ -18534,12 +18520,13 @@
     "sources": [
       "Mountain Project, voie 118289797 (https://www.mountainproject.com/route/118289797/alas-poor-yorick), consultée le 18/12/2026",
       "Commentaires Mountain Project (jusqu'au 28/03/2024)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "massif": "Nevada (États-Unis)",
     "projet": "Road trip USA",
-    "statut": "a_etudier",
+    "statut": "faisable",
     "notes": "",
     "images": [],
     "parkings": [],
@@ -18589,8 +18576,6 @@
     "nb_longueurs": "2",
     "duree": "1/2 journée",
     "ambiance": "Dalle : adhérence et dykes (MP ; type de rocher non précisé).",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "Voie équipée en 5.7, courte, 2 rappels.",
     "equipement": "equipee",
     "cote_equipement": "",
     "approche": "Côté gauche de la Ramp, Lone Mountain (MP, pas d'autre détail).",
@@ -18599,12 +18584,13 @@
     "sources": [
       "Mountain Project, voie 110326466 (https://www.mountainproject.com/route/110326466/matinee), consultée le 18/12/2026",
       "Commentaires Mountain Project (jusqu'au 13/09/2020)"
-    ]
+    ],
+    "envie": 1
   },
   {
     "massif": "Nevada (États-Unis)",
     "projet": "Road trip USA",
-    "statut": "a_etudier",
+    "statut": "faisable",
     "notes": "",
     "images": [],
     "parkings": [],
@@ -18668,8 +18654,6 @@
     "nb_longueurs": "3 (+ une courte L4)",
     "duree": "1/2 journée",
     "ambiance": "Grès : patine verticale à bacs, dalle typique de Red Rocks, mur raide à grosses prises.",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "Voie bien équipée (8 goujons par longueur), 5c max : dans votre niveau en couenne.",
     "equipement": "equipee",
     "cote_equipement": "",
     "approche": "Riding Hood Wall (Red Spring), env. 10 m à gauche de Physical Graffiti, goujons noirs. Remonter env. 6 m le couloir qui mène à Riding Hood ; départ sur un rocher plat incliné (il a glissé d'env. 1,5 m lors de fortes pluies en oct. 2015) (MP).",
@@ -18678,12 +18662,13 @@
     "sources": [
       "Mountain Project, voie 107339211 (https://www.mountainproject.com/route/107339211/big-bad-wolf), consultée le 18/12/2026",
       "Commentaires Mountain Project (jusqu'au 07/10/2026)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "massif": "Nevada (États-Unis)",
     "projet": "Road trip USA",
-    "statut": "a_etudier",
+    "statut": "materiel",
     "notes": "",
     "images": [],
     "parkings": [],
@@ -18744,8 +18729,6 @@
     "nb_longueurs": "4 (+ 2 longueurs d'approche en IV)",
     "duree": "",
     "ambiance": "Grès : dièdre orienté à droite, dalle sombre très prisue, alcôve buissonneuse, fissure.",
-    "statut_suggere": "materiel",
-    "raison_suggestion": "Niveau abordable, mais MP demande des friends jusqu'au 4\" (#4 absent) dès la L1, avec un itinéraire complexe.",
     "equipement": "trad",
     "cote_equipement": "",
     "approche": "Willow Spring. Départ au pied de la paroi dans l'alcôve sous Soylent Green Jeans. Deux longueurs d'approche en IV (25 m jusqu'à une vire avec un grand pin, puis 15 m dans le dièdre facile en haut à gauche), en général faites sans corde (MP).",
@@ -18753,12 +18736,13 @@
     "materiel": "« Standard rack », friends jusqu'au 4\" (MP). Manque : friend #4. Corde double 60 m utile pour le rappel de la dalle.",
     "sources": [
       "Mountain Project, voie 105974145 (https://www.mountainproject.com/route/105974145/cu-on-top), consultée le 18/12/2026"
-    ]
+    ],
+    "envie": 1
   },
   {
     "massif": "Nevada (États-Unis)",
     "projet": "Road trip USA",
-    "statut": "a_etudier",
+    "statut": "faisable",
     "notes": "",
     "images": [],
     "parkings": [],
@@ -18816,8 +18800,6 @@
     "nb_longueurs": "3",
     "duree": "1/2 journée",
     "ambiance": "Face O raide, voie d'esprit montagne (« Alpine » sur MP), goujons inox scellés ; rocher non précisé.",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "5.6 bien équipée en goujons inox ; seul souci, le secteur isolé à 2400 m.",
     "equipement": "equipee",
     "cote_equipement": "",
     "approche": "De Winnemucca, prendre Malarkey Avenue vers le N et suivre les panneaux env. 65 km (40 miles) jusqu'à Paradise Valley et Hinkey Summit (2390 m, 7850 ft), dernières épingles sur bonne piste. Le rocher est tout près du col (vieux local du 4H abandonné, toilettes en mauvais état). Départ au point haut du pied de la paroi, loin en dessous et à droite de l'arche : quelques goujons traversent la dalle vers la droite (MP).",
@@ -18826,12 +18808,13 @@
     "sources": [
       "Mountain Project, voie 117236861 (https://www.mountainproject.com/route/117236861/solid-silver), consultée le 18/12/2026",
       "Commentaires Mountain Project (jusqu'au 03/06/2021)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "massif": "Nevada (États-Unis)",
     "projet": "Road trip USA",
-    "statut": "a_etudier",
+    "statut": "faisable",
     "notes": "",
     "images": [],
     "parkings": [],
@@ -18903,8 +18886,6 @@
     "nb_longueurs": "4",
     "duree": "1 jour",
     "ambiance": "Grès : fissure raide prisue, terrasses boisées, faces à huecos, arête exposée, beaucoup de « têtes de chat ».",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "5.6 régulier et bien protégeable avec notre rack ; seulement la L4 un peu moins protégée et des rappels où la corde se coince.",
     "equipement": "trad",
     "cote_equipement": "P3",
     "approche": "Comme pour Crimson Chrysalis (parking d'Oak Creek ou de Pine Creek), mais avant le couloir qui sépare le canyon à droite, prendre un sentier vers le pied du contrefort ; nombreuses sentes, choisir la bonne. Départ au pied de la face dans une fissure évidente (MP). C2C 2019 : depuis le parking de Mescalito (Pine Creek), tourner à gauche au panneau « Oak Creek Canyon ». Env. 1 h 10 (MP 10/2025).",
@@ -18914,12 +18895,13 @@
       "Mountain Project, voie 105732377 (https://www.mountainproject.com/route/105732377/geronimo), consultée le 18/12/2026",
       "Commentaires Mountain Project (jusqu'au 01/03/2026)",
       "Camptocamp, itinéraire 1168244 et sorties 1749316, 1168245, consultés le 18/12/2026"
-    ]
+    ],
+    "envie": 3
   },
   {
     "massif": "Nevada (États-Unis)",
     "projet": "Road trip USA",
-    "statut": "a_etudier",
+    "statut": "bientot",
     "notes": "",
     "images": [],
     "parkings": [
@@ -19006,8 +18988,6 @@
     "nb_longueurs": "6",
     "duree": "1 jour",
     "ambiance": "Grès : fissures diagonales, dièdre, faces noires patinées, dalle compacte de sortie ; face S très chaude au soleil.",
-    "statut_suggere": "engagee",
-    "raison_suggestion": "5.6 bien protégeable, sauf la dalle de sortie de L6 décrite comme exposée (5.5 R).",
     "equipement": "trad",
     "cote_equipement": "P3",
     "approche": "Du parking de Pine Creek, sentier qui remonte Pine Creek jusqu'à la jonction des deux bras au pied de Mescalito ; prendre le bras gauche (S), suivre une sente rive N le long d'un contrefort, puis à droite dans un large couloir buissonneux jusqu'au pied de la voie (MP). Env. 30 min (C2C). L1 face SO, à l'ombre tôt le matin, invisible du parking.",
@@ -19018,12 +18998,13 @@
       "Commentaires Mountain Project (jusqu'au 05/11/2026)",
       "Camptocamp, itinéraire 275346, sorties 1165079, 704538, 474357 et point d'accès 595714, consultés le 18/12/2026",
       "Livre cité par MP (non consulté) : Red Rock Odyssey"
-    ]
+    ],
+    "envie": 1
   },
   {
     "massif": "Nevada (États-Unis)",
     "projet": "Road trip USA",
-    "statut": "a_etudier",
+    "statut": "bientot",
     "notes": "",
     "images": [],
     "parkings": [],
@@ -19076,8 +19057,6 @@
     "nb_longueurs": "2",
     "duree": "1/2 journée",
     "ambiance": "Grès sur paroi ensoleillée ; quelques prises encore douteuses (2018).",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "Voie sportive en 5b très équipée (un point tous les 1,5 m en L1), dans votre niveau en couenne.",
     "equipement": "equipee",
     "cote_equipement": "",
     "approche": "Great Red Book Wall, env. 90 m à droite du Great Red Book, env. 12 m à gauche de Subject Verb Agreement. Passer par une vire sous la face et descendre dans une rigole de 2,5 m de profondeur entre la vire et la paroi ; la voie est env. 6 m à gauche d'un endroit où on y descend facilement (MP).",
@@ -19086,12 +19065,13 @@
     "sources": [
       "Mountain Project, voie 105823943 (https://www.mountainproject.com/route/105823943/dangling-participles), consultée le 18/12/2026",
       "Commentaires Mountain Project (jusqu'au 16/04/2018)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "massif": "Nevada (États-Unis)",
     "projet": "Road trip USA",
-    "statut": "a_etudier",
+    "statut": "faisable",
     "notes": "",
     "images": [],
     "parkings": [],
@@ -19165,8 +19145,6 @@
     "nb_longueurs": "7 (description Handren) ou 8 (variante)",
     "duree": "1 jour",
     "ambiance": "Grès : fissures, vague brune, faces patinées, arête ; quelques blocs instables en L7, nubbins fragiles dans la variante.",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "Facile (5.3 à 5.5) et bien protégeable, mais longue : prévoir une grande journée.",
     "equipement": "trad",
     "cote_equipement": "",
     "approche": "Dernière nervure à droite des First Creek Slabs ; si on arrive à l'Echove, on est allé trop loin (MP).",
@@ -19175,12 +19153,13 @@
     "sources": [
       "Mountain Project, voie 109982808 (https://www.mountainproject.com/route/109982808/romanian-rib), consultée le 18/12/2026",
       "Guide cité par MP (non consulté) : Jerry Handren, Red Rocks (2007)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "massif": "Nevada (États-Unis)",
     "projet": "Road trip USA",
-    "statut": "a_etudier",
+    "statut": "engagee",
     "notes": "",
     "images": [],
     "parkings": [],
@@ -19243,8 +19222,6 @@
     "nb_longueurs": "6",
     "duree": "",
     "ambiance": "Grès : mur inférieur peu intéressant, grand dièdre prisu dans le mur supérieur, passage en fissure évasée ; rocher « croustillant » selon un retour.",
-    "statut_suggere": "engagee",
-    "raison_suggestion": "5.6 dans le niveau, mais rien en place, rocher friable et descente à improviser.",
     "equipement": "trad",
     "cote_equipement": "",
     "approche": "Face au secteur Mudterm, la voie est sur la grande formation quelques centaines de mètres en arrière et à droite (MP).",
@@ -19253,7 +19230,8 @@
     "sources": [
       "Mountain Project, voie 110536840 (https://www.mountainproject.com/route/110536840/buckets-of-blood), consultée le 18/12/2026",
       "Commentaires Mountain Project (jusqu'au 26/05/2020)"
-    ]
+    ],
+    "envie": 1
   },
   {
     "id": "hellgate-cliffs-hellgate-highway",
@@ -19280,9 +19258,7 @@
     "ambiance": "Rocher globalement bon d'après MP (avec « les défauts habituels du secteur »), dalle plus marquée et un peu sale en L4 ; escalade sur trous (« pockets ») en L3.",
     "equipement": "equipee",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "bientot",
-    "raison_suggestion": "5.8 (≈ 5b) dit « pas donné » avec un pas possible en 5.9, et des chutes de pierres signalées : à garder pour plus tard.",
+    "statut": "bientot",
     "projet": "Road trip USA",
     "approche": "MP renvoie simplement à la photo du topo papier pour trouver le départ (secteur Main Hellgate, en haut de Little Cottonwood Canyon). Pas d'autre détail d'approche sur la page.",
     "descente": "4 rappels avec une corde de 60 m ; une 70 m donne un peu de marge (MP). Relais du sommet commun avec Walking with Giants.",
@@ -19334,7 +19310,8 @@
       "Commentaires Mountain Project (jusqu'au 02/10/2026)",
       "Première ascension : Nikki Smith, Jake Hirschi, 2015 (MP)",
       "Pas trouvée sur Camptocamp (recherche du 18/12/2026)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "salt-lake-slips-italian-arete",
@@ -19361,9 +19338,7 @@
     "ambiance": "Escalade d'arête, équipée (rocher non précisé sur MP).",
     "equipement": "equipee",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "engagee",
-    "raison_suggestion": "Cotation dans le niveau mais dite sous-cotée avec un passage un peu espacé, déconseillé aux leaders débutants par un retour.",
+    "statut": "engagee",
     "projet": "Road trip USA",
     "approche": "Pas de description d'approche sur la page MP (secteur Salt Lake Slips, Big Cottonwood Canyon) : à voir dans un topo ou sur place.",
     "descente": "Non détaillée sur MP : redescendre en rappel depuis les relais (relais chaînés en haut, voir RETEX sur leur état).",
@@ -19403,7 +19378,8 @@
       "Commentaires Mountain Project (jusqu'au 09/06/2026)",
       "Première ascension : Tony Calderone, 1992 (MP)",
       "Pas trouvée sur Camptocamp (recherche du 18/12/2026)"
-    ]
+    ],
+    "envie": 1
   },
   {
     "id": "south-six-shooter-peak-south-face",
@@ -19435,9 +19411,7 @@
     "ambiance": "Grès du désert : cheminée, fissures, vires, rétablissement final ; rocher parfois creux ou instable au début (MP).",
     "equipement": "trad",
     "cote_equipement": "P3",
-    "statut": "a_etudier",
-    "statut_suggere": "bientot",
-    "raison_suggestion": "C2C la cote 5c+ max (au-dessus de notre 5b en grande voie) avec un rétablissement exposé sous le goujon final et un passage d'artif C0.",
+    "statut": "bientot",
     "projet": "Road trip USA",
     "approche": "De Moab, route 191 vers le S puis route 211 vers Newspaper Rock/Canyonlands ; 15,5 miles après Newspaper Rock, piste à gauche vers les tours de Six-shooter (la S est la plus éloignée) : piste sableuse et défoncée, SUV haut ou 4x4 indispensable (C2C). Sentier cairné jusqu'au plateau au pied de la tour, puis pente raide de terre et d'éboulis jusqu'à l'attaque, à gauche de la face S. Env. 20 min à 1 h selon les retours.",
     "descente": "Rappel court depuis le sommet jusqu'au haut de L2, puis rappel jusqu'au sol (corde double selon MP ; un retour de 10/2026 parle d'un rappel de 35 m depuis un relais équipé de goujons). C2C : 1 rappel de 50 m ou 2 de 30 m, puis le sentier de montée.",
@@ -19487,7 +19461,8 @@
       "Camptocamp, itinéraire 383619 (Face S - voie normale), consulté le 18/12/2026",
       "Sorties Camptocamp 1158735 (30/10/2019), 1110561 (24/04/2019), 383622 (28/10/2012)",
       "Première ascension : Bill Roos, Burnham Ardnt, Denver Collins, septembre 1969 (MP, C2C)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "mount-olympus-west-slabs",
@@ -19514,9 +19489,7 @@
     "ambiance": "Grande dalle de quartzite claire, prises franches, dièdres et arbres servant de relais ; escalade souvent facile et aventureuse, itinéraire libre.",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "engagee",
-    "raison_suggestion": "Cotation facile mais longue dalle peu protégeable par endroits (protection espacée), avec un couloir parfois enneigé à l'approche et une descente longue.",
+    "statut": "engagee",
     "projet": "Road trip USA",
     "approche": "Wasatch Blvd jusqu'à 4280 S / Oakview Dr., à droite Jupiter Dr., à gauche Adonis Dr., à droite Thousand Oaks Dr. jusqu'au bout (rond-point avec barrière), puis escaliers en bois. Rester sur le sentier dans les deux lacets (ne pas aller tout droit au 2e) ; le sentier se perd dans un ravin rocheux à suivre jusqu'au pied des dalles. 45 min à 1 h. En début de saison, le couloir d'approche peut être enneigé : piolet (voire crampons) utile selon MP.",
     "descente": "Le topo Ruckman décrit une descente propre à la voie (non détaillée sur MP). L'auteur de la page a suivi l'arête vers le sommet N, puis une traversée difficile vers le vallon entre les deux sommets, une courte montée raide (difficile si enneigée) au vrai sommet et le sentier de randonnée : prévoir deux voitures (départs de sentier à env. 5 km l'un de l'autre).",
@@ -19590,7 +19563,8 @@
       "Première ascension : inconnue (MP)",
       "Pas trouvée sur Camptocamp (recherche du 18/12/2026)",
       "Coordonnées laissées vides : le point GPS de la page MP (40.5715, -111.75264) semble erroné (il tombe sur la Gate Buttress de Little Cottonwood Canyon, pas sur le Mount Olympus)"
-    ]
+    ],
+    "envie": 3
   },
   {
     "id": "moon-rock-african-gypsy",
@@ -19617,9 +19591,7 @@
     "ambiance": "Dalle et rétablissements sur vires ; prises parfois friables (retours) ; sommet avec une vasque.",
     "equipement": "equipee",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "engagee",
-    "raison_suggestion": "Dans le niveau mais points espacés (équipée du bas), prises friables et plaquette rouillée signalée en 2024.",
+    "statut": "engagee",
     "projet": "Road trip USA",
     "approche": "Face N de la formation, juste à gauche du grand dièdre. Se garer au pied et remonter la dalle en grimpant facilement jusqu'au départ de L1 ; MP conseille d'assurer 3 à 5 m sous le premier point.",
     "descente": "3 rappels dans la voie ; faire des nœuds en bout de corde pour le dernier, l'approche en dessous étant raide (MP). Attention aux petits morceaux de rocher qui tombent en tirant la corde.",
@@ -19666,7 +19638,8 @@
       "Commentaires Mountain Project (jusqu'au 18/06/2024)",
       "Première ascension : inconnue (MP)",
       "Pas trouvée sur Camptocamp (recherche du 18/12/2026)"
-    ]
+    ],
+    "envie": 1
   },
   {
     "id": "heart-rock-tachycardia",
@@ -19698,9 +19671,7 @@
     "ambiance": "Conglomérat à gros galets (escalade sur « cobbles ») de Maple Canyon ; vertical ou moins raide sauf le crux ; très gazeux en L3.",
     "equipement": "equipee",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "5.7 (≈ 5a) bien équipé (un retour C2C le dit même serré) ; seule la descente en rappels demande de l'attention.",
+    "statut": "faisable",
     "projet": "Road trip USA",
     "approche": "Suivre l'approche du secteur Heart Rock Area décrite sur MP (page du secteur, non recopiée ici). Départ au pied (la « pointe ») de Heart Rock.",
     "descente": "Ne pas redescendre par la voie (cordes coincées, cause de secours). Du registre au sommet, dos à la voie : relais neufs (chaînes, goujons 1/2\" + un 3e) à env. 9 m à gauche (N), de l'autre côté d'une fissure à enjamber. R1 25 m en restant près de la fissure/couloir à gauche jusqu'au relais à gauche d'une bande de grès blanc. R2 27 m, vite plein vide : le relais suivant est sur la paroi d'en face. R3 25 m jusqu'au fond de l'étroit couloir, puis rampe à gauche jusqu'au sol (MP).",
@@ -19749,7 +19720,8 @@
       "Camptocamp, itinéraire 1159954 (Tachycardia), consulté le 18/12/2026",
       "Sortie Camptocamp 1159955 (05/11/2019)",
       "Première ascension : Matthew Selman, 2012 (MP, C2C)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "snow-canyon-leopard-skin",
@@ -19781,9 +19753,7 @@
     "ambiance": "Grès sableux couvert d'une fine croûte sombre, têtes de chat (« chicken heads ») ; dalle sableuse, fissure de mains en dièdre, traversée gazeuse, longueurs raides mais à bonnes prises.",
     "equipement": "semi",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "engagee",
-    "raison_suggestion": "Cotation dans le niveau mais points espacés à l'ancienne, 9 m sans protection en L2 et traversée risquée pour le second.",
+    "statut": "engagee",
     "projet": "Road trip USA",
     "approche": "Même départ que Gratitude ; le départ d'origine est env. 15 m à droite (MP). La voie se sépare de Gratitude vers 20 m : à gauche Gratitude (points peu visibles), à droite Leopard Skin (fissure sans points). Retour C2C : approche par un couloir bien à gauche, puis traverser à droite (passage avec petite chaîne) sur le 1er étage de la paroi.",
     "descente": "3 rappels avec une 70 m (60 m possible mais déconseillée) : 1) du sommet, rappel dans le couloir au S (avec une 60 m, désescalade facile jusqu'au relais suivant) ; 2) relais plaquettes + chaîne au-dessus de la cheminée (se vacher avant de préparer) ; 3) relais de Stranger than Friction jusqu'au sol (MP).",
@@ -19831,7 +19801,8 @@
       "Camptocamp, itinéraire 1162691 (Leopards Skins), consulté le 18/12/2026",
       "Sortie Camptocamp 1162692 (15/11/2019)",
       "Première ascension : Ron Olevsky (MP, C2C)"
-    ]
+    ],
+    "envie": 1
   },
   {
     "id": "three-finger-canyon-1000-of-fun",
@@ -19858,9 +19829,7 @@
     "ambiance": "Grès : grande rampe de dalle blanche creusée par l'eau, huecos (trous) sur un ressaut raide.",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "engagee",
-    "raison_suggestion": "Cotation facile et relais sur goujons, mais une dalle non protégeable en L5 ; MP cite aussi des friends jusqu'au #4 que nous n'avons pas (à confirmer).",
+    "statut": "engagee",
     "projet": "Road trip USA",
     "approche": "Depuis l'entrée de l'I-70, rouler 6,1 miles jusqu'à une route à droite, la suivre 2 miles (piste 4x4) jusqu'à l'entrée de Three Finger Canyon. 15 min à pied jusqu'à la dalle blanche évidente qui monte en biais à droite dans le rocher brun (MP). Un retour indique qu'en venant du N par la route 24, la piste est juste après la borne 153.",
     "descente": "En rappel par la voie (relais sur goujons), avec deux cordes de 60 m (MP). Variante non confirmée par d'autres cordées : continuer en 5.5 R depuis le dernier relais pour rejoindre le haut de 1200' of More Fun et descendre par le couloir.",
@@ -19918,7 +19887,8 @@
       "Commentaires Mountain Project (jusqu'au 15/04/2025)",
       "Première ascension : Ben Folsom, Mark Owen (solo), décembre 2002 ; description de Paul Ross et Layne Potter (2e ascension, 17/06/2003) (MP)",
       "Pas trouvée sur Camptocamp (recherche du 18/12/2026)"
-    ]
+    ],
+    "envie": 1
   },
   {
     "id": "layer-cake-cosmic-space-dust-lazers",
@@ -19945,9 +19915,7 @@
     "ambiance": "Dalle, réglettes, petits toits et renflements, arêtes exposées ; rocher de qualité variable (moins bon au milieu).",
     "equipement": "equipee",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "bientot",
-    "raison_suggestion": "Les 3 premières longueurs vont jusqu'à 5.8 (≈ 5b) et la dernière est en 5.10 (≈ 6a), au-dessus de notre niveau en grande voie.",
+    "statut": "bientot",
     "projet": "Road trip USA",
     "approche": "Attaque sur la dalle de l'étage supérieur, env. 5 m à droite de Ledgarithm (MP). Pas d'autre détail d'approche sur la page.",
     "descente": "Après L3 : sortie à pied vers le N puis par le ravin. Au sommet : à pied vers le NO vers le col de Trilogy Buttress puis vers l'O (le plus simple) ; bien aller tout à l'O de Trilogy Buttress, sinon on se retrouve au-dessus de barres en prenant le premier ravin (retour 09/2026). Rappel de toute la voie possible avec une 70 m, par Ledgarithm (MP).",
@@ -20031,7 +19999,8 @@
       "Description MP fusionnée (Christian Knight + extension de Jason MT)",
       "Première ascension : Christian Knight et Bret Crapo (MP)",
       "Pas trouvée sur Camptocamp (recherche du 18/12/2026)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "baby-buttress-too-cool-for-school",
@@ -20058,9 +20027,7 @@
     "ambiance": "Désert d'Ibex : dièdre, opposition, goulotte-cheminée, petits pas de face ; fin sur terrain peu raide.",
     "equipement": "equipee",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "5.7 (≈ 5a) bien équipé, relais solides (sauf celui du sommet, à doubler).",
+    "statut": "faisable",
     "projet": "Road trip USA",
     "approche": "Repérer un dièdre facile (3e degré US) juste entre Baby Buttress et Quartermoon Tower : la voie part juste à sa droite (MP).",
     "descente": "Rappels depuis n'importe quel relais ; avec une 60 m : du sommet au haut de L4, puis haut de L2, puis sol (la corde arrive tout juste sur le terrain facile). Ne pas sauter le relais de L4, sinon la corde se coince dans la fissure arrière (MP).",
@@ -20117,7 +20084,8 @@
       "Commentaires Mountain Project (jusqu'au 14/01/2023)",
       "Première ascension : James Garrett et Tim Toula, 11/11/2008 (MP)",
       "Pas trouvée sur Camptocamp (recherche du 18/12/2026)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "maple-canyon-changing-the-stripes",
@@ -20149,9 +20117,7 @@
     "ambiance": "Conglomérat de Maple Canyon (galets), fissure, arête peu raide, face à patine, ressauts verticaux.",
     "equipement": "equipee",
     "cote_equipement": "P1",
-    "statut": "a_etudier",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "Voie facile (≈ 4a/4b) bien équipée, conseillée pour une première grande voie en tête.",
+    "statut": "faisable",
     "projet": "Road trip USA",
     "approche": "Se garer à Anti-Gravity Rock ou près (deux virages sous Box Canyon). Traverser le ruisseau, passer à gauche d'un gros bloc et remonter vers le N le vallon à travers une végétation dense, sans sentier (2009). Près de gros blocs à droite, aller à droite et longer le pied de la falaise ; quand Heart Rock apparaît au-dessus, monter à gauche par un ravin peu marqué jusqu'à une plateforme env. 10 m au-dessus des arbres (MP). Un retour conseille d'aller à Heart Rock puis de tourner franchement à gauche.",
     "descente": "Rappel dans la voie, ou depuis les relais de Bayer plus haut sur l'arête (moins de risque de coincer la corde) ; avec une 70 m, un seul rappel depuis Bayer jusqu'au sol (retour 2023). Une 60 m suffit pour toute la voie (MP).",
@@ -20199,7 +20165,8 @@
       "Camptocamp, itinéraire 1159950 (Changing the stripes), consulté le 18/12/2026",
       "Sortie Camptocamp 1159951 (04/11/2019)",
       "Première ascension : Jason Stevens et Virgil Ash (MP, C2C)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "aries-butte-led-by-sheep",
@@ -20231,9 +20198,7 @@
     "ambiance": "Dalles de grès Navajo blanc, solide mais toujours sableux ; ambiance « planète Mars » selon un retour ; beaucoup de vent possible au sommet.",
     "equipement": "semi",
     "cote_equipement": "P2",
-    "statut": "a_etudier",
-    "statut_suggere": "engagee",
-    "raison_suggestion": "Cotation dans le niveau mais points espacés sur dalle sableuse (4 à 5 points sur 50 m) et approche exposée.",
+    "statut": "engagee",
     "projet": "Road trip USA",
     "approche": "Par la Zion-Mount Carmel Highway, passer les tunnels vers l'E ; se garer à env. 2 km après le 2e tunnel (petit parking à barrière en bois, retour C2C). Descendre dans Pine Creek et le remonter 5-10 min ; Aries Butte (dôme très blanc) est à droite. Gagner le col au S de la butte par des gradins de rocher rouge, en dalle exposée (difficile au début, beaucoup s'assurent). Du col, monter au N par une rampe au coin SE ; départ à un petit pin (MP, C2C).",
     "descente": "En rappels par la voie, avec 2 cordes de 60 m (MP, C2C) ; un retour 10/2026 a rappelé avec une 70 m et une cordelette de rappel de 6 mm. L'approche en dalle se redescend aussi en rappel selon un retour C2C.",
@@ -20289,7 +20254,8 @@
       "Camptocamp, itinéraire 615011 (Led by Sheep), consulté le 18/12/2026",
       "Sorties Camptocamp 1161029 (11/11/2019) et 616573 (22/03/2015)",
       "Première ascension : Jersey Dave Littman et Jeffe' Herrick, 2005 (MP)"
-    ]
+    ],
+    "envie": 3
   },
   {
     "id": "bad-bananas-western-front",
@@ -20316,9 +20282,7 @@
     "ambiance": "Faces peu raides de quartzite blanc (départ à la limite de la tillite verte), escalade peu variée mais rapide.",
     "equipement": "equipee",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "5.7 (≈ 5a) bien équipé et peu raide, avec descente à pied.",
+    "statut": "faisable",
     "projet": "Road trip USA",
     "approche": "Départ env. 8 m au-dessus et à gauche de Be All That You Can Be, dans une petite alcôve où la tillite verte laisse place au quartzite blanc (MP). Pas d'autre détail d'approche sur la page.",
     "descente": "À pied vers l'O par l'arête jusqu'au parking, ou vers l'E par le ravin jusqu'au réservoir d'eau. Rappel possible avec une corde de 70 m (MP).",
@@ -20362,7 +20326,8 @@
       "Commentaires Mountain Project (jusqu'au 18/04/2010)",
       "Première ascension : Christian Knight et Jason Desmond (MP)",
       "Pas trouvée sur Camptocamp (recherche du 18/12/2026)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "great-chasm-the-great-chasm",
@@ -20389,9 +20354,7 @@
     "ambiance": "Conglomérat à galets de Maple Canyon ; arête puis mur.",
     "equipement": "equipee",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "5.7 (≈ 5a) bien équipé (20 points en L1) ; seul le tirage de la longue L1 et un galet instable demandent de l'attention.",
+    "statut": "faisable",
     "projet": "Road trip USA",
     "approche": "Du parking à la journée, sentier de Middle Fork ; le sentier du Great Chasm part à gauche (S) env. 35 m avant The Matrix (si on arrive à The Matrix, c'est derrière soi, un peu plus bas). Départ sur l'arête évidente à gauche du ravin plein de framboisiers et fougères (MP). Retour 07/2026 : le sentier part juste en face du bloc, un arbre tombé le barre, ne pas dépasser le bloc.",
     "descente": "3 rappels avec une 60 m : du sommet au relais de la niche ; de la niche à un relais à droite au-dessus d'une petite vire (difficile à voir, plusieurs cordées l'ont dépassé) ; dernier rappel de 30 m jusqu'en haut du ravin de fougères, puis courte descente au pied (MP).",
@@ -20436,7 +20399,8 @@
       "Commentaires Mountain Project (jusqu'au 05/07/2026)",
       "Première ascension : Jason Stevens (MP)",
       "Pas trouvée sur Camptocamp (recherche du 18/12/2026)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "bumble-bee-wall-addis-ababa",
@@ -20463,9 +20427,7 @@
     "ambiance": "Arête et contrefort avec renflements déversants, rocher parfois friable.",
     "equipement": "equipee",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "5.6 (≈ 4c) très bien équipé aujourd'hui (11 et 8 points), approche de 5 min ; seul le rocher douteux impose le casque.",
+    "statut": "faisable",
     "projet": "Road trip USA",
     "approche": "5 min de la voiture. Crête de rocher de droite de Bumble Bee Wall, qui sort du ravin entre Bumble Bee Wall et Psychobabble Wall. Monter en grimpant facilement au pied de l'arête ; départ à un point collé (MP).",
     "descente": "Rappel dans la voie, ou du haut de L2 jusqu'aux chaînes de Nowhere Land puis au départ : moins confortable mais meilleur trajet pour la corde, et évite de redescendre le terrain facile du bas (MP).",
@@ -20504,7 +20466,8 @@
       "Commentaires Mountain Project (jusqu'au 22/08/2024)",
       "Première ascension : James et Franziska Garrett, septembre 2013 (MP)",
       "Pas trouvée sur Camptocamp (recherche du 18/12/2026)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "gate-buttress-schoolroom",
@@ -20531,9 +20494,7 @@
     "ambiance": "Granite de Little Cottonwood : fissures de doigts et de mains, écaille, traversées, cheminée étroite (« squeeze ») sous un grand toit.",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "engagee",
-    "raison_suggestion": "Cotation facile mais relais tous à construire, cheminée de L4 mal protégeable (gros coinceur « Big Bro » conseillé, que nous n'avons pas) et traversées à protéger pour le second.",
+    "statut": "engagee",
     "projet": "Road trip USA",
     "approche": "Pas de description d'approche sur la page MP : secteur Schoolroom de la Gate Buttress, à l'entrée de Little Cottonwood Canyon (voir un topo ou sur place). Départ à gauche du mur.",
     "descente": "Du sommet, regarder vers la gauche (vire) vers un petit pin : arbre de rappel du Schoolroom (sangles neuves et maillon). Rappel de 18 m jusqu'aux chaînes « Schoolroom rappel », puis 27 m jusqu'au sol ; le premier serait juste (souvenir incertain de l'auteur). Autre option : relais sur goujons permettant d'atteindre le pied de Hatchet Crack, puis 60 m complets jusqu'à la zone herbeuse. Corde de 60 m conseillée (MP).",
@@ -20591,7 +20552,8 @@
       "Commentaires Mountain Project (jusqu'au 08/11/2026)",
       "Première ascension : Larry Evans, Dick Ream, Rich Ream, Court Richards, 1964 (MP)",
       "Pas trouvée sur Camptocamp (recherche du 18/12/2026)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "third-flatiron-east-face-standard",
@@ -20628,9 +20590,7 @@
     "orientation": "SE",
     "duree": "1/2 journée",
     "ambiance": "Grès conglomératique (Flatirons) ; grande dalle peu raide, presque chaque relais est une vire de repos. Gros anneaux scellés aux relais.",
-    "statut": "a_etudier",
-    "statut_suggere": "engagee",
-    "raison_suggestion": "Très facile (5.4), mais C2C cote l'équipement P4 : entre les anneaux des relais, la protection sur la dalle est rare, et la voie est souvent bondée.",
+    "statut": "faisable",
     "equipement": "trad",
     "cote_equipement": "P4",
     "projet": "Road trip USA",
@@ -20654,7 +20614,8 @@
       "Mountain Project, voie 105748047 (https://www.mountainproject.com/route/105748047/east-face-standard), consultée le 18/12/2026",
       "Commentaires Mountain Project (jusqu'au 28/11/2026)",
       "Camptocamp, itinéraire 58097 (The Standard Route) et sortie 101862, consultés le 18/12/2026"
-    ]
+    ],
+    "envie": 3
   },
   {
     "id": "the-pear-magical-chrome-plated-semi-automatic-enema-syringe",
@@ -20684,9 +20645,7 @@
     "orientation": "",
     "duree": "",
     "ambiance": "Granite de Lumpy Ridge ; fissure à mains, dièdres, rampe, puis mur final avec plusieurs options (dièdre, fissure large, arête).",
-    "statut": "a_etudier",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "5.7 (≈ 5a) en trad avec un rack standard, sans mention de passage peu protégé ; échappatoire à pied après L2.",
+    "statut": "faisable",
     "equipement": "trad",
     "cote_equipement": "",
     "projet": "Road trip USA",
@@ -20746,7 +20705,8 @@
       "Mountain Project, voie 105751876 (https://www.mountainproject.com/route/105751876/magical-chrome-plated-semi-automatic-enema-syringe), consultée le 18/12/2026",
       "Commentaires Mountain Project (jusqu'au 04/11/2019)",
       "Camptocamp, itinéraire 1874744 (fiche vide renvoyant à MP) et sortie 1874745, consultés le 18/12/2026"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "helens-dome-fractured-fairytales",
@@ -20771,9 +20731,7 @@
     "orientation": "",
     "duree": "1 jour",
     "ambiance": "Granite de la South Platte ; dalle (dont une dalle noire polie par l'eau en L3), petite arête, pots au sommet.",
-    "statut": "a_etudier",
-    "statut_suggere": "engagee",
-    "raison_suggestion": "5.7 équipé, mais MP prévient que certains run-outs peuvent paraître « épicés » pour un leader débutant (L3 à compléter avec coinceurs), et la descente à pied traverse des champs de blocs où l'on se perd.",
+    "statut": "faisable",
     "equipement": "equipee",
     "cote_equipement": "",
     "projet": "Road trip USA",
@@ -20837,7 +20795,8 @@
       "Mountain Project, voie 106911087 (https://www.mountainproject.com/route/106911087/fractured-fairytales), consultée le 18/12/2026",
       "Commentaires Mountain Project (jusqu'au 08/12/2025)",
       "Décompte des points par longueur : Harry Dorcy (cité sur MP) ; description des longueurs L2 à L6 par un autre contributeur MP"
-    ]
+    ],
+    "envie": 1
   },
   {
     "id": "skunk-canyon-ridge-3-angels-way",
@@ -20862,9 +20821,7 @@
     "orientation": "",
     "duree": "1 jour",
     "ambiance": "Grès conglomératique des Flatirons ; arête effilée et dalle, une fissure en dülfer à mi-hauteur, deux sommets séparés par une brèche de 30 m.",
-    "statut": "a_etudier",
-    "statut_suggere": "engagee",
-    "raison_suggestion": "Très facile (5.2) mais aucun équipement en place : relais à construire sur une dalle où la protection est rare, approche en hors-sentier et descente à trouver.",
+    "statut": "engagee",
     "equipement": "trad",
     "cote_equipement": "",
     "projet": "Road trip USA",
@@ -20886,7 +20843,8 @@
     "sources": [
       "Mountain Project, voie 105758545 (https://www.mountainproject.com/route/105758545/angels-way), consultée le 18/12/2026",
       "Commentaires Mountain Project (jusqu'au 17/09/2025)"
-    ]
+    ],
+    "envie": 3
   },
   {
     "id": "wind-tower-calypso",
@@ -20916,9 +20874,7 @@
     "orientation": "SW",
     "duree": "1/2 journée",
     "ambiance": "Grès dur d'Eldorado ; fissure franche, toit à contourner, puis rampe et vires.",
-    "statut": "a_etudier",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "5.6 (≈ 4c) en trad bien protégé, relais sur goujons en haut de L1 avec possibilité de redescendre en rappel.",
+    "statut": "faisable",
     "equipement": "trad",
     "cote_equipement": "",
     "projet": "Road trip USA",
@@ -20942,7 +20898,8 @@
       "Mountain Project, voie 105748391 (https://www.mountainproject.com/route/105748391/calypso), consultée le 18/12/2026",
       "Commentaires Mountain Project (jusqu'au 15/10/2024)",
       "Camptocamp, itinéraire 1874679 (fiche vide renvoyant à MP) et sortie 1874680, consultés le 18/12/2026"
-    ]
+    ],
+    "envie": 3
   },
   {
     "id": "third-flatiron-east-face-left",
@@ -20967,9 +20924,7 @@
     "orientation": "",
     "duree": "1 jour",
     "ambiance": "Grès conglomératique des Flatirons ; grande dalle, un toit qui barre la gauche de la face, puis ≈ 150 m faciles (5.2) très peu protégeables jusqu'au Dog's Head.",
-    "statut": "a_etudier",
-    "statut_suggere": "engagee",
-    "raison_suggestion": "Facile (5.5), mais MP la déconseille aux débutants : peu de protections (2 ou 3 points par longueur sur ≈ 150 m), aucun relais en place, relais à bien choisir.",
+    "statut": "faisable",
     "equipement": "trad",
     "cote_equipement": "",
     "projet": "Road trip USA",
@@ -20991,7 +20946,8 @@
     "sources": [
       "Mountain Project, voie 105752749 (https://www.mountainproject.com/route/105752749/east-face-left), consultée le 18/12/2026",
       "Commentaires Mountain Project (jusqu'au 13/09/2017)"
-    ]
+    ],
+    "envie": 3
   },
   {
     "id": "pipeline-wall-skylight-arete",
@@ -21016,9 +20972,7 @@
     "orientation": "",
     "duree": "1/2 journée",
     "ambiance": "Face peu raide puis arête facile ; un retour signale des prises qui semblent fragiles.",
-    "statut": "a_etudier",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "5.8 (≈ 5b) entièrement équipé avec des points bien placés, court, et sortie à pied possible par le sentier de la via ferrata.",
+    "statut": "bientot",
     "equipement": "equipee",
     "cote_equipement": "",
     "projet": "Road trip USA",
@@ -21064,7 +21018,8 @@
     "sources": [
       "Mountain Project, voie 105983487 (https://www.mountainproject.com/route/105983487/skylight-arete), consultée le 18/12/2026",
       "Commentaires Mountain Project (jusqu'au 10/08/2023)"
-    ]
+    ],
+    "envie": 3
   },
   {
     "id": "tiers-of-zion-trenchtown",
@@ -21089,9 +21044,7 @@
     "orientation": "",
     "duree": "1/2 journée",
     "ambiance": "Face et arête émoussée, grosses prises et « chickenheads » en L3.",
-    "statut": "a_etudier",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "5.4 entièrement équipé (13 points, relais 2 goujons), court : parfait pour s'entraîner aux manips de grande voie.",
+    "statut": "faisable",
     "equipement": "equipee",
     "cote_equipement": "",
     "projet": "Road trip USA",
@@ -21131,7 +21084,8 @@
     "sources": [
       "Mountain Project, voie 113835247 (https://www.mountainproject.com/route/113835247/trenchtown), consultée le 18/12/2026",
       "Commentaires Mountain Project (jusqu'au 25/10/2026)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "other-critters-yellow-dog-dingo",
@@ -21156,9 +21110,7 @@
     "orientation": "",
     "duree": "1/2 journée",
     "ambiance": "Face plus raide avec une alcôve, dalles faciles, puis mur final aérien.",
-    "statut": "a_etudier",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "5.6/5.7 (≈ 5a) entièrement équipé et court ; la variante en 5.8 et la L0 sont optionnelles.",
+    "statut": "faisable",
     "equipement": "equipee",
     "cote_equipement": "",
     "projet": "Road trip USA",
@@ -21209,7 +21161,8 @@
     "sources": [
       "Mountain Project, voie 109783194 (https://www.mountainproject.com/route/109783194/yellow-dog-dingo), consultée le 18/12/2026",
       "Commentaires Mountain Project (jusqu'au 25/09/2022)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "castle-rock-jacksons-wall",
@@ -21234,9 +21187,7 @@
     "orientation": "SW",
     "duree": "1/2 journée",
     "ambiance": "Granite ; cheminée large, rampe à blocs coincés et herbe, puis opposition et vire inclinée aériennes.",
-    "statut": "a_etudier",
-    "statut_suggere": "materiel",
-    "raison_suggestion": "Facile (5.6), mais MP conseille un rack jusqu'au Camalot #4 (cheminée large), et les relais en place ont été retirés : relais à construire.",
+    "statut": "materiel",
     "equipement": "trad",
     "cote_equipement": "",
     "projet": "Road trip USA",
@@ -21273,7 +21224,8 @@
     "sources": [
       "Mountain Project, voie 105764178 (https://www.mountainproject.com/route/105764178/jacksons-wall), consultée le 18/12/2026",
       "Pas de commentaire sur la page MP au 18/12/2026"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "mount-royal-royal-flush",
@@ -21298,9 +21250,7 @@
     "orientation": "",
     "duree": "1 jour",
     "ambiance": "Granite ; dalles, rainures, dykes de cristaux blancs, petits toits, puis mur sommital (Headwall) ; quelques passages en marche entre les ressauts.",
-    "statut": "a_etudier",
-    "statut_suggere": "bientot",
-    "raison_suggestion": "Entièrement équipée et bien protégée, mais longue (Grade III) avec un passage en 5.9 (≈ 5c) au-dessus de notre niveau actuel en grande voie.",
+    "statut": "bientot",
     "equipement": "equipee",
     "cote_equipement": "",
     "projet": "Road trip USA",
@@ -21446,7 +21396,8 @@
     "sources": [
       "Mountain Project, voie 106811713 (https://www.mountainproject.com/route/106811713/royal-flush), consultée le 18/12/2026",
       "Pas de commentaire sur la page MP au 18/12/2026 (plus de 600 ascensions signalées en 2012 dans la description)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "creek-side-black-gold",
@@ -21471,9 +21422,7 @@
     "orientation": "",
     "duree": "1/2 journée",
     "ambiance": "Petits dièdres, surplombs noirs à contourner, dalle d'adhérence, vire herbeuse, puis sortie aérienne.",
-    "statut": "a_etudier",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "5.7 (≈ 5a) entièrement équipé, relais en place et descente en rappels.",
+    "statut": "faisable",
     "equipement": "equipee",
     "cote_equipement": "",
     "projet": "Road trip USA",
@@ -21531,7 +21480,8 @@
       "Mountain Project, voie 109070301 (https://www.mountainproject.com/route/109070301/black-gold), consultée le 18/12/2026",
       "Commentaires Mountain Project (jusqu'au 11/04/2026)",
       "GPS de la page MP (44.07014, -103.25994) non repris : incohérent avec Clear Creek Canyon"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "waterfall-wall-princess-ellas-magical-adventure",
@@ -21556,9 +21506,7 @@
     "orientation": "",
     "duree": "1/2 journée",
     "ambiance": "Quartzite solide ; mur raide à la sortie ; quelques pierres instables.",
-    "statut": "a_etudier",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "5.8 (≈ 5b) entièrement équipé avec des points « faciles », court ; seule la traversée en tyrolienne de l'approche est à préparer.",
+    "statut": "bientot",
     "equipement": "equipee",
     "cote_equipement": "",
     "projet": "Road trip USA",
@@ -21609,7 +21557,8 @@
     "sources": [
       "Mountain Project, voie 107326023 (https://www.mountainproject.com/route/107326023/princess-ellas-magical-adventure), consultée le 18/12/2026",
       "Commentaires Mountain Project (jusqu'au 06/07/2026)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "redgarden-wall-rewritten",
@@ -21639,9 +21588,7 @@
     "orientation": "",
     "duree": "1/2 journée",
     "ambiance": "Grès dur d'Eldorado ; fissures, dièdre, traversée en fissure à mains autour d'une arête, final sur arête (Rebuffat's Arete) ou fissure.",
-    "statut": "a_etudier",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "5.7 (≈ 5a) en trad avec une bonne protection tout du long d'après MP, rack jusqu'au 3\" que nous avons.",
+    "statut": "faisable",
     "equipement": "trad",
     "cote_equipement": "",
     "projet": "Road trip USA",
@@ -21707,7 +21654,8 @@
       "Mountain Project, voie 105750106 (https://www.mountainproject.com/route/105750106/rewritten), consultée le 18/12/2026",
       "Commentaires Mountain Project (jusqu'au 13/11/2026)",
       "Camptocamp, itinéraire 1874681 (fiche vide renvoyant à MP) et sortie 1874682, consultés le 18/12/2026"
-    ]
+    ],
+    "envie": 3
   },
   {
     "id": "boulder-canyon-friends",
@@ -21732,9 +21680,7 @@
     "orientation": "",
     "duree": "1/2 journée",
     "ambiance": "Courte dalle avec une fissure pour la main droite, petit dièdre, ressaut, puis blocs faciles.",
-    "statut": "a_etudier",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "5.8 (≈ 5b) équipé et court, dont la partie haute est facile (5.7 max d'après un retour).",
+    "statut": "faisable",
     "equipement": "equipee",
     "cote_equipement": "",
     "projet": "Road trip USA",
@@ -21771,7 +21717,8 @@
     "sources": [
       "Mountain Project, voie 106564960 (https://www.mountainproject.com/route/106564960/friends), consultée le 18/12/2026",
       "Commentaires Mountain Project (jusqu'au 19/10/2023)"
-    ]
+    ],
+    "envie": 1
   },
   {
     "id": "bastille-the-bastille-crack",
@@ -21801,9 +21748,7 @@
     "orientation": "N",
     "duree": "1/2 journée",
     "ambiance": "Grès dur d'Eldorado, fissures patinées (jambes/dülfer), petits toits, traversée, cheminée de sortie.",
-    "statut": "a_etudier",
-    "statut_suggere": "bientot",
-    "raison_suggestion": "C2C la cote 5b obligatoire et MP signale de nombreux accidents dans la 1re longueur (fissure patinée) : à garder pour quand le 5b en fissure sera bien solide.",
+    "statut": "bientot",
     "equipement": "trad",
     "cote_equipement": "P3+",
     "projet": "Road trip USA",
@@ -21864,7 +21809,8 @@
       "Mountain Project, voie 105748490 (https://www.mountainproject.com/route/105748490/the-bastille-crack), consultée le 18/12/2026",
       "Camptocamp, itinéraire 919472 et sorties 919478, 1874685, consultés le 18/12/2026",
       "Pas de commentaire sur la page MP au 18/12/2026"
-    ]
+    ],
+    "envie": 1
   },
   {
     "id": "montezuma-tower-north-ridge",
@@ -21889,9 +21835,7 @@
     "orientation": "",
     "duree": "1/2 journée",
     "ambiance": "Grès conglomératique, rocher « raisonnablement solide » d'après MP mais jugé médiocre par un retour récent ; arête fine très exposée.",
-    "statut": "a_etudier",
-    "statut_suggere": "engagee",
-    "raison_suggestion": "5.7 court, mais départ non protégé jusqu'au premier anneau, longue section sans protection en 5.4 et rocher dont la qualité est discutée.",
+    "statut": "engagee",
     "equipement": "trad",
     "cote_equipement": "",
     "projet": "Road trip USA",
@@ -21930,7 +21874,8 @@
     "sources": [
       "Mountain Project, voie 105751609 (https://www.mountainproject.com/route/105751609/north-ridge), consultée le 18/12/2026",
       "Commentaires Mountain Project (jusqu'au 21/11/2026)"
-    ]
+    ],
+    "envie": 3
   },
   {
     "id": "left-book-white-whale",
@@ -21960,9 +21905,7 @@
     "orientation": "",
     "duree": "1 jour",
     "ambiance": "Granite de Lumpy Ridge, fissures évasées qui « avalent » les câblés ; dalle, écailles, traversées entre fissures.",
-    "statut": "a_etudier",
-    "statut_suggere": "engagee",
-    "raison_suggestion": "5.7 (≈ 5a) avec un rack standard, mais L3 est un peu exposée et une rainure à droite est en 5.8 sans aucune protection : bien rester sur l'itinéraire.",
+    "statut": "bientot",
     "equipement": "trad",
     "cote_equipement": "",
     "projet": "Road trip USA",
@@ -22010,7 +21953,8 @@
       "Mountain Project, voie 105750013 (https://www.mountainproject.com/route/105750013/white-whale), consultée le 18/12/2026",
       "Commentaires Mountain Project (jusqu'au 08/02/2026)",
       "Camptocamp, itinéraire 1874740 (fiche vide renvoyant à MP) et sortie 1874741, consultés le 18/12/2026"
-    ]
+    ],
+    "envie": 1
   },
   {
     "id": "first-flatiron-north-arete",
@@ -22035,9 +21979,7 @@
     "orientation": "",
     "duree": "1/2 journée",
     "ambiance": "Grès conglomératique des Flatirons ; arête très exposée, brèches, dalle à 50°, rocher très « prisu ».",
-    "statut": "a_etudier",
-    "statut_suggere": "engagee",
-    "raison_suggestion": "Très facile (5.4), mais L2 se grimpe en run-out, L3 passe une dalle à 50° difficile à protéger, et le tirage est important en L3 à L5.",
+    "statut": "engagee",
     "equipement": "trad",
     "cote_equipement": "",
     "projet": "Road trip USA",
@@ -22095,7 +22037,8 @@
     "sources": [
       "Mountain Project, voie 105752794 (https://www.mountainproject.com/route/105752794/north-arete), consultée le 18/12/2026",
       "Commentaires Mountain Project (jusqu'au 02/06/2015)"
-    ]
+    ],
+    "envie": 3
   },
   {
     "id": "lower-great-face-return-of-the-king",
@@ -22120,9 +22063,7 @@
     "orientation": "",
     "duree": "1/2 journée",
     "ambiance": "Face très aérienne avec de bonnes prises (« chickenheads » près du départ).",
-    "statut": "a_etudier",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "5.8- (≈ 5b) entièrement équipé avec beaucoup de points, jugé plutôt 5.6 par endroits ; attention aux chutes de pierres si d'autres cordées sont dessus.",
+    "statut": "faisable",
     "equipement": "equipee",
     "cote_equipement": "",
     "projet": "Road trip USA",
@@ -22181,7 +22122,8 @@
       "Mountain Project, voie 119095616 (https://www.mountainproject.com/route/119095616/return-of-the-king), consultée le 18/12/2026",
       "Commentaires Mountain Project (jusqu'au 08/10/2026)",
       "Cotations par longueur : Matt Piscopo ; décompte des points : Sam Beaty (cités sur MP)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "cannon-cliff-consolation-prize",
@@ -22206,9 +22148,7 @@
     "orientation": "",
     "duree": "1 jour",
     "ambiance": "Granite de Cannon : dièdre en dülfer, belle fissure mains, dalles friables et moussues par endroits, surplombs (overlaps).",
-    "statut": "a_etudier",
-    "statut_suggere": "bientot",
-    "raison_suggestion": "5.8 en terrain d'aventure, avec des passages de dalle peu protégés sur pitons anciens : au-dessus du niveau actuel.",
+    "statut": "bientot",
     "equipement": "trad",
     "cote_equipement": "",
     "projet": "Road trip USA",
@@ -22272,7 +22212,8 @@
       "Mountain Project, voie 107208914 (https://www.mountainproject.com/route/107208914/consolation-prize), consultée le 18/12/2026",
       "Commentaires Mountain Project (jusqu'au 24/11/2026)",
       "Pas trouvée sur Camptocamp (recherche du 18/12/2026)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "seneca-rocks-skyline-traverse",
@@ -22297,9 +22238,7 @@
     "orientation": "",
     "duree": "1/2 journée",
     "ambiance": "Grès quartzitique de Seneca : cheminées, fissures et dièdre ; écailles creuses en L1, beaucoup de rocher instable en L3.",
-    "statut": "a_etudier",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "5.3 bien protégeable avec relais sur spits et arbres ; attention au rocher instable de L3 et au pendule du second en L2.",
+    "statut": "faisable",
     "equipement": "trad",
     "cote_equipement": "",
     "projet": "Road trip USA",
@@ -22346,7 +22285,8 @@
       "Mountain Project, voie 105917259 (https://www.mountainproject.com/route/105917259/skyline-traverse), consultée le 18/12/2026",
       "Commentaires Mountain Project (jusqu'au 16/07/2026)",
       "Pas trouvée sur Camptocamp (recherche du 18/12/2026)"
-    ]
+    ],
+    "envie": 3
   },
   {
     "id": "camelback-line-of-fire",
@@ -22371,9 +22311,7 @@
     "orientation": "",
     "duree": "1/2 journée",
     "ambiance": "Conglomérat/grès de Camelback (« escalade typique de Camelback »), face équipée, qualité du rocher qui se dégrade en montant.",
-    "statut": "a_etudier",
-    "statut_suggere": "engagee",
-    "raison_suggestion": "Cotation dans le niveau et bien équipée, mais rocher douteux et sortie en 3e degré exposé et instable.",
+    "statut": "engagee",
     "equipement": "equipee",
     "cote_equipement": "",
     "projet": "Road trip USA",
@@ -22423,7 +22361,8 @@
       "Mountain Project, voie 119455174 (https://www.mountainproject.com/route/119455174/line-of-fire), consultée le 18/12/2026",
       "Pas de commentaire sur Mountain Project",
       "Pas trouvée sur Camptocamp (recherche du 18/12/2026)"
-    ]
+    ],
+    "envie": 1
   },
   {
     "id": "cannon-cliff-lakeview",
@@ -22448,9 +22387,7 @@
     "orientation": "",
     "duree": "1 jour",
     "ambiance": "Granite de Cannon : dalles en friction, couloir de gravillons, fissures raides, écaille puis cheminée en V ; beaucoup d'écailles qui s'effritent.",
-    "statut": "a_etudier",
-    "statut_suggere": "engagee",
-    "raison_suggestion": "Cotation facile mais longues dalles exposées, couloir sans protection et crux final mal protégé, avec du rocher friable.",
+    "statut": "engagee",
     "equipement": "trad",
     "cote_equipement": "",
     "projet": "Road trip USA",
@@ -22522,7 +22459,8 @@
       "Mountain Project, voie 106276179 (https://www.mountainproject.com/route/106276179/lakeview), consultée le 18/12/2026",
       "Commentaires Mountain Project (jusqu'au 03/07/2024)",
       "Pas trouvée sur Camptocamp (recherche du 18/12/2026)"
-    ]
+    ],
+    "envie": 1
   },
   {
     "id": "checkerboard-wall-cross-trainer",
@@ -22547,9 +22485,7 @@
     "orientation": "",
     "duree": "1/2 journée",
     "ambiance": "Mélange de fissures, dalle et face ; relais parfois mal placés (surnommée « Overbolted »).",
-    "statut": "a_etudier",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "5.7 entièrement équipée avec relais chaînés : bon terrain pour s'entraîner à placer des coinceurs.",
+    "statut": "faisable",
     "equipement": "semi",
     "cote_equipement": "",
     "projet": "Road trip USA",
@@ -22572,7 +22508,8 @@
       "Mountain Project, voie 105800894 (https://www.mountainproject.com/route/105800894/cross-trainer), consultée le 18/12/2026",
       "Commentaires Mountain Project (jusqu'au 17/11/2025)",
       "Pas trouvée sur Camptocamp (recherche du 18/12/2026)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "apache-leap-net-positive-impact",
@@ -22597,9 +22534,7 @@
     "orientation": "",
     "duree": "1/2 journée",
     "ambiance": "Tuf volcanique (dacite) d'Apache Leap à vérifier ; face à grosses prises, cheminée évasée, colonne et toit, nombreuses fissures horizontales.",
-    "statut": "a_etudier",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "5.7 très bien équipée (gros spits, relais chaînés), descente en rappel simple.",
+    "statut": "faisable",
     "equipement": "equipee",
     "cote_equipement": "",
     "projet": "Road trip USA",
@@ -22652,7 +22587,8 @@
       "Mountain Project, voie 125469253 (https://www.mountainproject.com/route/125469253/net-positive-impact), consultée le 18/12/2026",
       "Commentaires Mountain Project (jusqu'au 23/10/2026)",
       "Pas trouvée sur Camptocamp (recherche du 18/12/2026)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "stone-mountain-grand-funk-railroad",
@@ -22677,9 +22613,7 @@
     "orientation": "",
     "duree": "",
     "ambiance": "Granite de Stone Mountain : dalle en friction, dykes, becquets (« chicken heads ») et lunules.",
-    "statut": "a_etudier",
-    "statut_suggere": "bientot",
-    "raison_suggestion": "5.9- en dalle de friction peu équipée : au-dessus du niveau actuel.",
+    "statut": "bientot",
     "equipement": "trad",
     "cote_equipement": "",
     "projet": "Road trip USA",
@@ -22732,7 +22666,8 @@
       "Mountain Project, voie 106311253 (https://www.mountainproject.com/route/106311253/grand-funk-railroad), consultée le 18/12/2026",
       "Commentaires Mountain Project (jusqu'au 11/09/2025)",
       "Pas trouvée sur Camptocamp (recherche du 18/12/2026)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "whitehorse-ledge-standard-route",
@@ -22775,9 +22710,7 @@
     "orientation": "E",
     "duree": "1 jour",
     "ambiance": "Granite de Whitehorse : dalles en adhérence avec trous (tricams), arche, dykes ; peu de reliefs.",
-    "statut": "a_etudier",
-    "statut_suggere": "engagee",
-    "raison_suggestion": "Cotation facile mais dalles très peu protégées (runouts de 10-15 m) : C2C la réserve à des leaders expérimentés.",
+    "statut": "engagee",
     "equipement": "trad",
     "cote_equipement": "P3",
     "projet": "Road trip USA",
@@ -22859,7 +22792,8 @@
       "Mountain Project, voie 105910131 (https://www.mountainproject.com/route/105910131/standard-route), consultée le 18/12/2026",
       "Pas de commentaire sur Mountain Project",
       "Camptocamp, itinéraire 440142 et sortie 440414 (23/06/2013), consultés le 18/12/2026"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "whitehorse-ledge-wedge",
@@ -22884,9 +22818,7 @@
     "orientation": "",
     "duree": "1 jour",
     "ambiance": "Granite de Whitehorse : dalles en adhérence, flake, dièdres, fissure en dülfer ; lichen et aiguilles de pin dans le haut.",
-    "statut": "a_etudier",
-    "statut_suggere": "engagee",
-    "raison_suggestion": "Cotation dans le niveau mais longues dalles 5.3-5.5 R sans protection en L1-L2.",
+    "statut": "engagee",
     "equipement": "trad",
     "cote_equipement": "",
     "projet": "Road trip USA",
@@ -22944,7 +22876,8 @@
       "Mountain Project, voie 106302260 (https://www.mountainproject.com/route/106302260/wedge), consultée le 18/12/2026",
       "Commentaires Mountain Project (jusqu'au 07/07/2014)",
       "Pas trouvée sur Camptocamp (recherche du 18/12/2026)"
-    ]
+    ],
+    "envie": 1
   },
   {
     "id": "pontatoc-ridge-void-of-form",
@@ -22969,9 +22902,7 @@
     "orientation": "",
     "duree": "1 jour",
     "ambiance": "Gneiss rubané : face, dalle, traversées aériennes, passage surplombant à grosses prises puis rétablissement (crux en L9), section « montagne » en L7-L8.",
-    "statut": "a_etudier",
-    "statut_suggere": "bientot",
-    "raison_suggestion": "Plusieurs longueurs en 5.9 et 300 m de voie avec des zones où il ne faut pas tomber : au-dessus du niveau actuel.",
+    "statut": "bientot",
     "equipement": "equipee",
     "cote_equipement": "",
     "projet": "Road trip USA",
@@ -23061,7 +22992,8 @@
       "Mountain Project, voie 114262472 (https://www.mountainproject.com/route/114262472/void-of-form), consultée le 18/12/2026",
       "Commentaires Mountain Project (jusqu'au 29/11/2026)",
       "Pas trouvée sur Camptocamp (recherche du 18/12/2026)"
-    ]
+    ],
+    "envie": 1
   },
   {
     "id": "the-mace-original-route",
@@ -23086,9 +23018,7 @@
     "orientation": "",
     "duree": "",
     "ambiance": "Grès de Sedona (qualité décevante comparée aux tours de Moab selon MP) avec une bande calcaire : cheminées, fissure mains, off-width, traversées aériennes.",
-    "statut": "a_etudier",
-    "statut_suggere": "materiel",
-    "raison_suggestion": "5.9+ en off-width et cheminée, et le rack minimal demande un friend #4 que nous n'avons pas (niveau aussi au-dessus).",
+    "statut": "materiel",
     "equipement": "trad",
     "cote_equipement": "",
     "projet": "Road trip USA",
@@ -23145,7 +23075,8 @@
       "Mountain Project, voie 105788086 (https://www.mountainproject.com/route/105788086/original-route), consultée le 18/12/2026",
       "Commentaires Mountain Project (jusqu'au 30/03/2026)",
       "Pas trouvée sur Camptocamp (recherche du 18/12/2026)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "camelback-hart-route",
@@ -23170,9 +23101,7 @@
     "orientation": "",
     "duree": "1/2 journée",
     "ambiance": "« Escalade typique de Camelback » (conglomérat/grès) : couloir, cheminée, dalle en friction.",
-    "statut": "a_etudier",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "5.3 courte avec un spit par longueur et des relais corrects ; le passage exposé de L2 se protège au friend.",
+    "statut": "faisable",
     "equipement": "trad",
     "cote_equipement": "",
     "projet": "Road trip USA",
@@ -23224,7 +23153,8 @@
       "Mountain Project, voie 106237914 (https://www.mountainproject.com/route/106237914/hart-route), consultée le 18/12/2026",
       "Commentaires Mountain Project (jusqu'au 18/01/2026)",
       "Pas trouvée sur Camptocamp (recherche du 18/12/2026)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "cannon-cliff-whitney-gilman-ridge",
@@ -23261,9 +23191,7 @@
     "orientation": "SE",
     "duree": "1 jour",
     "ambiance": "Granite de Cannon : fissures, arête, dièdre en V, « pipe pitch » très aérien ; rocher globalement correct, quelques sections à surveiller (C2C).",
-    "statut": "a_etudier",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "5.7 qui se protège bien avec notre rack, mais relais tous à construire et exposition très forte (C2C la cote 5b).",
+    "statut": "faisable",
     "equipement": "semi",
     "cote_equipement": "P2",
     "projet": "Road trip USA",
@@ -23301,7 +23229,8 @@
       "Mountain Project, voie 105872668 (https://www.mountainproject.com/route/105872668/whitney-gilman-ridge), consultée le 18/12/2026",
       "Commentaires Mountain Project (jusqu'au 20/09/2026)",
       "Camptocamp, itinéraire 186369 et sorties 1285727, 1284519 (08/09/2020) et 368333 (18/08/2012), consultés le 18/12/2026"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "isolation-canyon-green-lantern",
@@ -23326,9 +23255,7 @@
     "orientation": "",
     "duree": "1/2 journée",
     "ambiance": "Face à grosses prises (plus solides qu'elles n'en ont l'air), section raide puis dalle.",
-    "statut": "a_etudier",
-    "statut_suggere": "engagee",
-    "raison_suggestion": "5.8 équipée mais avec 14 m sans protection avant le 1er spit et le crux juste après.",
+    "statut": "bientot",
     "equipement": "equipee",
     "cote_equipement": "",
     "projet": "Road trip USA",
@@ -23350,7 +23277,8 @@
       "Mountain Project, voie 105816206 (https://www.mountainproject.com/route/105816206/green-lantern), consultée le 18/12/2026",
       "Commentaires Mountain Project (jusqu'au 01/10/2023)",
       "Pas trouvée sur Camptocamp (recherche du 18/12/2026)"
-    ]
+    ],
+    "envie": 1
   },
   {
     "id": "looking-glass-rock-the-nose",
@@ -23375,9 +23303,7 @@
     "orientation": "",
     "duree": "",
     "ambiance": "Granite de Looking Glass : dalle à « sourcils », rampe, belle exposition ; rocher « phénoménal » selon MP.",
-    "statut": "a_etudier",
-    "statut_suggere": "bientot",
-    "raison_suggestion": "5.8 en trad sur dalle (crux en début de L3) : au-dessus du niveau actuel.",
+    "statut": "bientot",
     "equipement": "trad",
     "cote_equipement": "",
     "projet": "Road trip USA",
@@ -23426,7 +23352,8 @@
       "Mountain Project, voie 105874396 (https://www.mountainproject.com/route/105874396/the-nose), consultée le 18/12/2026",
       "Commentaires Mountain Project (jusqu'au 16/10/2026)",
       "Pas trouvée sur Camptocamp (recherche du 18/12/2026)"
-    ]
+    ],
+    "envie": 3
   },
   {
     "id": "queen-victoria-regular-route",
@@ -23451,9 +23378,7 @@
     "orientation": "E",
     "duree": "1/2 journée",
     "ambiance": "Grès de Sedona avec bande calcaire : cheminée, fissure large, dièdre ; bloc instable signalé dans la cheminée de L1.",
-    "statut": "a_etudier",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "5.7 protégeable avec relais en place ; attention au bloc instable de la cheminée et à la fissure large du crux.",
+    "statut": "faisable",
     "equipement": "trad",
     "cote_equipement": "",
     "projet": "Road trip USA",
@@ -23496,7 +23421,8 @@
       "Mountain Project, voie 105793361 (https://www.mountainproject.com/route/105793361/regular-route), consultée le 18/12/2026",
       "Commentaires Mountain Project (jusqu'au 12/04/2024)",
       "Pas trouvée sur Camptocamp (recherche du 18/12/2026)"
-    ]
+    ],
+    "envie": 1
   },
   {
     "id": "wolfs-head-east-ridge",
@@ -23526,9 +23452,7 @@
     "orientation": "",
     "duree": "2 jours",
     "ambiance": "Granite parfait, arête en lame de couteau : dalle-pont exposée, cheminée étroite, dalle à pitons, dülfer, fissure en traversée, trou à traverser.",
-    "statut": "a_etudier",
-    "statut_suggere": "bientot",
-    "raison_suggestion": "Grande course alpine (Grade IV) loin de la route, longue et exposée, avec approche au cirque et retraite compliquée en cas d'orage.",
+    "statut": "bientot",
     "equipement": "trad",
     "cote_equipement": "P3",
     "projet": "Road trip USA",
@@ -23595,7 +23519,8 @@
       "Mountain Project, voie 105848762 (https://www.mountainproject.com/route/105848762/east-ridge), consultée le 18/12/2026",
       "Commentaires Mountain Project (jusqu'au 13/08/2026)",
       "Camptocamp, itinéraire 1355931 et sortie 1355936 (18/09/2009), consultés le 18/12/2026"
-    ]
+    ],
+    "envie": 3
   },
   {
     "id": "stone-mountain-the-great-arch",
@@ -23620,9 +23545,7 @@
     "orientation": "",
     "duree": "",
     "ambiance": "Granite de Stone Mountain : grand dièdre en arche, fissure mains/doigts, adhérence ; arbres dans la fissure.",
-    "statut": "a_etudier",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "5.5 bien protégeable avec relais spités, mais il faut d'abord gagner la Tree Ledge par une autre voie (cotation à vérifier).",
+    "statut": "faisable",
     "equipement": "trad",
     "cote_equipement": "",
     "projet": "Road trip USA",
@@ -23668,6 +23591,7 @@
       "Mountain Project, voie 105887520 (https://www.mountainproject.com/route/105887520/the-great-arch), consultée le 18/12/2026",
       "Commentaires Mountain Project (jusqu'au 21/12/2023)",
       "Pas trouvée sur Camptocamp (recherche du 18/12/2026)"
-    ]
+    ],
+    "envie": 3
   }
 ]
