@@ -48,16 +48,6 @@
         "nom": "Chaussons",
         "quantite": "1",
         "marque": "La Sportiva",
-        "details": "TC Pro",
-        "annee": "",
-        "etat": "",
-        "priorite": "Moyenne",
-        "notes": "Pour Hugo ; taille à déterminer (à essayer)"
-      },
-      {
-        "nom": "Chaussons",
-        "quantite": "1",
-        "marque": "La Sportiva",
         "details": "Finale ou équivalent",
         "annee": "",
         "etat": "",
@@ -856,6 +846,15 @@
         "annee": "",
         "etat": "",
         "notes": ""
+      },
+      {
+        "nom": "Chaussons",
+        "quantite": "1",
+        "marque": "La Sportiva",
+        "details": "TC Pro, pointure 41",
+        "annee": "2026",
+        "etat": "Neuf",
+        "notes": "Pour Hugo"
       },
       {
         "nom": "Chaussons",
