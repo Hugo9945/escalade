@@ -23619,9 +23619,7 @@
     "ambiance": "Granite du Yosemite ; longueurs variées (fissures, dièdres, petite cheminée, dalle équipée de spits en L15) entrecoupées de vires boisées et de 3e-4e classe. À l'ombre toute la journée en été (retours MP). Blocs et écailles instables sur les vires (retour MP).",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "bientot",
-    "raison_suggestion": "5.10a en trad sur 18 longueurs (Grade V) avec une descente longue et délicate : au-dessus de notre niveau actuel.",
+    "statut": "bientot",
     "projet": "Road trip USA",
     "approche": "Env. 30 min (retour MP). Parking des Cathedrals (Southside Drive). La voie commence assez loin à l'ouest de la base du vrai pilier nord et de la DNB, à droite d'une dalle effondrée (MP).",
     "descente": "Par le « Kat Walk » : remonter 15-30 m au-dessus de la fin de la voie, puis suivre en descendant vers la gauche un système de vires en dalle ; remonter une longueur dans les buissons jusqu'aux relais de rappel du couloir (description MP de la DNB). Début du Kat Walk délicat à trouver ; env. 2 h de descente (retour MP 2022). À ne pas faire de nuit. Option : continuer au sommet de Middle Cathedral et descendre par le Gunsight (retour MP).",
@@ -23647,7 +23645,8 @@
       "Mountain Project, voie 105874557 (Direct North Buttress) pour la description du Kat Walk",
       "Pas d'itinéraire Camptocamp trouvé (recherche du 21/12/2026)",
       "Première ascension : W. Harding, F. Tarver, C. Holden et J. Whitmer, 1954 ; en libre : F. Sacherer et J. Bridwell, 1964 (MP)"
-    ]
+    ],
+    "envie": 3
   },
   {
     "id": "middle-cathedral-rock-direct-north-buttress",
@@ -23686,9 +23685,7 @@
     "ambiance": "Granite excellent dans l'ensemble (C2C). Première moitié en dalles et fissures (finesse, protection pas toujours facile), seconde moitié en cheminées et off-widths (L1, L10, L11, L14 à L17) ; itinéraire difficile à trouver (MP).",
     "equipement": "trad",
     "cote_equipement": "P4",
-    "statut": "a_etudier",
-    "statut_suggere": "bientot",
-    "raison_suggestion": "5.10b avec dalles en 5.9 R, cheminées et Grade V : nettement au-dessus de notre niveau actuel.",
+    "statut": "bientot",
     "projet": "Road trip USA",
     "approche": "Parking des Cathedrals. Sentier vers la paroi qui rejoint un bon chemin suivi vers la droite ; laisser 2 sentes signalées (panneaux mousqueton), prendre la 3e. Départ dans un dièdre-cheminée, 10 m à gauche du pilier N, sur le bord droit de Middle Cathedral (C2C, MP).",
     "descente": "Kat Walk : monter 15-30 m au-dessus de la fin de la voie, puis traverser en descendant vers la gauche sur une vire en dalle (traverser tout de suite à gauche mène au-dessus d'un cirque sans issue). Remonter une longueur dans les buissons jusqu'aux relais de rappel du couloir (MP). Env. 1 h de Kat Walk puis 1 h jusqu'au parking (C2C 2013). Rappel de la voie possible jusqu'à R8 (au-delà de R6 il faut laisser du matériel).",
@@ -23804,7 +23801,8 @@
       "Commentaires Mountain Project (18/01/2025 au 22/07/2025)",
       "Camptocamp, itinéraire 170718, consulté le 21/12/2026 ; sorties C2C 474292 (06/11/2013) et 170852 (24/05/2009)",
       "Première ascension : Yvon Chouinard et Steve Roper, 06/1962 ; en libre : Frank Sacherer et Eric Beck, 1965 (MP)"
-    ]
+    ],
+    "envie": 3
   },
   {
     "id": "fairview-dome-regular-route",
@@ -23843,9 +23841,7 @@
     "ambiance": "Granite excellent de Tuolumne ; fissures à doigts et à mains, dièdres, toits, puis dalles faciles. Relais tous à construire (friends, sangles) (C2C 2023).",
     "equipement": "trad",
     "cote_equipement": "P3",
-    "statut": "a_etudier",
-    "statut_suggere": "bientot",
-    "raison_suggestion": "Trois longueurs soutenues en 5.8-5.9 en fissure, entièrement à protéger : un cran au-dessus de nos 5b actuels.",
+    "statut": "bientot",
     "projet": "Road trip USA",
     "approche": "Courte (env. 25 min en 2018, C2C). Grand parking au sud de la route (Tioga Road), sentiers balisés vers les dalles au pied du dôme, puis dalles en 3e classe jusqu'au départ (MP). Le point d'accès C2C « Tuolumne Meadows » est plus loin à l'est.",
     "descente": "À pied par l'arrière du dôme, puis revenir presque jusqu'au départ pour retrouver les sentiers vers la route (MP). Mers de dalles en 4e-5e classe : itinéraire difficile à trouver et dangereux de nuit (retour MP 2026). Raide, attention à la chute (C2C 2014).",
@@ -23928,7 +23924,8 @@
       "Commentaires Mountain Project (14/09/2025 au 13/07/2026)",
       "Camptocamp, itinéraire 352662, consulté le 21/12/2026 ; sorties C2C 1582548 (05/09/2023), 1024096 (08/06/2018), 802276 (03/08/2016), 538677 (09/06/2014), 535651 (07/06/2014), 352663 (03/06/2012)",
       "Première ascension : Wally Reed et Chuck Pratt, 08/1958 ; en libre : Steve Roper et Mark Powell, 1962 (MP)"
-    ]
+    ],
+    "envie": 3
   },
   {
     "id": "pywiack-dome-dike-route",
@@ -23955,9 +23952,7 @@
     "ambiance": "Dalle de granite de Tuolumne, filons (dikes) et knobs, passages polis dorés au crux (MP). Voie peu parcourue (retour MP 2026).",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "bientot",
-    "raison_suggestion": "5.9 R en dalle avec des chutes potentielles de 20 m : au-dessus de notre niveau et très engagé.",
+    "statut": "bientot",
     "projet": "Road trip USA",
     "approche": "Non décrite sur la page MP (à vérifier). La voie suit les filons de l'extrémité droite de Pywiack Dome.",
     "descente": "La plupart des cordées redescendent en rappel depuis le relais de R5 (sous le mur final), avec 2 cordes, en suivant les relais de la voie Needle Spoon (MP). Le mur final peut se sortir par une fissure large. Notre corde double de 60 m convient.",
@@ -24015,7 +24010,8 @@
       "Commentaires Mountain Project (01/07/2021 au 14/08/2026)",
       "Pas d'itinéraire Camptocamp trouvé (recherche du 21/12/2026)",
       "Première ascension : Tom Gerughty, Roger Evje, Dave Meeks, 08/1966 (MP)"
-    ]
+    ],
+    "envie": 3
   },
   {
     "id": "pennyroyal-arches-euphoria",
@@ -24042,9 +24038,7 @@
     "ambiance": "Dièdres et face en granite, assez végétalisé et terreux (retours MP), un peu de lichen.",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "engagee",
-    "raison_suggestion": "Dans notre niveau (5.7) mais sans aucun point en place et avec une longueur en 5.5 R peu protégée.",
+    "statut": "engagee",
     "projet": "Road trip USA",
     "approche": "Non décrite sur la page MP (à vérifier). Repérer les trois dièdres côte à côte à gauche de la grande arche surplombante : Euphoria est celui du milieu (MP).",
     "descente": "En rappel : depuis un relais à anneau juste sous le premier groupe d'arbres à droite du sommet de L4 (retour MP 2018), jusqu'à un relais sur 2 spits, puis encore 3 rappels de 60 m ; le dernier, à droite, passe un court moment dans le vide au-dessus de l'arche. 2 cordes de 60 m (MP) : notre corde double convient.",
@@ -24098,7 +24092,8 @@
       "Commentaires Mountain Project (28/06/2014 au 13/09/2025)",
       "Pas d'itinéraire Camptocamp trouvé (recherche du 21/12/2026)",
       "Première ascension : Wayne Merry, Jack Miller, Tom Gerughty, 08/1969 (MP)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "stately-pleasure-dome-great-white-book",
@@ -24125,9 +24120,7 @@
     "ambiance": "Granite de Tuolumne au bord du lac Tenaya ; grand dièdre (« livre ») à fissure large peu raide, puis dalles (MP).",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "materiel",
-    "raison_suggestion": "Fissure large qui demande des friends de 13-15 cm (#4 à #6) qu'on n'a pas ; sans eux, run-outs importants en 5.6 R.",
+    "statut": "materiel",
     "projet": "Road trip USA",
     "approche": "Se garer au bord de la route, entre le dôme et le lac ; le dièdre est bien visible si l'on n'est pas à l'extrémité est du dôme (MP).",
     "descente": "Non décrite sur la page MP (à vérifier). Quelques spits de relais en place (MP) ; une sortie possible passe par un relais sur spits de South Crack (retour MP 2026).",
@@ -24187,7 +24180,8 @@
       "Commentaires Mountain Project (19/10/2025 au 20/07/2026)",
       "Pas d'itinéraire Camptocamp trouvé (recherche du 21/12/2026)",
       "Première ascension : Hope Morehouse, Jim Baldwin, Jeff Foott, 1962 (MP)"
-    ]
+    ],
+    "envie": 1
   },
   {
     "id": "the-book-pear-buttress",
@@ -24219,9 +24213,7 @@
     "ambiance": "Granite de Lumpy Ridge ; fissures fines puis à mains, écaille, toit en dülfer, sortie par une grotte.",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "bientot",
-    "raison_suggestion": "5.8 en trad avec un départ en 5.7 R sans protection sur 6 m : au-dessus de notre niveau actuel en grande voie.",
+    "statut": "bientot",
     "projet": "Road trip USA",
     "approche": "Le départ est à peu près là où finit le sentier d'approche (prendre la branche de droite juste avant le rocher). Démarrer à une écaille propre tournée vers la droite, juste à droite d'une zone cassée ; 5 m à droite, l'écaille plus fine de L1 de Loose Ends (MP).",
     "descente": "Désescalade (3e/4e classe) : partir vers l'E depuis le sommet et suivre une sente de grimpeurs qui ramène au pied (MP). Un retour 2026 conseille de remonter d'abord 3 à 5 m avant de partir à droite (plus sûr que la vire fine en dessous) ; par la Hurley Traverse, un rappel sur arbre (sangle en place, une corde de 70 m suffit) puis des cairns.",
@@ -24276,7 +24268,8 @@
       "Commentaires Mountain Project (jusqu'au 09/09/2026)",
       "Camptocamp, itinéraire 1874738 (fiche quasi vide, renvoie vers MP), consulté le 21/12/2026 ; sortie C2C 1874739 (31/05/2018)",
       "Première ascension : Layton Kor (MP)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "ypsilon-mountain-blitzen-ridge",
@@ -24303,9 +24296,7 @@
     "ambiance": "Granite de très bonne qualité, arête de plus en plus effilée (« trottoir de granite »), grande exposition sur la gauche.",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "bientot",
-    "raison_suggestion": "Techniquement facile (5.4) mais longue course alpine engagée, exposée aux orages, à faire vite en corde tendue : à garder pour plus d'expérience en montagne.",
+    "statut": "faisable",
     "projet": "Road trip USA",
     "approche": "Départ très tôt du trailhead de Lawn Lake. Monter au lac Ypsilon, puis un petit sentier vers le NO en direction des Spectacle Lakes ; dans le cirque, éviter les lacs en coupant à droite, droit dans un pierrier jusqu'au début de l'arête (MP).",
     "descente": "Plusieurs options selon les retours MP : sentier vers le trailhead de Chapin (des grimpeurs y laissent des vélos pour redescendre à la voiture, 2026) ; par le sommet du Chiquita puis son arête E (2e classe maxi, 2026) ; le versant S (South Slope) est déconseillé : sentier disparu, pierrier très instable et forêt dense (2025).",
@@ -24329,7 +24320,8 @@
       "Commentaires Mountain Project (jusqu'au 03/10/2026)",
       "Pas d'itinéraire sur Camptocamp (recherche du 21/12/2026)",
       "Première ascension : Brooks, Ehlert, Fedson, Walker, Ritterbush, 1958 (MP)"
-    ]
+    ],
+    "envie": 3
   },
   {
     "id": "spearhead-north-ridge",
@@ -24356,9 +24348,7 @@
     "ambiance": "Beau granite ; rigole, dalles et grooves faciles puis dièdres et fissures en haut de l'arête.",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "engagee",
-    "raison_suggestion": "Dans le niveau (5.6) mais départ en dalle peu protégé, itinéraire à trouver et ambiance alpine.",
+    "statut": "faisable",
     "projet": "Road trip USA",
     "approche": "Parking du trailhead de Glacier Gorge Junction, sentier jusqu'à Black Lake (env. 8 km). De là, sente non balisée vers l'E jusqu'à la limite des arbres, puis traverser jusqu'au pied de la face NE. La voie part de l'angle NO : bien choisir le départ (des cordées se sont égarées en terrain bien plus dur) ; chercher un groove marqué au-dessus d'une dalle près du point le plus haut du pied (MP).",
     "descente": "Par des pentes en 3e classe côté SO : descendre nettement vers le SO pour éviter les barres, par dalles et pierriers, puis contourner jusqu'au pied (MP). Un retour 2022 conseille de dépasser le couloir herbeux avant de descendre (quelques cairns).",
@@ -24382,7 +24372,8 @@
       "Commentaires Mountain Project (jusqu'au 26/08/2026)",
       "Pas d'itinéraire sur Camptocamp (recherche du 21/12/2026)",
       "Première ascension : Pete Soby, Charles Schobinger, 1958 (MP, d'après Gillett, avec un point d'interrogation)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "sharkstooth-east-gully",
@@ -24409,9 +24400,7 @@
     "ambiance": "Granite, couloir et ressauts successifs, puis arête très aérienne en L4 (vue sur Sky Pond).",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "5.4 bien en dessous de notre niveau ; attention au rocher instable, à l'altitude et aux cordées qui descendent par le même couloir.",
+    "statut": "faisable",
     "projet": "Road trip USA",
     "approche": "Monter au col entre le Sharkstooth et le Petit Grepon, puis remonter le côté E du Sharkstooth (MP). L'approche par le pierrier de The Gash est pénible (retour 2014).",
     "descente": "4 rappels avec une corde simple de 60 m jusqu'au départ (MP) ; un grimpeur (2019) se demande s'il ne faut pas deux cordes (même descente que d'autres voies). Bloc instable à la fin du 1er rappel (MP).",
@@ -24465,7 +24454,8 @@
       "Mountain Project, secteur Sharkstooth (https://www.mountainproject.com/area/105745133/sharkstooth) : altitude",
       "Pas d'itinéraire sur Camptocamp (recherche du 21/12/2026)",
       "Première ascension : inconnue (MP)"
-    ]
+    ],
+    "envie": 3
   },
   {
     "id": "sharkstooth-northeast-ridge",
@@ -24492,9 +24482,7 @@
     "ambiance": "Bon granite, arête directe ; écaille en dülfer, dièdres, fissure à doigts, fissure large en L5 ; quelques blocs instables en L6.",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "5.6 qui se protège bien avec notre rack, rappels faisables avec notre 70 m ; mais longue journée alpine et monde en été.",
+    "statut": "faisable",
     "projet": "Road trip USA",
     "approche": "Depuis le sentier d'Andrews Glacier, remonter The Gash (grand pierrier) vers le S. Passer à l'E du long aileron rocheux qui descend de l'arête NE et monter sur de grandes vires (MP). Approche env. 3 h pour une cordée efficace (MP). Névé encore à traverser dans The Gash selon un retour 2025 (crampons légers appréciés) ; neige évitable le 12/07/2026.",
     "descente": "Vers le SE depuis le sommet, petit couloir jusqu'aux anneaux de rappel : 3 rappels de 50-60 m jusqu'au haut de The Gash (MP, deuxième corde conseillée). Retours 2026 : une corde simple de 70 m suffit sans désescalade. Beaucoup de pierres tombent en lançant les cordes : prévenir les cordées dessous.",
@@ -24562,7 +24550,8 @@
       "Mountain Project, secteur Sharkstooth (https://www.mountainproject.com/area/105745133/sharkstooth) : GPS et altitude",
       "Pas d'itinéraire sur Camptocamp (recherche du 21/12/2026)",
       "Première ascension : inconnue (MP)"
-    ]
+    ],
+    "envie": 3
   },
   {
     "id": "the-diamond-casual-route",
@@ -24589,9 +24578,7 @@
     "ambiance": "Grande paroi de granite en haute altitude ; fissures, dièdre à mains, cheminée étroite (squeeze) à env. 4200 m, exposition énorme.",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "bientot",
-    "raison_suggestion": "5.10a et 5.9 en trad, Grade IV vers 4000 m avec approche de 3-4 h et retraite longue : bien au-dessus de notre niveau actuel.",
+    "statut": "bientot",
     "projet": "Road trip USA",
     "approche": "Retour MP 2026 : compter 3 à 4 h d'approche. Accès à Broadway Ledge par une cheminée au rocher très mauvais (ne pas la faire sans corde si on ne la connaît pas). Pied de la paroi : névé, retour par le lac Chasm (MP).",
     "descente": "Depuis Table Ledge : soit Diamond Rappel Route (5 rappels doubles jusqu'à Broadway, puis 4 rappels jusqu'au névé dont les 3 derniers en double, deux cordes de 60 m), soit sommet par le haut de Kiener's puis Cables Route (3e classe, un pas de 5.4 à désescalader ou 1-2 rappels), puis Boulderfield et sentier (MP).",
@@ -24670,7 +24657,8 @@
       "Mountain Project, secteur The Diamond (https://www.mountainproject.com/area/105744826/the-diamond) : GPS",
       "Camptocamp : sommet Longs Peak (point 227260, 4346 m), pas d'itinéraire pour la Casual Route (recherche du 21/12/2026)",
       "Première ascension : Duncan Ferguson, Chris Reveley, 1977 (MP)"
-    ]
+    ],
+    "envie": 3
   },
   {
     "id": "longs-peak-keyhole-ridge",
@@ -24697,9 +24685,7 @@
     "ambiance": "Arête et face E de tours successives, rocher souvent sale et instable, haute altitude.",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "bientot",
-    "raison_suggestion": "Cotation basse mais course alpine à 4300 m, itinéraire difficile à trouver et gros bloc instable signalé à la désescalade : à garder pour plus tard.",
+    "statut": "bientot",
     "projet": "Road trip USA",
     "approche": "Sentier de Longs Peak jusqu'au Boulderfield puis au Keyhole (refuge-abri). Du Keyhole, monter vers le S la rampe de la face E jusque sous le False Keyhole, puis tout droit (éventuellement encordé) jusqu'au panneau d'avertissement aux randonneurs (MP).",
     "descente": "Non décrite sur la fiche MP de la voie. Sur Camptocamp, la voie normale de Longs Peak est la « Keyhole route » (itinéraire 1022807) : à étudier.",
@@ -24723,6 +24709,7 @@
       "Commentaires Mountain Project (jusqu'au 22/09/2026)",
       "Camptocamp : sommet Longs Peak (point 227260, 4346 m) et itinéraire Keyhole route (1022807), pas d'itinéraire pour Keyhole Ridge (recherche du 21/12/2026)",
       "Première ascension : Alexander et Smith, 1924 (MP)"
-    ]
+    ],
+    "envie": 3
   }
 ]
