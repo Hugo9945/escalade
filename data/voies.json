@@ -23593,5 +23593,1136 @@
       "Pas trouvée sur Camptocamp (recherche du 18/12/2026)"
     ],
     "envie": 3
+  },
+  {
+    "id": "middle-cathedral-rock-north-buttress",
+    "nom": "Middle Cathedral Rock – North Buttress",
+    "sous_titre": "Grande voie historique (Grade V) de 18 longueurs sur la face nord, descente par le Kat Walk",
+    "massif": "Californie (États-Unis)",
+    "secteur": "Yosemite Valley – Middle Cathedral Rock",
+    "coordonnees": {
+      "lat": 37.7165,
+      "lon": -119.6363,
+      "repere": "Point GPS de Middle Cathedral Rock sur Mountain Project (le même pour North Buttress et DNB) : approximatif, pied de voie à vérifier"
+    },
+    "parkings": [],
+    "camptocamp": [],
+    "objectif": "Première grande voie de Middle Cathedral Rock : 18 longueurs (env. 600 m) qui suivent les faiblesses de la face, beaucoup de passages en 3e-4e classe entre de courts crux en 5.9-5.10a. Plus facile et mieux protégée que la DNB, mais très longue journée avec une descente compliquée (Kat Walk). Première ascension : W. Harding, F. Tarver, C. Holden, J. Whitmer, 1954 ; en libre : F. Sacherer et J. Bridwell, 1964 (MP).",
+    "cotation_globale": "",
+    "cotation_libre_max": "≈ 6a (5.10a US)",
+    "cotation_obligatoire": "",
+    "engagement": "Grade V (échelle US : durée/engagement) ; parfois ramené à IV par les cordées rapides (MP). Itinéraire sinueux, recherche d'itinéraire délicate.",
+    "hauteur": "env. 606 m (2000 ft)",
+    "nb_longueurs": "18",
+    "orientation": "N",
+    "duree": "1 jour (très longue journée)",
+    "ambiance": "Granite du Yosemite ; longueurs variées (fissures, dièdres, petite cheminée, dalle équipée de spits en L15) entrecoupées de vires boisées et de 3e-4e classe. À l'ombre toute la journée en été (retours MP). Blocs et écailles instables sur les vires (retour MP).",
+    "equipement": "trad",
+    "cote_equipement": "",
+    "statut": "a_etudier",
+    "statut_suggere": "bientot",
+    "raison_suggestion": "5.10a en trad sur 18 longueurs (Grade V) avec une descente longue et délicate : au-dessus de notre niveau actuel.",
+    "projet": "Road trip USA",
+    "approche": "Env. 30 min (retour MP). Parking des Cathedrals (Southside Drive). La voie commence assez loin à l'ouest de la base du vrai pilier nord et de la DNB, à droite d'une dalle effondrée (MP).",
+    "descente": "Par le « Kat Walk » : remonter 15-30 m au-dessus de la fin de la voie, puis suivre en descendant vers la gauche un système de vires en dalle ; remonter une longueur dans les buissons jusqu'aux relais de rappel du couloir (description MP de la DNB). Début du Kat Walk délicat à trouver ; env. 2 h de descente (retour MP 2022). À ne pas faire de nuit. Option : continuer au sommet de Middle Cathedral et descendre par le Gunsight (retour MP).",
+    "materiel": "Rack standard jusqu'au Camalot #3 (MP). Retour 2022 : double jeu de friends, 2 × #3, quelques micro-friends et micro-câblés (peu servis). Notre rack convient. Frontale conseillée.",
+    "horaires": "Retour MP 2022 : env. 11 h voiture-voiture (30 min d'approche, 2 h de descente par le Kat Walk et le couloir).",
+    "notes": "",
+    "longueurs": [],
+    "strategie": [
+      "Partir à la première lumière : le vrai crux est d'être assez rapide pour faire le Kat Walk de jour (MP).",
+      "L1-L5 rapides (beaucoup de 3e-4e classe) ; puis traversée à droite vers une fissure cachée en 5.9 exposée (L6), crux en L11 (face raide et soutenue, plusieurs fissures possibles, facile de se tromper), L15 dalle sur spits ramenée à 5.9 (MP).",
+      "On peut grouper des longueurs avec une corde de 60 ou 70 m, mais l'itinéraire serpente (tirage) (MP).",
+      "Les 5.9 de la voie se rapprochent du 5.10 : bien les anticiper (retour MP 2025)."
+    ],
+    "retex": [
+      "19/04/2026 (MP) : un grimpeur se souvient de trois courts passages en 5.10 « modéré » ; sortie au sommet de Middle Cathedral et descente par le Gunsight.",
+      "10/08/2025 (MP) : longue, historique et complexe, à l'ombre en été ; « vrai Grade V » ; début du Kat Walk (depuis Thirsty Spire) difficile à trouver ; facile de se tromper au crux de L11.",
+      "16/10/2022 (MP) : env. 11 h voiture-voiture ; L1-L4 et L7-L8 en corde tendue ; nombreux blocs et écailles instables sur les vires ; L12 (dalle sur spit) agréable."
+    ],
+    "images": [],
+    "sources": [
+      "Mountain Project, voie 105915955 (https://www.mountainproject.com/route/105915955/north-buttress), consultée le 21/12/2026",
+      "Commentaires Mountain Project (16/10/2022 au 19/04/2026)",
+      "Mountain Project, voie 105874557 (Direct North Buttress) pour la description du Kat Walk",
+      "Pas d'itinéraire Camptocamp trouvé (recherche du 21/12/2026)",
+      "Première ascension : W. Harding, F. Tarver, C. Holden et J. Whitmer, 1954 ; en libre : F. Sacherer et J. Bridwell, 1964 (MP)"
+    ]
+  },
+  {
+    "id": "middle-cathedral-rock-direct-north-buttress",
+    "nom": "Middle Cathedral Rock – Direct North Buttress (DNB)",
+    "sous_titre": "Très grande classique trad (Grade V) de 17 longueurs, dalles engagées puis cheminées",
+    "massif": "Californie (États-Unis)",
+    "secteur": "Yosemite Valley – Middle Cathedral Rock",
+    "coordonnees": {
+      "lat": 37.7165,
+      "lon": -119.6363,
+      "repere": "Point GPS de Middle Cathedral Rock sur Mountain Project (le même pour North Buttress et DNB) : approximatif, pied de voie à vérifier"
+    },
+    "parkings": [
+      {
+        "nom": "Cathedrals parking",
+        "lat": 37.72119,
+        "lon": -119.64004,
+        "altitude": 1200
+      }
+    ],
+    "camptocamp": [
+      {
+        "titre": "Middle Cathedral Rock : Direct North Buttress (DNB)",
+        "url": "https://www.camptocamp.org/routes/170718"
+      }
+    ],
+    "objectif": "Grande classique historique du Yosemite : 17 longueurs (env. 515-600 m) jusqu'au 5.10b, d'abord en dalle et fissures peu protégées, puis une longue série de cheminées et off-widths ; descente par le Kat Walk. Première ascension : Yvon Chouinard et Steve Roper, 06/1962 ; en libre : Frank Sacherer et Eric Beck, 1965 (MP).",
+    "cotation_globale": "TD+",
+    "cotation_libre_max": "≈ 6a/6b (5.10 US) ; crux 5.10b ≈ 6a++ (MP) ; 6b+ sur C2C",
+    "cotation_obligatoire": "6a+ (C2C)",
+    "engagement": "Grade V (échelle US : durée/engagement) ; passages en 5.9 R (R = protection très espacée, chute dangereuse) et relais parfois médiocres (MP) ; engagement V sur C2C.",
+    "hauteur": "env. 515 m (1700 ft) ; 600 m de difficultés sur C2C",
+    "nb_longueurs": "17",
+    "orientation": "NE",
+    "duree": "1 jour (très longue journée, bivouac non prévu possible)",
+    "ambiance": "Granite excellent dans l'ensemble (C2C). Première moitié en dalles et fissures (finesse, protection pas toujours facile), seconde moitié en cheminées et off-widths (L1, L10, L11, L14 à L17) ; itinéraire difficile à trouver (MP).",
+    "equipement": "trad",
+    "cote_equipement": "P4",
+    "statut": "a_etudier",
+    "statut_suggere": "bientot",
+    "raison_suggestion": "5.10b avec dalles en 5.9 R, cheminées et Grade V : nettement au-dessus de notre niveau actuel.",
+    "projet": "Road trip USA",
+    "approche": "Parking des Cathedrals. Sentier vers la paroi qui rejoint un bon chemin suivi vers la droite ; laisser 2 sentes signalées (panneaux mousqueton), prendre la 3e. Départ dans un dièdre-cheminée, 10 m à gauche du pilier N, sur le bord droit de Middle Cathedral (C2C, MP).",
+    "descente": "Kat Walk : monter 15-30 m au-dessus de la fin de la voie, puis traverser en descendant vers la gauche sur une vire en dalle (traverser tout de suite à gauche mène au-dessus d'un cirque sans issue). Remonter une longueur dans les buissons jusqu'aux relais de rappel du couloir (MP). Env. 1 h de Kat Walk puis 1 h jusqu'au parking (C2C 2013). Rappel de la voie possible jusqu'à R8 (au-delà de R6 il faut laisser du matériel).",
+    "materiel": "Friends jusqu'au #3, un spit au crux (MP) ; C2C : bon jeu de friends variés, des petits pour le début et des plus gros pour les cheminées de la fin, frontale, vêtements de bivouac. Notre rack convient sur le papier (rien au-dessus du #3 demandé) ; les cheminées larges seront peu protégées.",
+    "horaires": "Sortie C2C 2013 : attaque 5 h, sommet vers 15 h 30, 2 h de descente. Sortie C2C 2009 : 9 h dans la voie, abandon à R10.",
+    "notes": "",
+    "longueurs": [
+      {
+        "titre": "Direct North Buttress (cotations C2C ; L10 à L17 décrites par ouï-dire sur C2C)",
+        "lignes": [
+          {
+            "n": "L1",
+            "cotation": "≈ 5a (5.7)",
+            "longueur": null,
+            "cheminement": "Cheminée-dièdre évasée et polie, réputée très « sandbag ». Relais sur 3 pitons (C2C). Variante 5.8 sur le pilier à droite (MP)."
+          },
+          {
+            "n": "L2",
+            "cotation": "≈ 4c (5.6)",
+            "longueur": null,
+            "cheminement": "Fin du dièdre jusqu'au sommet du bloc, relais 2 spits ; L1+L2 en une longueur de 55-60 m (C2C)."
+          },
+          {
+            "n": "L3",
+            "cotation": "≈ 6a/6b (5.10)",
+            "longueur": null,
+            "cheminement": "Dièdre puis traversée à gauche sans protection, rétablissement sur spit sur dalle lisse (crux, protégé par spit) ; relais 2 spits (C2C, MP)."
+          },
+          {
+            "n": "L4",
+            "cotation": "≈ 5c (5.9 R)",
+            "longueur": null,
+            "cheminement": "Dalle peu protégée vers la gauche, fissures, puis traversée descendante à droite ; relais 2 spits (C2C, MP)."
+          },
+          {
+            "n": "L5",
+            "cotation": "≈ 6a+ (5.10b)",
+            "longueur": null,
+            "cheminement": "Fissure jusqu'au toit puis traversée descendante en dülfer à gauche (protéger pour le second) ; relais 2 spits (C2C)."
+          },
+          {
+            "n": "L6",
+            "cotation": "≈ 6a (5.10a)",
+            "longueur": null,
+            "cheminement": "Système de fissures sur 30 m puis traversée à gauche vers de grosses vires ; relais sur un gros bloc (C2C)."
+          },
+          {
+            "n": "L7",
+            "cotation": "≈ 6a (5.10a)",
+            "longueur": null,
+            "cheminement": "Traversée à gauche sans protection jusqu'à une vire, puis fissure (C2C) ; dalle 5.7 engagée (MP)."
+          },
+          {
+            "n": "L8",
+            "cotation": "≈ 5b (5.8)",
+            "longueur": null,
+            "cheminement": "Vires vers la droite, traversée descendante de 5 m puis tout droit (C2C) ; traversée de 15 m (MP)."
+          },
+          {
+            "n": "L9",
+            "cotation": "≈ 5c (5.9)",
+            "longueur": null,
+            "cheminement": "Vers la gauche par un gros bloc détaché (MP : éviter un gros bloc instable) ; relais sur 1 piton (C2C)."
+          },
+          {
+            "n": "L10",
+            "cotation": "≈ 5b (5.8)",
+            "longueur": null,
+            "cheminement": "Grande cheminée ouverte (C2C) ; la sortie C2C 2009 a renoncé ici."
+          },
+          {
+            "n": "L11",
+            "cotation": "≈ 5a (5.7)",
+            "longueur": null,
+            "cheminement": "Cheminée évasée (C2C, MP)."
+          },
+          {
+            "n": "L12",
+            "cotation": "≈ 6a (5.10a)",
+            "longueur": null,
+            "cheminement": "Sortir de la cheminée vers la droite (C2C)."
+          },
+          {
+            "n": "L13",
+            "cotation": "≈ 5c (5.9)",
+            "longueur": null,
+            "cheminement": "Fissure à mains (C2C)."
+          },
+          {
+            "n": "L14-L17",
+            "cotation": "≈ 4c à 5b (5.6-5.8)",
+            "longueur": null,
+            "cheminement": "Cheminées de plus en plus raides et étroites (squeeze), plus dures que leur cotation selon les retours (MP)."
+          }
+        ]
+      }
+    ],
+    "strategie": [
+      "Partir très tôt : beaucoup de cordées font demi-tour en R5-R6 et redescendent en rappel ; ne pas traverser le Kat Walk de nuit (MP).",
+      "Le crux 5.10b (L3) est l'une des longueurs les plus faciles ; les vraies difficultés : dalles peu protégées, recherche d'itinéraire et cheminées de la fin (MP).",
+      "Rocher au soleil le matin, assez vite à l'ombre (C2C 2009)."
+    ],
+    "retex": [
+      "22/07/2025 (MP) : « un 5.10+ pour grimpeurs de 5.12 » : relais douteux, beaucoup de grimpe en pleine face avec une protection moyenne et un itinéraire flou ; très engageant.",
+      "17/04/2025 (MP) : la 1re longueur serait l'une des plus grosses « sandbag » de la vallée.",
+      "18/01/2025 (MP) : souvenir de 1986 : seconde moitié retorse, cheminées « 5.6 » pénibles, fourmis ; bivouac imprévu faute de trouver le Kat Walk, sortie par le sommet et le couloir.",
+      "06/11/2013 (C2C) : 1re partie en dalle qui demande de la finesse et pas toujours facile à protéger, 2e partie en cheminée plus fastidieuse ; très bon rocher ; attaque 5 h, sommet 15 h 30.",
+      "24/05/2009 (C2C) : départ tardif, abandon à R10 (première cheminée en 5.8 lisse et étroite) ; traversée de 10 m sans point en L3, L7 engagée ; descente en rappel sur le matériel en place."
+    ],
+    "images": [],
+    "sources": [
+      "Mountain Project, voie 105874557 (https://www.mountainproject.com/route/105874557/direct-north-buttress-dnb), consultée le 21/12/2026",
+      "Commentaires Mountain Project (18/01/2025 au 22/07/2025)",
+      "Camptocamp, itinéraire 170718, consulté le 21/12/2026 ; sorties C2C 474292 (06/11/2013) et 170852 (24/05/2009)",
+      "Première ascension : Yvon Chouinard et Steve Roper, 06/1962 ; en libre : Frank Sacherer et Eric Beck, 1965 (MP)"
+    ]
+  },
+  {
+    "id": "fairview-dome-regular-route",
+    "nom": "Fairview Dome – Regular Route",
+    "sous_titre": "Grande classique en fissures sur la face N du plus grand dôme de Tuolumne",
+    "massif": "Californie (États-Unis)",
+    "secteur": "Tuolumne Meadows – Fairview Dome",
+    "coordonnees": {
+      "lat": 37.87279,
+      "lon": -119.40427,
+      "repere": "Coordonnées GPS de la voie sur Mountain Project (à vérifier)"
+    },
+    "parkings": [
+      {
+        "nom": "Tuolumne Meadows",
+        "lat": 37.87606,
+        "lon": -119.3553,
+        "altitude": 2627
+      }
+    ],
+    "camptocamp": [
+      {
+        "titre": "Fairview Dome : Regular Route",
+        "url": "https://www.camptocamp.org/routes/352662"
+      }
+    ],
+    "objectif": "Voie des « 50 Classic Climbs of North America » : env. 7 longueurs de fissures soutenues en 5.7-5.9, puis 4 longueurs faciles jusqu'au sommet du dôme (env. 400 m). Sans run-out selon C2C. Première ascension : Wally Reed et Chuck Pratt, 08/1958 ; en libre : Steve Roper et Mark Powell, 1962 (MP).",
+    "cotation_globale": "TD-",
+    "cotation_libre_max": "≈ 5c (5.9 US)",
+    "cotation_obligatoire": "5c (C2C)",
+    "engagement": "Grade III (échelle US : durée/engagement) ; III sur C2C.",
+    "hauteur": "env. 394 m (1300 ft) ; 275 m de difficultés et 400 m de dénivelé sur C2C ; sommet à 2950 m (C2C)",
+    "nb_longueurs": "12 (MP) ; 7 longueurs d'escalade sur C2C",
+    "orientation": "N",
+    "duree": "1 jour",
+    "ambiance": "Granite excellent de Tuolumne ; fissures à doigts et à mains, dièdres, toits, puis dalles faciles. Relais tous à construire (friends, sangles) (C2C 2023).",
+    "equipement": "trad",
+    "cote_equipement": "P3",
+    "statut": "a_etudier",
+    "statut_suggere": "bientot",
+    "raison_suggestion": "Trois longueurs soutenues en 5.8-5.9 en fissure, entièrement à protéger : un cran au-dessus de nos 5b actuels.",
+    "projet": "Road trip USA",
+    "approche": "Courte (env. 25 min en 2018, C2C). Grand parking au sud de la route (Tioga Road), sentiers balisés vers les dalles au pied du dôme, puis dalles en 3e classe jusqu'au départ (MP). Le point d'accès C2C « Tuolumne Meadows » est plus loin à l'est.",
+    "descente": "À pied par l'arrière du dôme, puis revenir presque jusqu'au départ pour retrouver les sentiers vers la route (MP). Mers de dalles en 4e-5e classe : itinéraire difficile à trouver et dangereux de nuit (retour MP 2026). Raide, attention à la chute (C2C 2014).",
+    "materiel": "Rack standard jusqu'au Camalot #3, plus double jeu de câblés pour les 120 m de corde tendue (MP). C2C 2023 : double jeu jusqu'au #2, un #3, un jeu de câblés et quelques sangles, tout a servi. Notre rack convient. Corde de 70 m conseillée (relais plus loin, échappatoire depuis la Crescent Ledge).",
+    "horaires": "Sortie C2C 2018 : voiture 10 h 15, pied 10 h 40, R3 12 h 38, sommet 15 h 20, voiture 16 h 30. C2C 2016 : 5 h dans la voie avec des bouchons.",
+    "notes": "",
+    "longueurs": [
+      {
+        "titre": "Regular Route (MP)",
+        "lignes": [
+          {
+            "n": "L1",
+            "cotation": "≈ 5c (5.9)",
+            "longueur": 60,
+            "cheminement": "Dülfer puis fissure à doigts ; relais sur petite plate-forme ou plus haut sur une grande vire avec un pin (MP). Crux de la voie, souvent glissant/humide (retours)."
+          },
+          {
+            "n": "L2",
+            "cotation": "≈ 5b (5.8)",
+            "longueur": null,
+            "cheminement": "Fissure à mains jusqu'à une poche large, puis vire (MP)."
+          },
+          {
+            "n": "L3",
+            "cotation": "≈ 5b (5.8)",
+            "longueur": 60,
+            "cheminement": "Fissure à doigts soutenue (5.7) à travers deux petits toits jusqu'à une vire (MP)."
+          },
+          {
+            "n": "L4",
+            "cotation": "≈ 5b (5.8)",
+            "longueur": null,
+            "cheminement": "Fissures ténues tout droit (là où se trouvait une grande écaille blanche), puis à droite par deux pitons jusqu'à la grande « Crescent Ledge » (MP)."
+          },
+          {
+            "n": "L5",
+            "cotation": "≈ 4c (5.6)",
+            "longueur": null,
+            "cheminement": "Dièdre à gauche de la vire, de plus en plus dur ; ou traversée à gauche vers les écailles en 5.5 R (MP)."
+          },
+          {
+            "n": "L6",
+            "cotation": "≈ 5a (5.7) ou 5c (5.9)",
+            "longueur": null,
+            "cheminement": "Autre dièdre vers la gauche ; au raide, sortir à droite sur des knobs ; dülfer à droite du toit (5.7) ou direct au piton (5.9) (MP)."
+          },
+          {
+            "n": "L7",
+            "cotation": "≈ 5a (5.7) puis 4a",
+            "longueur": null,
+            "cheminement": "Vires vers la droite en restant au plus facile (MP)."
+          },
+          {
+            "n": "L8-L11",
+            "cotation": "≈ 3a à 4c (5.0-5.6)",
+            "longueur": null,
+            "cheminement": "Env. 120 m de terrain facile, en corde tendue si possible (MP) ; terrain alpin « paumatoire » selon C2C 2023."
+          }
+        ]
+      }
+    ],
+    "strategie": [
+      "Très fréquentée : partir tôt pour éviter les bouchons aux relais (C2C 2016).",
+      "Échappatoire possible depuis la Crescent Ledge (R4) en rappel, mais une corde de 60 m est trop courte : 70 m + cordelette de rappel conseillés (retour MP 2025).",
+      "Finir de jour : la descente par les dalles est très difficile à trouver de nuit (MP 2026).",
+      "L1 parfois humide début de saison ; névé résiduel au pied en juin 2014 (C2C)."
+    ],
+    "retex": [
+      "13/07/2026 (MP) : L1 pas extraordinaire mais crux ; L2 superbe et soutenue ; protection excellente partout, beaucoup de câblés.",
+      "22/04/2026 (MP) : descente de nuit très difficile, à la frontale, dans les dalles en 4e-5e classe.",
+      "14/09/2025 (MP) : retraite depuis la Crescent Ledge à cause des nuages : la corde de 60 m était trop courte de 2 m pour le relais suivant.",
+      "05/09/2023 (C2C) : 3 premières longueurs « mythiques », 60 m, fissures soutenues, crux de L1 mouillé ; relais sur friends ; descente aisée.",
+      "08/06/2018 (C2C) : très belle voie, excellent rocher ; car-to-car 6 h 15.",
+      "09/06/2014 (C2C) : relais sur friends ; avec une corde plus courte que 70 m, attention aux relais (L2 de 72 m) ; L1 un peu humide.",
+      "03/06/2012 (C2C) : un leader a chuté dans le passage 5.9 « glissant » (L3 selon le retour), la protection a tenu."
+    ],
+    "images": [],
+    "sources": [
+      "Mountain Project, voie 105847227 (https://www.mountainproject.com/route/105847227/regular-route), consultée le 21/12/2026",
+      "Commentaires Mountain Project (14/09/2025 au 13/07/2026)",
+      "Camptocamp, itinéraire 352662, consulté le 21/12/2026 ; sorties C2C 1582548 (05/09/2023), 1024096 (08/06/2018), 802276 (03/08/2016), 538677 (09/06/2014), 535651 (07/06/2014), 352663 (03/06/2012)",
+      "Première ascension : Wally Reed et Chuck Pratt, 08/1958 ; en libre : Steve Roper et Mark Powell, 1962 (MP)"
+    ]
+  },
+  {
+    "id": "pywiack-dome-dike-route",
+    "nom": "Pywiack Dome – The Dike Route",
+    "sous_titre": "Dalle à filons (dikes) très peu protégée, classique engagée de Tuolumne",
+    "massif": "Californie (États-Unis)",
+    "secteur": "Tuolumne Meadows – Pywiack Dome",
+    "coordonnees": {
+      "lat": 37.8453,
+      "lon": -119.444,
+      "repere": "Coordonnées GPS de la voie sur Mountain Project (à vérifier)"
+    },
+    "parkings": [],
+    "camptocamp": [],
+    "objectif": "5 longueurs d'adhérence sur un système de filons inclinés à gauche, sur l'extrémité droite de Pywiack Dome, équipées de quelques spits très espacés ; retour en rappel. Pas pour les grimpeurs peu sûrs en dalle (MP). Première ascension : Tom Gerughty, Roger Evje, Dave Meeks, 08/1966 (MP).",
+    "cotation_globale": "",
+    "cotation_libre_max": "≈ 5c (5.9 R US)",
+    "cotation_obligatoire": "",
+    "engagement": "R = protection très espacée, chute dangereuse : en L4, chutes possibles de 18 à 24 m (60-80 ft) en 5.8 à deux endroits et de 9 m en 5.9 ; les autres longueurs sont aussi très peu protégées (MP).",
+    "hauteur": "",
+    "nb_longueurs": "6 (MP) ; 5 décrites, retour en rappel depuis R5",
+    "orientation": "",
+    "duree": "1/2 journée (estimation)",
+    "ambiance": "Dalle de granite de Tuolumne, filons (dikes) et knobs, passages polis dorés au crux (MP). Voie peu parcourue (retour MP 2026).",
+    "equipement": "trad",
+    "cote_equipement": "",
+    "statut": "a_etudier",
+    "statut_suggere": "bientot",
+    "raison_suggestion": "5.9 R en dalle avec des chutes potentielles de 20 m : au-dessus de notre niveau et très engagé.",
+    "projet": "Road trip USA",
+    "approche": "Non décrite sur la page MP (à vérifier). La voie suit les filons de l'extrémité droite de Pywiack Dome.",
+    "descente": "La plupart des cordées redescendent en rappel depuis le relais de R5 (sous le mur final), avec 2 cordes, en suivant les relais de la voie Needle Spoon (MP). Le mur final peut se sortir par une fissure large. Notre corde double de 60 m convient.",
+    "materiel": "5 ou 6 dégaines (MP) : voie sur spits, pas de protection amovible mentionnée. Notre matériel convient. 2 cordes pour les rappels (notre double 60 m).",
+    "horaires": "",
+    "notes": "",
+    "longueurs": [
+      {
+        "titre": "The Dike Route (MP)",
+        "lignes": [
+          {
+            "n": "L1",
+            "cotation": "≈ 4a (5.4)",
+            "longueur": null,
+            "cheminement": "Longue dalle qui se redresse jusqu'à un relais sur spits sur le filon, au croisement de deux filons."
+          },
+          {
+            "n": "L2",
+            "cotation": "≈ 4c (5.6)",
+            "longueur": null,
+            "cheminement": "Filon, un spit, pas à gauche sur un autre filon jusqu'au relais sur une grande vire."
+          },
+          {
+            "n": "L3",
+            "cotation": "≈ 5a (5.7 R)",
+            "longueur": null,
+            "cheminement": "Filon avec 3 spits jusqu'au relais ; pas en 5.7 loin au-dessus du dernier spit (retour MP 2021)."
+          },
+          {
+            "n": "L4",
+            "cotation": "≈ 5c (5.9 R)",
+            "longueur": null,
+            "cheminement": "Crux : passer deux spits (ancien relais) puis 5.8 sans protection jusqu'à un renflement, tout droit jusqu'à un spit difficile à voir, puis 5.9 poli jusqu'au relais."
+          },
+          {
+            "n": "L5",
+            "cotation": "facile",
+            "longueur": null,
+            "cheminement": "Longueur facile jusqu'au relais sous le mur final ; rappels ensuite (ou fissure large)."
+          }
+        ]
+      }
+    ],
+    "strategie": [
+      "Il faut être très à l'aise en dalle loin au-dessus des points : chutes potentiellement longues en L4 (MP).",
+      "Le spit de L4 est presque à la verticale du relais, légèrement à droite : ne pas trop dériver (MP)."
+    ],
+    "retex": [
+      "10/07/2026 (MP) : depuis plusieurs années, un grimpeur n'a jamais vu de cordée dans la voie ; les dalles engagées sont « passées de mode ».",
+      "01/07/2021 (MP) : voie qui teste le mental ; le pas 5.7 R de L3 a paru plus dur (loin du dernier spit) ; le 5.9 de L4 serait bien protégé par un spit juste à côté ; le renflement 5.8 a de bonnes prises ; le 5.8 R final est moins raide."
+    ],
+    "images": [],
+    "sources": [
+      "Mountain Project, voie 105862957 (https://www.mountainproject.com/route/105862957/the-dike-route), consultée le 21/12/2026",
+      "Commentaires Mountain Project (01/07/2021 au 14/08/2026)",
+      "Pas d'itinéraire Camptocamp trouvé (recherche du 21/12/2026)",
+      "Première ascension : Tom Gerughty, Roger Evje, Dave Meeks, 08/1966 (MP)"
+    ]
+  },
+  {
+    "id": "pennyroyal-arches-euphoria",
+    "nom": "Pennyroyal Arches – Euphoria",
+    "sous_titre": "4 longues longueurs en dièdre à gauche de la grande arche, sans matériel en place",
+    "massif": "Californie (États-Unis)",
+    "secteur": "Tuolumne Meadows – Pennyroyal Arches",
+    "coordonnees": {
+      "lat": 37.8409,
+      "lon": -119.43996,
+      "repere": "Coordonnées GPS de la voie sur Mountain Project (à vérifier)"
+    },
+    "parkings": [],
+    "camptocamp": [],
+    "objectif": "Voie de 4 longues longueurs (env. 210 m) en 5.7 : le dièdre du milieu des trois dièdres à gauche de la grande arche surplombante. Aucun matériel en place, descente en rappel. Première ascension : Wayne Merry, Jack Miller, Tom Gerughty, 08/1969 (MP).",
+    "cotation_globale": "",
+    "cotation_libre_max": "≈ 5a (5.7 R US)",
+    "cotation_obligatoire": "",
+    "engagement": "R = protection très espacée par endroits : L2 en 5.5 R, ne pas rater les emplacements de friends moyens dans le bas de la face (MP).",
+    "hauteur": "env. 212 m (700 ft)",
+    "nb_longueurs": "4",
+    "orientation": "",
+    "duree": "1/2 journée (estimation)",
+    "ambiance": "Dièdres et face en granite, assez végétalisé et terreux (retours MP), un peu de lichen.",
+    "equipement": "trad",
+    "cote_equipement": "",
+    "statut": "a_etudier",
+    "statut_suggere": "engagee",
+    "raison_suggestion": "Dans notre niveau (5.7) mais sans aucun point en place et avec une longueur en 5.5 R peu protégée.",
+    "projet": "Road trip USA",
+    "approche": "Non décrite sur la page MP (à vérifier). Repérer les trois dièdres côte à côte à gauche de la grande arche surplombante : Euphoria est celui du milieu (MP).",
+    "descente": "En rappel : depuis un relais à anneau juste sous le premier groupe d'arbres à droite du sommet de L4 (retour MP 2018), jusqu'à un relais sur 2 spits, puis encore 3 rappels de 60 m ; le dernier, à droite, passe un court moment dans le vide au-dessus de l'arche. 2 cordes de 60 m (MP) : notre corde double convient.",
+    "materiel": "Rack standard, aucun matériel en place (MP). Retour 2018 : un seul Camalot #3 et pas de #4, ça suffisait. Notre rack convient.",
+    "horaires": "",
+    "notes": "",
+    "longueurs": [
+      {
+        "titre": "Euphoria (MP)",
+        "lignes": [
+          {
+            "n": "L1",
+            "cotation": "≈ 5a (5.7)",
+            "longueur": null,
+            "cheminement": "Très longue longueur ; essayer de relayer après le petit buisson/arbre."
+          },
+          {
+            "n": "L2",
+            "cotation": "≈ 4b (5.5 R)",
+            "longueur": null,
+            "cheminement": "Dièdre peu marqué puis face ; ne pas rater les protections (friends moyens) dans le bas."
+          },
+          {
+            "n": "L3",
+            "cotation": "≈ 4c (5.6)",
+            "longueur": 60,
+            "cheminement": "Plus belle longueur ; tirer les 60 m si possible ; court crux vers la moitié ou les 2/3."
+          },
+          {
+            "n": "L4",
+            "cotation": "≈ 4c (5.6)",
+            "longueur": null,
+            "cheminement": "Autre longue longueur ; avec une corde de 60 m, un peu de corde tendue si R3 est trop bas."
+          }
+        ]
+      }
+    ],
+    "strategie": [
+      "L1 : départ alternatif possible par le dièdre de « Pennyroyal High » puis rejoindre Euphoria (retour MP 2014).",
+      "Relayer assez haut en L3 pour éviter la corde tendue en L4 (retour MP 2018).",
+      "Voie peu parcourue : rocher sale, parfois humide après la pluie."
+    ],
+    "retex": [
+      "13/09/2025 (MP) : voie très sympa, la terre et les plantes se contournent facilement ; L2 ressentie plutôt 5.6 ou 5.7 R ; L3 est la plus belle.",
+      "15/07/2018 (MP) : escalade tranquille mais assez terreuse ; 1 seul #3 suffisait ; rappels appréciés sous la pluie.",
+      "28/06/2014 (MP) : voie de qualité mais végétalisée et humide ; une autre cordée derrière ; un knob a cassé en L2, qui a pu se durcir avec le temps."
+    ],
+    "images": [],
+    "sources": [
+      "Mountain Project, voie 106013355 (https://www.mountainproject.com/route/106013355/euphoria), consultée le 21/12/2026",
+      "Commentaires Mountain Project (28/06/2014 au 13/09/2025)",
+      "Pas d'itinéraire Camptocamp trouvé (recherche du 21/12/2026)",
+      "Première ascension : Wayne Merry, Jack Miller, Tom Gerughty, 08/1969 (MP)"
+    ]
+  },
+  {
+    "id": "stately-pleasure-dome-great-white-book",
+    "nom": "Stately Pleasure Dome – The Great White Book",
+    "sous_titre": "Long dièdre-fissure large au-dessus du lac Tenaya, finale en dalle peu protégée",
+    "massif": "Californie (États-Unis)",
+    "secteur": "Tuolumne Meadows – Stately Pleasure Dome",
+    "coordonnees": {
+      "lat": 37.83546,
+      "lon": -119.4577,
+      "repere": "Coordonnées GPS de la voie sur Mountain Project (à vérifier)"
+    },
+    "parkings": [],
+    "camptocamp": [],
+    "objectif": "Belle ligne de 5 longueurs (env. 135 m) qui remonte un grand dièdre presque jusqu'au sommet du dôme. Fissure large et peu commode qui surprend beaucoup de leaders en 5.6, protection rare sans très gros friends. Première ascension : Hope Morehouse, Jim Baldwin, Jeff Foott, 1962 (MP).",
+    "cotation_globale": "",
+    "cotation_libre_max": "≈ 4c (5.6 R US)",
+    "cotation_obligatoire": "",
+    "engagement": "R = protection très espacée, chute dangereuse : L3-L4 en fissure large (crux mental) avec de longs run-outs sans pièces de 13-15 cm, puis dalle peu protégée en L4 et dans la sortie (MP).",
+    "hauteur": "env. 136 m (450 ft)",
+    "nb_longueurs": "5",
+    "orientation": "",
+    "duree": "1/2 journée (estimation)",
+    "ambiance": "Granite de Tuolumne au bord du lac Tenaya ; grand dièdre (« livre ») à fissure large peu raide, puis dalles (MP).",
+    "equipement": "trad",
+    "cote_equipement": "",
+    "statut": "a_etudier",
+    "statut_suggere": "materiel",
+    "raison_suggestion": "Fissure large qui demande des friends de 13-15 cm (#4 à #6) qu'on n'a pas ; sans eux, run-outs importants en 5.6 R.",
+    "projet": "Road trip USA",
+    "approche": "Se garer au bord de la route, entre le dôme et le lac ; le dièdre est bien visible si l'on n'est pas à l'extrémité est du dôme (MP).",
+    "descente": "Non décrite sur la page MP (à vérifier). Quelques spits de relais en place (MP) ; une sortie possible passe par un relais sur spits de South Crack (retour MP 2026).",
+    "materiel": "« Les plus grosses pièces que vous avez » ; quelques spits pour les relais (MP). Manque : gros friends (#4 et plus, 13-15 cm) ; rien au-dessus du #3 dans notre rack. Un piton cornière rouillé s'est arraché en 2026 en dernière longueur.",
+    "horaires": "",
+    "notes": "",
+    "longueurs": [
+      {
+        "titre": "The Great White Book (MP)",
+        "lignes": [
+          {
+            "n": "L1",
+            "cotation": "≈ 4c (5.6)",
+            "longueur": null,
+            "cheminement": "Fissure en 5.6 et plus facile, sans difficulté particulière."
+          },
+          {
+            "n": "L2",
+            "cotation": "≈ 4c (5.6)",
+            "longueur": null,
+            "cheminement": "Idem, 5.6 et plus facile."
+          },
+          {
+            "n": "L3",
+            "cotation": "≈ 4c (5.6)",
+            "longueur": null,
+            "cheminement": "Crux mental : fissure large peu raide ; ne pas s'enfoncer, pieds sur la paroi principale, dos sur la paroi de droite ; protéger dès que possible."
+          },
+          {
+            "n": "L4",
+            "cotation": "≈ 4c (5.6 R)",
+            "longueur": null,
+            "cheminement": "Fin de la fissure large puis face peu protégée en partant à gauche jusqu'aux dalles."
+          },
+          {
+            "n": "L5",
+            "cotation": "≈ 4b (5.5 R)",
+            "longueur": null,
+            "cheminement": "Dalle de sortie peu protégée : trois options (traversée à gauche = voie d'origine, tout droit, ou à droite vers le relais de South Crack), toutes sans protection (retour MP 2026)."
+          }
+        ]
+      }
+    ],
+    "strategie": [
+      "Rester bien droit dans la fissure large : peu raide, elle est facile si l'on ne s'y coince pas (MP).",
+      "Ne laisser passer aucun emplacement de protection en L3-L4 (MP).",
+      "Dalle finale en 5.5 R jugée plus effrayante que Snake Dike par un grimpeur (MP 2026)."
+    ],
+    "retex": [
+      "20/07/2026 (MP) : un piton cornière rouillé est sorti à la main en dernière longueur ; ensuite dalle sans protection quelle que soit l'option ; relais dans la fissure large sur #3 et #4 au bout d'une corde de 70 m.",
+      "04/07/2026 (MP) : la dalle en 5.5 R a paru plus effrayante que Snake Dike et la face S du North Dome.",
+      "19/10/2025 (MP) : venus la grimper en solo, l'ont trouvée assez effrayante pour du 5.6."
+    ],
+    "images": [],
+    "sources": [
+      "Mountain Project, voie 105835754 (https://www.mountainproject.com/route/105835754/the-great-white-book), consultée le 21/12/2026",
+      "Commentaires Mountain Project (19/10/2025 au 20/07/2026)",
+      "Pas d'itinéraire Camptocamp trouvé (recherche du 21/12/2026)",
+      "Première ascension : Hope Morehouse, Jim Baldwin, Jeff Foott, 1962 (MP)"
+    ]
+  },
+  {
+    "id": "the-book-pear-buttress",
+    "nom": "The Book – Pear Buttress",
+    "sous_titre": "Fissures parfaites à Lumpy Ridge, sortie par la grotte (Cave) ou la Hurley Traverse",
+    "massif": "Colorado (États-Unis)",
+    "secteur": "Lumpy Ridge – The Book (J-Crack Slab Area)",
+    "coordonnees": {
+      "lat": 40.40567,
+      "lon": -105.53412,
+      "repere": "Coordonnées GPS de la voie sur Mountain Project (à vérifier)"
+    },
+    "parkings": [],
+    "camptocamp": [
+      {
+        "titre": "Lumpy Ridge : The Pear Buttress",
+        "url": "https://www.camptocamp.org/routes/1874738"
+      }
+    ],
+    "objectif": "Grande classique de Lumpy Ridge : 4 longueurs de fissures en 5.8 (≈ 5b) sur un beau granite, au-dessus d'Estes Park. Variante conseillée : L2 de Loose Ends (plus dure). Première ascension : Layton Kor (MP).",
+    "cotation_globale": "",
+    "cotation_libre_max": "≈ 5b (5.8 US) ; un passage en 5.8+ (≈ 5b+) en L1",
+    "cotation_obligatoire": "",
+    "engagement": "Grade II (échelle US : durée/engagement) ; départ de L1 en 5.7 R : env. 6 m (20 ft) sans protection avant la fissure (R = protection très espacée, chute dangereuse)",
+    "hauteur": "",
+    "nb_longueurs": "4",
+    "orientation": "",
+    "duree": "1/2 journée",
+    "ambiance": "Granite de Lumpy Ridge ; fissures fines puis à mains, écaille, toit en dülfer, sortie par une grotte.",
+    "equipement": "trad",
+    "cote_equipement": "",
+    "statut": "a_etudier",
+    "statut_suggere": "bientot",
+    "raison_suggestion": "5.8 en trad avec un départ en 5.7 R sans protection sur 6 m : au-dessus de notre niveau actuel en grande voie.",
+    "projet": "Road trip USA",
+    "approche": "Le départ est à peu près là où finit le sentier d'approche (prendre la branche de droite juste avant le rocher). Démarrer à une écaille propre tournée vers la droite, juste à droite d'une zone cassée ; 5 m à droite, l'écaille plus fine de L1 de Loose Ends (MP).",
+    "descente": "Désescalade (3e/4e classe) : partir vers l'E depuis le sommet et suivre une sente de grimpeurs qui ramène au pied (MP). Un retour 2026 conseille de remonter d'abord 3 à 5 m avant de partir à droite (plus sûr que la vire fine en dessous) ; par la Hurley Traverse, un rappel sur arbre (sangle en place, une corde de 70 m suffit) puis des cairns.",
+    "materiel": "Rack standard ; quelques friends moyens en plus utiles mais pas indispensables (MP). Notre rack convient.",
+    "horaires": "",
+    "notes": "",
+    "longueurs": [
+      {
+        "titre": "Pear Buttress",
+        "lignes": [
+          {
+            "n": "L1",
+            "cotation": "≈ 5b+ (5.8+)",
+            "longueur": null,
+            "cheminement": "Départ en 5.7 R en traversée depuis la droite (6 m sans protection) jusqu'à l'écaille, fissure à mains, puis doubles fissures fines. Relais de Loose Ends sur vire inclinée. L1+L2 reliables (60 m)."
+          },
+          {
+            "n": "L2",
+            "cotation": "≈ 4c (5.6)",
+            "longueur": null,
+            "cheminement": "Rampe vers le bord gauche du pilier, 5 m de montée puis retour à droite jusqu'à une vire plate. Variante plus belle et plus dure : fissure de gauche (L2 de Loose Ends)."
+          },
+          {
+            "n": "L3",
+            "cotation": "≈ 5a (5.7)",
+            "longueur": null,
+            "cheminement": "Belle fissure de 2,5 cm qui s'élargit à mains ; sous le toit, dülfer vers la droite jusqu'à une grande vire. Variantes en 5.8 (peu protégée) ou 5.9-."
+          },
+          {
+            "n": "L4",
+            "cotation": "≈ 5a ou 5c (5.7 ou 5.9)",
+            "longueur": null,
+            "cheminement": "Facile jusqu'à la grotte (Cave), puis sortie au choix : Hurley Traverse ou par la grotte."
+          }
+        ]
+      }
+    ],
+    "strategie": [
+      "L1 : le départ en 5.7 R est le passage le plus engagé ; la variante par L1 de Loose Ends est signalée comme bien protégée (MP 2026).",
+      "Remplacer L2 par celle de Loose Ends : 3 belles longueurs de fissure, mais plus dur (MP).",
+      "Relais de L2 : piton + coinceur en place, un câblé offset y est resté coincé (MP 2026)."
+    ],
+    "retex": [
+      "09/09/2026 (MP) : L3 superbe ; sortie par la Hurley Traverse, rappel sur arbre avec une 70 m largement suffisante.",
+      "07/07/2026 (MP) : départ par L1 de Loose Ends, bien protégé ; sortie par la grotte ; pas de rappel trouvé, tout se désescalade.",
+      "24/06/2026 (MP) : le départ en 5.7 lui semble vraiment R, facile mais délicat ; pas conseillé à un leader qui débute dans le 5.8.",
+      "31/05/2018 (C2C) : début de L1 réputé pour son exposition, ensuite ça va."
+    ],
+    "images": [],
+    "sources": [
+      "Mountain Project, voie 105748963 (https://www.mountainproject.com/route/105748963/pear-buttress), consultée le 21/12/2026",
+      "Commentaires Mountain Project (jusqu'au 09/09/2026)",
+      "Camptocamp, itinéraire 1874738 (fiche quasi vide, renvoie vers MP), consulté le 21/12/2026 ; sortie C2C 1874739 (31/05/2018)",
+      "Première ascension : Layton Kor (MP)"
+    ]
+  },
+  {
+    "id": "ypsilon-mountain-blitzen-ridge",
+    "nom": "Ypsilon Mountain – Blitzen Ridge",
+    "sous_titre": "Longue arête alpine et ses « Four Aces », en pleine nature",
+    "massif": "Colorado (États-Unis)",
+    "secteur": "Rocky Mountain NP – Ypsilon Mountain",
+    "coordonnees": {
+      "lat": 40.4569,
+      "lon": -105.681,
+      "repere": "Coordonnées GPS de la voie sur Mountain Project (à vérifier)"
+    },
+    "parkings": [],
+    "camptocamp": [],
+    "objectif": "Peut-être la plus belle arête du parc selon MP : granite superbe, position sauvage. Passages clés : les quatre gendarmes (Four Aces), puis env. 300 m (1000 ft) d'arête en 3e/4e classe jusqu'au sommet de l'Ypsilon. Première ascension : Clint Brooks, Charlie Ehlert, Dave Fedson, James Walker, Phil Ritterbush, 1958 (MP).",
+    "cotation_globale": "",
+    "cotation_libre_max": "≈ 4a (5.4 US)",
+    "cotation_obligatoire": "",
+    "engagement": "Course alpine engagée : arête exposée à la foudre, d'où l'on ne voit pas arriver les orages ; il faut avancer vite et efficacement (MP)",
+    "hauteur": "non indiquée ; dernière partie de l'arête env. 300 m (1000 ft) en 3e/4e classe (MP)",
+    "nb_longueurs": "arête, non découpée en longueurs",
+    "orientation": "",
+    "duree": "1 jour",
+    "ambiance": "Granite de très bonne qualité, arête de plus en plus effilée (« trottoir de granite »), grande exposition sur la gauche.",
+    "equipement": "trad",
+    "cote_equipement": "",
+    "statut": "a_etudier",
+    "statut_suggere": "bientot",
+    "raison_suggestion": "Techniquement facile (5.4) mais longue course alpine engagée, exposée aux orages, à faire vite en corde tendue : à garder pour plus d'expérience en montagne.",
+    "projet": "Road trip USA",
+    "approche": "Départ très tôt du trailhead de Lawn Lake. Monter au lac Ypsilon, puis un petit sentier vers le NO en direction des Spectacle Lakes ; dans le cirque, éviter les lacs en coupant à droite, droit dans un pierrier jusqu'au début de l'arête (MP).",
+    "descente": "Plusieurs options selon les retours MP : sentier vers le trailhead de Chapin (des grimpeurs y laissent des vélos pour redescendre à la voiture, 2026) ; par le sommet du Chiquita puis son arête E (2e classe maxi, 2026) ; le versant S (South Slope) est déconseillé : sentier disparu, pierrier très instable et forêt dense (2025).",
+    "materiel": "Rack léger (MP). Notre rack convient.",
+    "horaires": "Exemples MP 2026 : 9 h voiture-voiture en corde tendue sur les Aces ; 8 h 30 en solo.",
+    "notes": "",
+    "longueurs": [],
+    "strategie": [
+      "Partir très tôt : les orages arrivent sans prévenir sur l'arête (MP).",
+      "Les Aces : contourner les deux premiers par la gauche, le 3e tout droit, le 4e par la droite (crux pour l'auteur MP), puis un éperon de 60 m.",
+      "Prévoir la descente à l'avance (voiture ou vélo au trailhead de Chapin, ou descente par le Chiquita)."
+    ],
+    "retex": [
+      "03/10/2026 (MP) : descente par le sommet du Chiquita et son arête E, simple et rapide ; 8 h 30 en solo.",
+      "10/08/2026 (MP) : descente au trailhead de Chapin avec des vélos laissés pour rejoindre la voiture ; env. 18 km à pied ; 9 h voiture-voiture.",
+      "01/09/2025 (MP) : descente par le versant S très pénible (pierrier instable, ruisseau, forêt dense, sentier introuvable) ; rencontre avec un ours."
+    ],
+    "images": [],
+    "sources": [
+      "Mountain Project, voie 105754804 (https://www.mountainproject.com/route/105754804/blitzen-ridge), consultée le 21/12/2026",
+      "Commentaires Mountain Project (jusqu'au 03/10/2026)",
+      "Pas d'itinéraire sur Camptocamp (recherche du 21/12/2026)",
+      "Première ascension : Brooks, Ehlert, Fedson, Walker, Ritterbush, 1958 (MP)"
+    ]
+  },
+  {
+    "id": "spearhead-north-ridge",
+    "nom": "Spearhead – North Ridge",
+    "sous_titre": "Arête N, bonne première course alpine au-dessus de Black Lake (Glacier Gorge)",
+    "massif": "Colorado (États-Unis)",
+    "secteur": "Rocky Mountain NP – Glacier Gorge",
+    "coordonnees": {
+      "lat": 40.2567,
+      "lon": -105.63834,
+      "repere": "Coordonnées GPS de la voie sur Mountain Project (à vérifier)"
+    },
+    "parkings": [],
+    "camptocamp": [],
+    "objectif": "Bonne voie d'initiation alpine selon MP : 6 à 8 longueurs, première moitié quelconque, deux dernières longueurs parfaites en 5.6 (≈ 4c), sommet spectaculaire. Première ascension : Pete Soby, Charles Schobinger, 1958 (MP, à vérifier).",
+    "cotation_globale": "",
+    "cotation_libre_max": "≈ 4c (5.6 US)",
+    "cotation_obligatoire": "",
+    "engagement": "Grade II (échelle US : durée/engagement) ; dalle de départ peu protégée ; itinéraire parfois difficile à trouver (sens de la montagne indispensable, MP)",
+    "hauteur": "",
+    "nb_longueurs": "6 à 8 selon la corde et les relais (MP)",
+    "orientation": "N",
+    "duree": "1 jour (bivouac conseillé par un retour MP)",
+    "ambiance": "Beau granite ; rigole, dalles et grooves faciles puis dièdres et fissures en haut de l'arête.",
+    "equipement": "trad",
+    "cote_equipement": "",
+    "statut": "a_etudier",
+    "statut_suggere": "engagee",
+    "raison_suggestion": "Dans le niveau (5.6) mais départ en dalle peu protégé, itinéraire à trouver et ambiance alpine.",
+    "projet": "Road trip USA",
+    "approche": "Parking du trailhead de Glacier Gorge Junction, sentier jusqu'à Black Lake (env. 8 km). De là, sente non balisée vers l'E jusqu'à la limite des arbres, puis traverser jusqu'au pied de la face NE. La voie part de l'angle NO : bien choisir le départ (des cordées se sont égarées en terrain bien plus dur) ; chercher un groove marqué au-dessus d'une dalle près du point le plus haut du pied (MP).",
+    "descente": "Par des pentes en 3e classe côté SO : descendre nettement vers le SO pour éviter les barres, par dalles et pierriers, puis contourner jusqu'au pied (MP). Un retour 2022 conseille de dépasser le couloir herbeux avant de descendre (quelques cairns).",
+    "materiel": "Rack standard (MP) ; un retour signale l'utilité d'un petit friend (0.2) dans une fissure en 5.8 (variante). Notre rack convient (Aliens pour les petites tailles).",
+    "horaires": "",
+    "notes": "",
+    "longueurs": [],
+    "strategie": [
+      "Premières longueurs souvent faites en corde tendue ; la plupart des cordées s'encordent sur le fil de l'arête (MP).",
+      "Bivouac conseillé pour partir tôt (MP 2026).",
+      "En haut, la ligne la plus facile est juste à droite du grand dièdre ; si on passe un toit « dur » sous ce dièdre, on est hors itinéraire (MP 2022)."
+    ],
+    "retex": [
+      "26/08/2026 (MP) : avant-dernière longueur un peu dure pour du 5.6, dernière facile ; très belle introduction à l'alpinisme rocheux.",
+      "31/08/2022 (MP) : en solo, selon le topo de Roach (cotations jugées justes) : surtout du 5.5, env. 3 m de 5.6 en haut (passage malcommode mais grandiose).",
+      "11/08/2022 (MP) : départ par une fissure en 5.8 humide et raide (variante), petit friend utile ; tirage de corde ; 5 longueurs de 70 m possibles."
+    ],
+    "images": [],
+    "sources": [
+      "Mountain Project, voie 105748502 (https://www.mountainproject.com/route/105748502/north-ridge), consultée le 21/12/2026",
+      "Commentaires Mountain Project (jusqu'au 26/08/2026)",
+      "Pas d'itinéraire sur Camptocamp (recherche du 21/12/2026)",
+      "Première ascension : Pete Soby, Charles Schobinger, 1958 (MP, d'après Gillett, avec un point d'interrogation)"
+    ]
+  },
+  {
+    "id": "sharkstooth-east-gully",
+    "nom": "Sharkstooth – East Gully",
+    "sous_titre": "Voie facile par le couloir E (l'itinéraire de descente), vue sur le Petit Grepon",
+    "massif": "Colorado (États-Unis)",
+    "secteur": "Rocky Mountain NP – Sharkstooth",
+    "coordonnees": {
+      "lat": 40.2808,
+      "lon": -105.674,
+      "repere": "Coordonnées GPS de la voie (et du Sharkstooth) sur Mountain Project (à vérifier)"
+    },
+    "parkings": [],
+    "camptocamp": [],
+    "objectif": "Voie facile de 4 longueurs (5.4 ≈ 4a) au Sharkstooth, bonne alternative quand la Northeast Ridge est encombrée ; L4 sur le fil de l'éperon est la plus belle. Sommet vers 3850 m (MP).",
+    "cotation_globale": "",
+    "cotation_libre_max": "≈ 4a (5.4 US)",
+    "cotation_obligatoire": "",
+    "engagement": "Grade II (échelle US : durée/engagement) ; rocher instable par endroits, un peu de run-out (retour MP)",
+    "hauteur": "sommet à env. 3850 m (12 630 ft, MP)",
+    "nb_longueurs": "4",
+    "orientation": "E",
+    "duree": "1 jour",
+    "ambiance": "Granite, couloir et ressauts successifs, puis arête très aérienne en L4 (vue sur Sky Pond).",
+    "equipement": "trad",
+    "cote_equipement": "",
+    "statut": "a_etudier",
+    "statut_suggere": "faisable",
+    "raison_suggestion": "5.4 bien en dessous de notre niveau ; attention au rocher instable, à l'altitude et aux cordées qui descendent par le même couloir.",
+    "projet": "Road trip USA",
+    "approche": "Monter au col entre le Sharkstooth et le Petit Grepon, puis remonter le côté E du Sharkstooth (MP). L'approche par le pierrier de The Gash est pénible (retour 2014).",
+    "descente": "4 rappels avec une corde simple de 60 m jusqu'au départ (MP) ; un grimpeur (2019) se demande s'il ne faut pas deux cordes (même descente que d'autres voies). Bloc instable à la fin du 1er rappel (MP).",
+    "materiel": "Rack léger jusqu'à 2 pouces (≈ friend #2) (MP) ; un retour 2012 avait jusqu'au #3 avec doubles du 0.5 au 2 et deux jeux de câblés, « plus qu'assez ». Notre rack convient ; prendre la double 60 m pour les rappels en cas de doute.",
+    "horaires": "Retour MP 2014 : env. 12 h voiture-voiture.",
+    "notes": "",
+    "longueurs": [
+      {
+        "titre": "East Gully",
+        "lignes": [
+          {
+            "n": "L1",
+            "cotation": "5e classe facile",
+            "longueur": null,
+            "cheminement": "Monter le début du couloir et relais à droite du ressaut."
+          },
+          {
+            "n": "L2",
+            "cotation": "≈ 4a (5.4)",
+            "longueur": 56,
+            "cheminement": "Traversée montante à gauche à travers le ressaut, puis tout droit ; relais au-dessus d'un dièdre de 8 m tourné vers la droite."
+          },
+          {
+            "n": "L3",
+            "cotation": "5e classe facile",
+            "longueur": 30,
+            "cheminement": "Terrain moins raide jusqu'au côté droit du ressaut suivant."
+          },
+          {
+            "n": "L4",
+            "cotation": "≈ 4a (5.4)",
+            "longueur": null,
+            "cheminement": "La plus belle : en biais à gauche à travers le ressaut jusqu'au fil, puis arête tout droit (face et fissure raides, quelques pitons)."
+          }
+        ]
+      }
+    ],
+    "strategie": [
+      "Voie qui suit l'itinéraire de descente : partir tôt pour être dans la dernière longueur avant que les cordées de la Northeast Ridge ne descendent (MP).",
+      "L4 est la meilleure longueur : se répartir les têtes pour que chacun en ait une belle (MP)."
+    ],
+    "retex": [
+      "26/08/2019 (MP) : question sur la longueur de corde nécessaire aux rappels (60 m simple ou deux cordes ?), sans réponse affichée.",
+      "29/07/2014 (MP) : belle première voie alpine, environ 12 h voiture-voiture ; itinéraire facile à trouver ; 3 cordées attendaient au pied de la NE Ridge ; le plus dur reste le pierrier de The Gash.",
+      "10/09/2012 (MP) : première vraie course alpine : rocher instable, run-outs modérés, rappels un peu douteux, sommet magnifique."
+    ],
+    "images": [],
+    "sources": [
+      "Mountain Project, voie 105750994 (https://www.mountainproject.com/route/105750994/east-gully), consultée le 21/12/2026",
+      "Commentaires Mountain Project (jusqu'au 26/08/2019)",
+      "Mountain Project, secteur Sharkstooth (https://www.mountainproject.com/area/105745133/sharkstooth) : altitude",
+      "Pas d'itinéraire sur Camptocamp (recherche du 21/12/2026)",
+      "Première ascension : inconnue (MP)"
+    ]
+  },
+  {
+    "id": "sharkstooth-northeast-ridge",
+    "nom": "Sharkstooth – Northeast Ridge",
+    "sous_titre": "Arête NE du Sharkstooth, grande classique alpine accessible, au-dessus de The Gash",
+    "massif": "Colorado (États-Unis)",
+    "secteur": "Rocky Mountain NP – Sharkstooth",
+    "coordonnees": {
+      "lat": 40.2808,
+      "lon": -105.674,
+      "repere": "GPS du secteur Sharkstooth sur Mountain Project (le GPS de la voie sur MP est faux : Caroline du Nord) ; à vérifier"
+    },
+    "parkings": [],
+    "camptocamp": [],
+    "objectif": "Une des plus belles voies de ce type au Colorado selon un retour MP : 6 longueurs en 5.6 (≈ 4c) sur l'arête NE, très bon rocher et grande exposition, jusqu'au sommet du Sharkstooth (env. 3850 m).",
+    "cotation_globale": "",
+    "cotation_libre_max": "≈ 4c (5.6 US)",
+    "cotation_obligatoire": "",
+    "engagement": "Grade III (échelle US : durée/engagement ; plutôt entre II et III selon l'auteur MP) ; un peu de run-out en L5 (retour MP)",
+    "hauteur": "env. 236 m (780 ft) ; sommet à env. 3850 m (12 630 ft)",
+    "nb_longueurs": "6 (5 possibles)",
+    "orientation": "NE",
+    "duree": "1 jour (ou 2 avec bivouac dans The Gash)",
+    "ambiance": "Bon granite, arête directe ; écaille en dülfer, dièdres, fissure à doigts, fissure large en L5 ; quelques blocs instables en L6.",
+    "equipement": "trad",
+    "cote_equipement": "",
+    "statut": "a_etudier",
+    "statut_suggere": "faisable",
+    "raison_suggestion": "5.6 qui se protège bien avec notre rack, rappels faisables avec notre 70 m ; mais longue journée alpine et monde en été.",
+    "projet": "Road trip USA",
+    "approche": "Depuis le sentier d'Andrews Glacier, remonter The Gash (grand pierrier) vers le S. Passer à l'E du long aileron rocheux qui descend de l'arête NE et monter sur de grandes vires (MP). Approche env. 3 h pour une cordée efficace (MP). Névé encore à traverser dans The Gash selon un retour 2025 (crampons légers appréciés) ; neige évitable le 12/07/2026.",
+    "descente": "Vers le SE depuis le sommet, petit couloir jusqu'aux anneaux de rappel : 3 rappels de 50-60 m jusqu'au haut de The Gash (MP, deuxième corde conseillée). Retours 2026 : une corde simple de 70 m suffit sans désescalade. Beaucoup de pierres tombent en lançant les cordes : prévenir les cordées dessous.",
+    "materiel": "Rack standard (MP). Notre rack convient ; prendre la corde simple de 70 m ou la double 60 m pour les rappels. Nous n'avons ni crampons ni piolet : vérifier l'état du névé de The Gash en début d'été.",
+    "horaires": "Cordée efficace (MP) : approche 3 h, pied-sommet 4 h, descente 1 h 30 ; +50 % pour une cordée lente. Retours MP : 10 h voiture-voiture (2026), 13 h (auteur, avec détour).",
+    "notes": "",
+    "longueurs": [
+      {
+        "titre": "Northeast Ridge",
+        "lignes": [
+          {
+            "n": "L1",
+            "cotation": "≈ 4a à 4c (5.4-5.6)",
+            "longueur": 49,
+            "cheminement": "Plusieurs départs possibles sur de grandes vires ; relais au choix."
+          },
+          {
+            "n": "L2",
+            "cotation": "≈ 4c (5.6)",
+            "longueur": 49,
+            "cheminement": "Tout droit sur l'arête : 5.5 puis long passage facile jusqu'à une écaille en dülfer (crux court, < 3 m). Relais au sommet de l'écaille, ou plus bas à gauche sur une vire herbeuse."
+          },
+          {
+            "n": "L3",
+            "cotation": "≈ 4c (5.6)",
+            "longueur": 40,
+            "cheminement": "Dièdre tourné vers la gauche, plutôt tout droit ou légèrement à droite par des dièdres ; crux juste avant le relais."
+          },
+          {
+            "n": "L4",
+            "cotation": "facile",
+            "longueur": null,
+            "cheminement": "En biais à droite, fissure à doigts vers la droite en fin de longueur ; relais sur la 1re vire, près de la fissure large. Reliable à L5 avec 60 m."
+          },
+          {
+            "n": "L5",
+            "cotation": "facile",
+            "longueur": null,
+            "cheminement": "Fissure large (grimpable surtout en face), jusqu'à une vire plus petite."
+          },
+          {
+            "n": "L6",
+            "cotation": "facile",
+            "longueur": null,
+            "cheminement": "Un peu de rocher instable et de prises creuses ; puis marche facile (2e classe) jusqu'au sommet."
+          }
+        ]
+      }
+    ],
+    "strategie": [
+      "Voie très fréquentée : partir très tôt (parkings de Glacier Gorge et Bear Lake pleins vers 4 h 50 un dimanche de juillet 2026, MP).",
+      "Bivouac possible dans The Gash (retour MP 2025).",
+      "Au départ, bien rester sur l'arête : plusieurs lignes possibles, l'éperon se resserre ensuite (MP 2025).",
+      "Enchaînement possible : East Gully au même sommet (fiche séparée, non liée)."
+    ],
+    "retex": [
+      "06/09/2026 (MP) : descente facile avec une seule corde de 70 m, sans désescalade.",
+      "14/07/2026 (MP) : 10 h voiture-voiture à 3, une heure d'attente ; léger run-out et belle exposition en L5 ; excellent rocher ; rappels simples à 70 m ; neige évitable le 12/07.",
+      "15/07/2025 (MP) : cordée de 3 en doubles 60 m, bivouac dans The Gash ; 3 h jusqu'au bivouac, 1 h 30 jusqu'au pied, 6 h de grimpe, 1 h 30 de descente ; encore de la neige à traverser dans The Gash ; rappels 2 et 3 reliés de justesse."
+    ],
+    "images": [],
+    "sources": [
+      "Mountain Project, voie 105750940 (https://www.mountainproject.com/route/105750940/northeast-ridge), consultée le 21/12/2026",
+      "Commentaires Mountain Project (jusqu'au 06/09/2026)",
+      "Mountain Project, secteur Sharkstooth (https://www.mountainproject.com/area/105745133/sharkstooth) : GPS et altitude",
+      "Pas d'itinéraire sur Camptocamp (recherche du 21/12/2026)",
+      "Première ascension : inconnue (MP)"
+    ]
+  },
+  {
+    "id": "the-diamond-casual-route",
+    "nom": "The Diamond – Casual Route",
+    "sous_titre": "La voie la plus facile du Diamond, face de Longs Peak, vers 4000 m",
+    "massif": "Colorado (États-Unis)",
+    "secteur": "Rocky Mountain NP – Longs Peak",
+    "coordonnees": {
+      "lat": 40.25617,
+      "lon": -105.61384,
+      "repere": "GPS du secteur The Diamond sur Mountain Project (le GPS de la voie sur MP est faux : près de Telluride) ; à vérifier"
+    },
+    "parkings": [],
+    "camptocamp": [],
+    "objectif": "Voie la plus facile du Diamond, la paroi la plus célèbre du Colorado : 8 longueurs jusqu'à 5.10a (≈ 6a) en haute altitude, de Broadway jusqu'à Table Ledge, puis rappels ou sommet de Longs Peak (4346 m). Première ascension : Duncan Ferguson, Chris Reveley, 1977 (MP).",
+    "cotation_globale": "",
+    "cotation_libre_max": "≈ 6a (5.10a US)",
+    "cotation_obligatoire": "",
+    "engagement": "Grade IV (échelle US : durée/engagement) ; L3 : traversée en 5.7 peu protégée (3 points dont 2 pitons) avec risque de chute dangereuse ; orages et grêle fréquents l'après-midi (MP)",
+    "hauteur": "sommet de Longs Peak à 4346 m (C2C) ; haut de la voie vers 4300 m",
+    "nb_longueurs": "8",
+    "orientation": "",
+    "duree": "1 jour (11 à 20 h et plus voiture-voiture selon les retours, MP)",
+    "ambiance": "Grande paroi de granite en haute altitude ; fissures, dièdre à mains, cheminée étroite (squeeze) à env. 4200 m, exposition énorme.",
+    "equipement": "trad",
+    "cote_equipement": "",
+    "statut": "a_etudier",
+    "statut_suggere": "bientot",
+    "raison_suggestion": "5.10a et 5.9 en trad, Grade IV vers 4000 m avec approche de 3-4 h et retraite longue : bien au-dessus de notre niveau actuel.",
+    "projet": "Road trip USA",
+    "approche": "Retour MP 2026 : compter 3 à 4 h d'approche. Accès à Broadway Ledge par une cheminée au rocher très mauvais (ne pas la faire sans corde si on ne la connaît pas). Pied de la paroi : névé, retour par le lac Chasm (MP).",
+    "descente": "Depuis Table Ledge : soit Diamond Rappel Route (5 rappels doubles jusqu'à Broadway, puis 4 rappels jusqu'au névé dont les 3 derniers en double, deux cordes de 60 m), soit sommet par le haut de Kiener's puis Cables Route (3e classe, un pas de 5.4 à désescalader ou 1-2 rappels), puis Boulderfield et sentier (MP).",
+    "materiel": "1,5 jeu de câblés, 1,5 jeu de friends 0.5 à 3, 1 jeu de petits friends (TCU), env. 6 sangles allongées et 6 dégaines ; deux cordes de 60 m pour les rappels (MP). Notre rack et notre double 60 m conviennent (Aliens pour les petits friends). Névé au pied : nous n'avons ni crampons ni piolet, se renseigner.",
+    "horaires": "11 à 20 h et plus voiture-voiture selon les retours (MP).",
+    "notes": "",
+    "longueurs": [
+      {
+        "titre": "Casual Route",
+        "lignes": [
+          {
+            "n": "L1",
+            "cotation": "≈ 4a (5.4)",
+            "longueur": null,
+            "cheminement": "Au milieu de la paroi, pilier cassé peu raide, jusqu'au pied d'une fissure évidente."
+          },
+          {
+            "n": "L2",
+            "cotation": "≈ 5c (5.9)",
+            "longueur": null,
+            "cheminement": "Fissure plus raide jusqu'à un relais suspendu aux 2/3."
+          },
+          {
+            "n": "L3",
+            "cotation": "≈ 5a (5.7)",
+            "longueur": 30,
+            "cheminement": "Traversée spectaculaire peu protégée (env. 3 points dont 2 pitons), chute dangereuse ; points tous les 3-5 m avec un bon cheminement."
+          },
+          {
+            "n": "L4",
+            "cotation": "≈ 5b (5.8)",
+            "longueur": null,
+            "cheminement": "Fissure sale et cheminée jusqu'à un relais à mi-hauteur."
+          },
+          {
+            "n": "L5",
+            "cotation": "≈ 5b (5.8)",
+            "longueur": null,
+            "cheminement": "Peut-être la plus belle : dièdre raide avec fissure à mains ; relais sur une marche à mi-dièdre."
+          },
+          {
+            "n": "L6",
+            "cotation": "≈ 5b (5.8)",
+            "longueur": null,
+            "cheminement": "Suite en 5.8 jusqu'à la vire de bivouac du Yellow Wall."
+          },
+          {
+            "n": "L7",
+            "cotation": "≈ 6a (5.10a)",
+            "longueur": null,
+            "cheminement": "Crux : fissure très fine en 5.9 (points en place), cheminée étroite en 5.8, puis rétablissement sur prises fines bien protégé jusqu'à Table Ledge."
+          },
+          {
+            "n": "L8",
+            "cotation": "≈ 5a (5.7)",
+            "longueur": null,
+            "cheminement": "Traversée vers la sortie par Kiener's ou les rappels."
+          }
+        ]
+      }
+    ],
+    "strategie": [
+      "Les orages se forment très vite l'après-midi, même avec une bonne météo : ne pas s'engager tard, renoncer et redescendre en rappel au moindre doute (MP).",
+      "Des cordées ont fait demi-tour en trouvant le rocher mouillé au-dessus de Table Ledge (MP).",
+      "Relais de rappel équipés de chaînes, mais toujours les vérifier (MP)."
+    ],
+    "retex": [
+      "04/10/2026 (MP) : cheminée d'accès à Broadway au rocher parmi les pires vus, à ne pas faire sans corde ; compter 3 à 4 h d'approche.",
+      "11/09/2026 (MP) : un article de la Colorado Mountain School sur la préparation est conseillé.",
+      "28/08/2026 (MP) : grêle soudaine, retraite depuis le haut du dièdre en 5.8 ; rappel possible depuis le haut de L3 jusqu'à Broadway avec une 70 m et une corde de rappel de 75 m."
+    ],
+    "images": [],
+    "sources": [
+      "Mountain Project, voie 105748496 (https://www.mountainproject.com/route/105748496/casual-route), consultée le 21/12/2026",
+      "Commentaires Mountain Project (jusqu'au 04/10/2026)",
+      "Mountain Project, secteur The Diamond (https://www.mountainproject.com/area/105744826/the-diamond) : GPS",
+      "Camptocamp : sommet Longs Peak (point 227260, 4346 m), pas d'itinéraire pour la Casual Route (recherche du 21/12/2026)",
+      "Première ascension : Duncan Ferguson, Chris Reveley, 1977 (MP)"
+    ]
+  },
+  {
+    "id": "longs-peak-keyhole-ridge",
+    "nom": "Longs Peak – Keyhole Ridge",
+    "sous_titre": "Arête depuis le Keyhole jusqu'au sommet de Longs Peak (4346 m)",
+    "massif": "Colorado (États-Unis)",
+    "secteur": "Rocky Mountain NP – Longs Peak",
+    "coordonnees": {
+      "lat": 40.2585,
+      "lon": -105.61933,
+      "repere": "Coordonnées GPS de la voie sur Mountain Project (à vérifier)"
+    },
+    "parkings": [],
+    "camptocamp": [],
+    "objectif": "Voie technique facile vers le sommet de Longs Peak (4346 m), par l'arête qui part du Keyhole : surtout de la 3e classe et du 5e degré facile, deux passages en 5.6 (≈ 4c), itinéraire délicat à trouver. Première ascension : Alexander et Smith, 1924 (MP).",
+    "cotation_globale": "",
+    "cotation_libre_max": "≈ 4c (5.6 US)",
+    "cotation_obligatoire": "",
+    "engagement": "Grade III (échelle US : durée/engagement) ; un peu engagée, beaucoup de rocher instable (sentier de randonnée en dessous) (MP)",
+    "hauteur": "sommet à 4346 m (C2C)",
+    "nb_longueurs": "arête, non découpée en longueurs (env. 5 longueurs encordées selon MP)",
+    "orientation": "",
+    "duree": "1 jour",
+    "ambiance": "Arête et face E de tours successives, rocher souvent sale et instable, haute altitude.",
+    "equipement": "trad",
+    "cote_equipement": "",
+    "statut": "a_etudier",
+    "statut_suggere": "bientot",
+    "raison_suggestion": "Cotation basse mais course alpine à 4300 m, itinéraire difficile à trouver et gros bloc instable signalé à la désescalade : à garder pour plus tard.",
+    "projet": "Road trip USA",
+    "approche": "Sentier de Longs Peak jusqu'au Boulderfield puis au Keyhole (refuge-abri). Du Keyhole, monter vers le S la rampe de la face E jusque sous le False Keyhole, puis tout droit (éventuellement encordé) jusqu'au panneau d'avertissement aux randonneurs (MP).",
+    "descente": "Non décrite sur la fiche MP de la voie. Sur Camptocamp, la voie normale de Longs Peak est la « Keyhole route » (itinéraire 1022807) : à étudier.",
+    "materiel": "Rack normal : câblés et quelques friends (MP). Notre rack convient.",
+    "horaires": "",
+    "notes": "",
+    "longueurs": [],
+    "strategie": [
+      "Itinéraire délicat : suivre le cheminement décrit (tour 1 par sa face E, vire vers le S, rampe puis vires étroites, dièdre avec piton éventuel) ; une cordée s'est égarée au crux sur des écailles instables (MP 2026).",
+      "Désescalade de la 2e tour : gros bloc qui bouge, ne pas s'y tenir ; la plupart devraient poser un rappel (MP 2026).",
+      "Beaucoup de corde tendue possible : 90 % en 3e classe et 5e degré facile (MP 2026)."
+    ],
+    "retex": [
+      "22/09/2026 (MP) : le bloc très instable de la désescalade de la 1re tour finira par blesser quelqu'un.",
+      "01/08/2026 (MP) : conditions parfaites fin juin ; tout en corde tendue sauf une longueur ; hors itinéraire au crux sur des écailles douteuses ; cotations jugées plutôt faciles.",
+      "31/07/2026 (MP) : bloc dangereux à la désescalade de la 2e tour, contourné avec difficulté ; chaussures d'approche glissantes après de fortes pluies."
+    ],
+    "images": [],
+    "sources": [
+      "Mountain Project, voie 105750526 (https://www.mountainproject.com/route/105750526/keyhole-ridge), consultée le 21/12/2026",
+      "Commentaires Mountain Project (jusqu'au 22/09/2026)",
+      "Camptocamp : sommet Longs Peak (point 227260, 4346 m) et itinéraire Keyhole route (1022807), pas d'itinéraire pour Keyhole Ridge (recherche du 21/12/2026)",
+      "Première ascension : Alexander et Smith, 1924 (MP)"
+    ]
   }
 ]
