@@ -28144,10 +28144,8 @@
     "ambiance": "Rocher globalement bon, mais nombreuses vires couvertes de pierraille dans le haut. Départ en grande dalle à côté d'un grand dièdre orienté à gauche.",
     "equipement": "equipee",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "Très dans le niveau (5.5), équipée, approche de 5 min ; mais longue, points un peu espacés, pierres instables et longue descente en rappel.",
-    "projet": "Road trip USA",
+    "statut": "faisable",
+    "projet": null,
     "approche": "Env. 5 min. Se garer au parking des grimpeurs sur Banff Golf Course Road, près du clubhouse, au pied de l'arête du Mt. Rundle. Monter jusqu'à la grande dalle avec des spits, à côté d'un grand dièdre orienté à gauche (MP).",
     "descente": "En rappel dans la voie : 2 à 4 h annoncées, en croisant les cordées qui montent ; longueur des rappels non décrite sur MP, à vérifier. Attention aux pierres en tirant la corde, surtout vers L6. Descente à pied décrite (env. 1 h, 150 m à remonter, rampe de 3e classe, traversée puis éboulis raides), mais plusieurs retours la déconseillent nettement : sol très érodé, glissant, exposé.",
     "materiel": "Dégaines seulement (nombre non précisé sur MP). Notre rack convient : 33 dégaines, corde simple de 70 m ou double 2 × 60 m. Casque.",
@@ -28171,7 +28169,8 @@
       "Camptocamp : aucune fiche trouvée (recherches « rundlehorn » et « mount rundle » le 22/12/2026)",
       "Commentaires Mountain Project (jusqu'au 03/07/2025)",
       "Première ascension inconnue ; rééquipement en novembre 2011 (MP)"
-    ]
+    ],
+    "envie": 3
   },
   {
     "id": "stone-depot-north-by-northwest",
@@ -28198,9 +28197,7 @@
     "ambiance": "Dalle peu raide, presque sans prises de main selon un retour ; petits ressauts à « eyebrows » (arcades) et rigoles d'eau.",
     "equipement": "equipee",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "5.7 équipé, sur une falaise que l'on connaît déjà ; quelques passages espacés et une dernière longueur parfois mouillée, qu'on peut éviter.",
+    "statut": "faisable",
     "projet": "Road trip USA",
     "approche": "Marche assez longue jusqu'à Stone Depot, derrière Cedar Rock ; env. 45 min d'après notre fiche Trinacious. En descendant le long de la falaise, c'est la voie la plus à gauche : dalle peu raide avec une ligne de spits évidente (MP).",
     "descente": "En rappel sur les relais équipés, ou longue descente à pied (MP, secteur). Longueur des rappels non décrite. Attention depuis le haut de L5 (relais sur arbre) : un retour signale une corde trop courte pour le relais suivant et coincée deux fois.",
@@ -28261,7 +28258,8 @@
       "Camptocamp : pas de fiche trouvée pour cette voie (22/12/2026)",
       "Commentaires Mountain Project (jusqu'au 11/08/2026)",
       "Première ascension inconnue (MP)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "creek-side-playin-hooky",
@@ -28288,9 +28286,7 @@
     "ambiance": "Dalles et murs, rocher annoncé solide en L1 ; sortie raide et exposée. Paroi froide et ventée, au soleil seulement le matin (MP, secteur).",
     "equipement": "equipee",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "bientot",
-    "raison_suggestion": "Très bien équipée et courte, mais L1 en 5.9 (≈ 5c, deux passages jugés 9+ par un retour) dépasse nos 5b en grande voie.",
+    "statut": "bientot",
     "projet": "Road trip USA",
     "approche": "Se garer côté ouest du tunnel 5, au même endroit que pour Dog House / Cat Slab. Marcher vers l'aval en direction du tunnel, passer la glissière côté nord de la route et suivre un sentier près de la rivière jusqu'au pied. Ne PAS utiliser la tyrolienne. Départ dans Solid Gold (MP).",
     "descente": "4 rappels, possibles avec une corde de 60 m : 27 m jusqu'au relais intermédiaire dans la dalle (à droite de la ligne, obligatoire même avec 70 m), puis 30 m au sommet de L2 de Solid Gold, 30 m au relais suspendu de L1, 30 m au sol. Nœuds en bout de corde. On peut aussi rejoindre le sommet à pied depuis L4 ; la suite n'est pas décrite (MP).",
@@ -28345,7 +28341,8 @@
       "Camptocamp : aucune fiche trouvée (22/12/2026)",
       "Commentaires Mountain Project (jusqu'au 28/10/2026)",
       "Bas de la voie : George Bracksieck et Charly Marchand, vers 1973 (date incertaine) ; équipement D. Montgomery et K. McIlrath, 18/03/2010 (MP)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "kiss-of-the-lepers-buttress-first-kiss",
@@ -28372,9 +28369,7 @@
     "ambiance": "Escalade variée : mur, blocs, petites arêtes, traversée, cuvette moussue, mur orange à trous.",
     "equipement": "equipee",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "5.7 entièrement équipé avec relais à 2 points ; à savoir : L3 en traversée, tirage, et désescalade exposée au sommet.",
+    "statut": "faisable",
     "projet": "Road trip USA",
     "approche": "Par le sentier de randonnée depuis le pied de Monkey Face. Au pied du Kiss of the Lepers Buttress, continuer env. 15 m puis prendre une courte sente de grimpeurs vers le dièdre évident orienté à gauche ; les spits montent dans le mur ouest (MP). Temps de marche depuis le parking non décrit, à vérifier.",
     "descente": "À pied : courte escalade facile au-dessus du dernier relais jusqu'au sommet, puis désescalade prudente et exposée jusqu'à une brèche. Suivre la sente de grimpeurs peu marquée jusqu'au sentier de randonnée qui descend du plateau. Ne pas descendre en rappel, la voie zigzague trop (MP).",
@@ -28436,7 +28431,8 @@
       "Camptocamp : aucune fiche trouvée (22/12/2026) ; le « First Kiss » de C2C est une autre voie, en Jordanie",
       "Commentaires Mountain Project (jusqu'au 14/11/2026)",
       "Première ascension : Ryan Lawson, 2002 (MP)"
-    ]
+    ],
+    "envie": 1
   },
   {
     "id": "castle-rock-big-time",
@@ -28463,9 +28459,7 @@
     "ambiance": "Dalles peu raides ; face la plus fréquentée de Castle Rocks.",
     "equipement": "equipee",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "5.7 avec des points très rapprochés, relais équipés, approche de 5 à 10 min et rappels de 30 m.",
+    "statut": "faisable",
     "projet": "Road trip USA",
     "approche": "Env. 5 à 10 min par un sentier / chemin bien marqué, jusqu'aux dalles sud de la formation principale (MP, secteur). Départ exact de la voie non décrit : s'aider d'un topo.",
     "descente": "En rappel dans la voie avec une seule corde de 60 m (MP) : relais équipés tous les 30 m environ. Nœuds en bout de corde.",
@@ -28491,7 +28485,8 @@
       "Camptocamp : aucune fiche trouvée (22/12/2026)",
       "Commentaires Mountain Project (jusqu'au 01/10/2025)",
       "Première ascension : Kevin Pogue (MP, date non donnée)"
-    ]
+    ],
+    "envie": 1
   },
   {
     "id": "steinfells-dome-sinocranium",
@@ -28518,9 +28513,7 @@
     "ambiance": "Granite en dalle, puis mur vertical sur une veine de quartz (env. 18 m).",
     "equipement": "equipee",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "5.8 sur une seule longueur, très bien protégée, le reste en dalle facile ; à soigner : l'accès au départ et la descente (4e classe sans corde).",
+    "statut": "faisable",
     "projet": "Road trip USA",
     "approche": "Suivre les cairns et un sentier peu marqué vers la face est. Départ facile à manquer : en montant la colline côté est, on grimpe déjà sur la dalle du bas du dôme ; la voie commence dans ce coin (MP). Temps de marche non décrit.",
     "descente": "Du sommet, chercher le relais de rappel en haut du couloir nord-est ; 2e relais à gauche en regardant vers le bas. 2 rappels : possibles avec une corde simple, 70 m conseillée, mais il reste un peu de 3e/4e classe sans corde. NŒUDS EN BOUT DE CORDE au 2e rappel. Buissons qui accrochent la corde. Puis contourner le rocher jusqu'au pied. Rappel dans la voie : 2 cordes de 60 m, déconseillé (MP).",
@@ -28588,7 +28581,8 @@
       "Camptocamp : aucune fiche trouvée (22/12/2026)",
       "Commentaires Mountain Project (jusqu'au 08/11/2026)",
       "Première ascension : Pogue, Hemken (MP, date non donnée)"
-    ]
+    ],
+    "envie": 1
   },
   {
     "id": "jacksons-thumb-theater-of-shadows",
@@ -28615,9 +28609,7 @@
     "ambiance": "Granite peu raide sur une arête ; L3 un peu aérienne ; rappel qui finit en fil d'araignée (retour MP).",
     "equipement": "equipee",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "Dans le niveau avec de la marge et très bien protégée (jusqu'à 15-18 points par longueur) ; seul le rappel en partie dans le vide demande de l'attention.",
+    "statut": "faisable",
     "projet": "Road trip USA",
     "approche": "Depuis le parking, prendre le sentier qui va vers Steinfell's Dome, puis traverser à gauche par un sentier jusqu'à la formation secondaire, Jackson's Thumb (MP). Un retour la trouve plus longue et plus raide à la fin qu'elle n'en a l'air. Temps de marche non décrit.",
     "descente": "2 rappels avec une seule corde de 60 m sur relais en place, jusqu'à un grand couloir, puis sentier jusqu'au pied (MP). Un retour descend en un seul rappel de 70 m, tout juste ; avec 60 m, s'arrêter au 2e relais. Passage progressif en fil d'araignée. NŒUDS EN BOUT DE CORDE. Couloir jugé pénible par un autre retour.",
@@ -28674,7 +28666,8 @@
       "Camptocamp : aucune fiche trouvée (22/12/2026)",
       "Commentaires Mountain Project (jusqu'au 10/10/2026)",
       "Première ascension : Pogue, Cunningham, Goodwin, 1999 (MP)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "linville-gorge-the-mummy",
@@ -28706,9 +28699,7 @@
     "ambiance": "Quartzite peu raide, rocher jugé excellent (sortie C2C 2002) ; dernière dalle facile mais moussue et exposée (MP). Dans le secteur, les voies serpentent et l'itinéraire peut être difficile à lire.",
     "equipement": "trad",
     "cote_equipement": "P4",
-    "statut": "a_etudier",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "Court et facile (≈ 4b), se protège bien sur coinceurs ; la vraie difficulté est de trouver l'accès et la sortie.",
+    "statut": "faisable",
     "projet": "Road trip USA",
     "approche": "Env. 1 h 30, par le haut, délicate à trouver (C2C). Parking de Table Rock Picnic Area : sentier près des toilettes vers le S (Shortoff) ; après 15 min, rochers The Chimneys ; laisser deux sentes à droite, prendre la 3e (pin marqué de peinture blanche ; borne blanche selon un retour 2019) jusqu'au haut des falaises. Passer le 1er couloir, continuer à gauche (vu du haut) et descendre le 2e, raide, juste avant le pilier Mummy (rappel possible). Départ près d'un arbre, sous une fissure débutant à 10 m du sol.",
     "descente": "À pied : du sommet de la falaise, rejoindre à gauche l'itinéraire de montée (C2C). Un retour de 2019 signale une sente perdue puis une heure dans les ronces : repérer le chemin du retour avant de descendre au pied.",
@@ -28763,7 +28754,8 @@
       "Commentaires Mountain Project (jusqu'au 02/11/2025)",
       "Camptocamp, itinéraire 54812 et sortie 64306 (01/06/2002), consultés le 22/12/2026",
       "Première ascension : Gillespie, Mitchell, Longenecker, 1971 (MP, C2C)"
-    ]
+    ],
+    "envie": 1
   },
   {
     "id": "linville-gorge-the-daddy",
@@ -28795,9 +28787,7 @@
     "ambiance": "Quartzite peu raide, rocher solide d'après les retours. Larges vires entre les longueurs ; mousse et lichen si l'on s'écarte de l'itinéraire.",
     "equipement": "trad",
     "cote_equipement": "P4",
-    "statut": "a_etudier",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "Dans le niveau (≈ 4c) et bien protégeable selon les retours ; accès raide et long à trouver, relais à construire.",
+    "statut": "faisable",
     "projet": "Road trip USA",
     "approche": "Env. 1 h 30, par le haut, délicate à trouver (C2C). Parking de Table Rock Picnic Area : sentier près des toilettes vers le S (Shortoff) ; après 15 min, rochers The Chimneys ; laisser deux sentes à droite, prendre la 3e (pin marqué de peinture blanche ; borne blanche selon un retour 2019) jusqu'au haut des falaises. Descendre le couloir vers la paroi S, dépasser The Mummy et tourner l'angle ; départ sous une large écaille-dièdre gauche surmontée d'un pin. C2C : prendre le 2e couloir, raide, juste avant le pilier Mummy (rappel possible).",
     "descente": "À pied : partir tout droit vers l'arrière, trouver une petite sente raide qui ramène par la gauche au haut du couloir d'accès (MP). Pour refaire une voie dans l'Amphitheater : rappel sur spits dans le couloir derrière le pilier, 60 m suffisante selon un retour 2021 (page The Mummy).",
@@ -28859,7 +28849,8 @@
       "Commentaires Mountain Project (jusqu'au 24/10/2026)",
       "Camptocamp, itinéraire 54811 et sortie 64307 (01/06/2002), consultés le 22/12/2026",
       "Première ascension : Art Williams, Mike Holloway, 1972 (MP)"
-    ]
+    ],
+    "envie": 1
   },
   {
     "id": "pingora-east-ledges",
@@ -28886,9 +28877,7 @@
     "ambiance": "Granite (C2C), grandes vires et gradins. Facile si l'on suit la bonne ligne ; hors itinéraire, plus dur et beaucoup de blocs instables selon un retour. Cadre alpin réputé du Cirque of the Towers.",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "engagee",
-    "raison_suggestion": "Escalade très facile, mais on se perd aisément (rocher instable hors itinéraire), en montagne isolée et avec une descente en rappels à trouver.",
+    "statut": "faisable",
     "projet": "Road trip USA",
     "approche": "4 à 5 h de marche du parking au Cirque of the Towers (sortie C2C 1355911) ; itinéraire non décrit sur MP, à vérifier. Départ de la voie : quelques mètres à droite de South Buttress.",
     "descente": "Rappels près de South Buttress, en général plus rapides que de désescalader East Ledges (longue désescalade et un ou deux rappels) selon MP. Accès par la rampe-couloir à l'angle SE. Nombre et longueur des rappels non précisés, à vérifier.",
@@ -28913,7 +28902,8 @@
       "Commentaires Mountain Project (jusqu'au 03/09/2025)",
       "Pas d'itinéraire East Ledges sur Camptocamp ; voie voisine 1355908 (Left Side Cracks) et sortie 1355911 (19/09/2009) pour l'altitude, la marche et le bivouac",
       "Première ascension : Orrin Bonney, Frank et Notsie Garnick, 1940 (MP)"
-    ]
+    ],
+    "envie": 1
   },
   {
     "id": "tahquitz-white-maidens-walkway",
@@ -28940,9 +28930,7 @@
     "ambiance": "Éperon effilé en bas, arrondi au-dessus de la dent. Escalade variée : fissures, angle exposé, gradins, traversée et dalle facile en adhérence pour finir.",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "Facile (≈ 4a) et sans cote de danger sur MP ; rester sur la bonne ligne et bien préparer la descente, qui a causé des accidents.",
+    "statut": "faisable",
     "projet": "Road trip USA",
     "approche": "Non décrite sur la page MP de la voie. Accès général à Tahquitz (C2C, Open Book) : d'Idyllwild, remonter Fern Valley, se garer au dernier virage à gauche avant le parc ; 20 m plus bas, bon chemin à gauche ; au gros cairn, sente raide à gauche, 15-20 min jusqu'à un gros bloc. Le pied de Maiden Buttress est à repérer à gauche de Lunch Rock ; départ du côté gauche de l'éperon (MP).",
     "descente": "La plus simple : grimper au sommet, descendre au SE jusqu'au col (2e/3e classe US), puis suivre le sentier dans le sens horaire autour du rocher. Plus courte : Friction Route, depuis l'E d'un gros bloc en haut du col, par rampes et vires jusqu'au sol ; facile si on la connaît, mais des grimpeurs s'y sont perdus et ont fait de graves chutes (MP).",
@@ -28968,7 +28956,8 @@
       "Commentaires Mountain Project (jusqu'au 24/06/2025)",
       "Pas d'itinéraire correspondant sur Camptocamp ; voie voisine 804042 (Open Book) pour l'accès, consultée le 22/12/2026",
       "Première ascension : Jim Smith, Arthur Johnson, 08/1937 (MP)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "mount-moran-cmc-route",
@@ -28995,9 +28984,7 @@
     "ambiance": "Grande face surtout peu raide, avec quelques courts ressauts ; nombreuses lignes possibles à gauche du filon sombre Black Dike. Escalade jugée très agréable (retour 2025).",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "bientot",
-    "raison_suggestion": "Escalade facile (≈ 4b), mais vraie course alpine de deux jours : canoë, longue approche, rappels et désescalade difficiles à trouver.",
+    "statut": "bientot",
     "projet": "Road trip USA",
     "approche": "Canoë sur String et Leigh Lakes, puis sentier raviné, env. 460 m de montée jusqu'au camp CMC. De là, sente cairnée vers Drizzlepuss : barres en 4e classe (5e si l'on rate le passage), puis pierrier à gauche autour de West Horn. Du sommet de Drizzlepuss, descendre un peu à droite (N) à un relais ; rappel ou désescalade jusqu'à la brèche (MP). Sans bateau, le tour de Leigh Lake n'a presque plus de sentier (2025).",
     "descente": "Par le côté S de la face E : 4e classe sans rappel si l'on trouve la bonne ligne (MP). En 2025, une cordée a fait des rappels, avec 60-70 m de désescalade entre le 1er (petit cairn) et le 2e, dur à trouver, puis 3 ou 4 autres ; simple de 60 m trop courte pour deux d'entre eux. De la brèche, remonter à Drizzlepuss en restant au S, puis redescendre au camp.",
@@ -29023,7 +29010,8 @@
       "Commentaires Mountain Project (jusqu'au 23/09/2025)",
       "Pas d'itinéraire sur Camptocamp (recherche du 22/12/2026)",
       "Première ascension : Paul Petzoldt et des membres du Chicago Mountaineering Club, 1941 (MP)"
-    ]
+    ],
+    "envie": 1
   },
   {
     "id": "ingalls-peak-south-ridge",
@@ -29050,9 +29038,7 @@
     "ambiance": "Péridotite et serpentine, roche issue du manteau terrestre, rare en surface (retour 2026). Bonnes fissures, mais serpentine lisse et glissante, polie par les passages.",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "Facile (≈ 4a), court et bien protégeable, spits à deux relais ; attention aux rappels qui coincent et à la neige à l'approche en début de saison.",
+    "statut": "faisable",
     "projet": "Road trip USA",
     "approche": "Ingalls Way Trail 1390 : tourner à droite vers Longs Pass, puis à gauche vers Ingalls Pass. Après le col, traverser sur neige ou par le sentier, selon la saison, jusqu'à la brèche S du sommet S. Départ du sentier vers 47.43683, -120.93668 (MP). Durée non indiquée, à vérifier.",
     "descente": "Rappels dans la voie : une simple de 70 m suffit pour 4 rappels, avec de courts pas faciles à désescalader en bas de deux d'entre eux (retour 08/2026). Une 60 m est trop courte d'env. 4,5 m depuis le relais de L3. Ne pas rejoindre directement le haut de L2 depuis le sommet, même avec deux cordes de 60 m : fort risque de corde coincée ; s'arrêter au relais de L3 (MP).",
@@ -29106,7 +29092,8 @@
       "Commentaires Mountain Project (jusqu'au 05/10/2026)",
       "Pas d'itinéraire sur Camptocamp (recherche du 22/12/2026)",
       "Première ascension : Keith Rankin, Ken Colbert, 1941 (MP)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "vestal-peak-wham-ridge",
@@ -29133,9 +29120,7 @@
     "ambiance": "Rocher en général solide, mais beaucoup de blocs instables posés sur les vires. Fissures souvent bouchées ou pleines de végétation : protection rare. Vue immense au sommet.",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "bientot",
-    "raison_suggestion": "Facile (≈ 4a) mais cotée R, 10 longueurs de 60 m difficiles à protéger, très loin de la route, avec une descente dans du terrain instable.",
+    "statut": "bientot",
     "projet": "Road trip USA",
     "approche": "Non décrite sur Mountain Project, à vérifier (cartes Snowdon Peak puis Storm King Peak). Passe par Vestal Basin (retour 2024). Au pied, monter à pied le bas de la face, peu raide, jusqu'à une grande vire herbeuse en diagonale vers la droite : premier endroit pour s'encorder ; une autre vire à blocs, 2,5 longueurs plus haut, convient aussi (MP).",
     "descente": "Pas de rappels. Par le versant arrière et le col côté Arrow Peak : pierrier pénible ; rester sur le côté O du couloir, le côté E est dangereusement instable (2025). Autre option, sans doute plus longue : à l'E et au S vers Trinity Peaks, pente instable en 3e/4e classe jusqu'au col, puis pierriers et rive SE de Vestal Lake (2024).",
@@ -29197,6 +29182,7 @@
       "Commentaires Mountain Project (jusqu'au 08/07/2025)",
       "Pas d'itinéraire sur Camptocamp (recherche du 22/12/2026)",
       "Première ascension : Burrows, Schnackenberg, Patterson, 18/07/1941 (MP)"
-    ]
+    ],
+    "envie": 2
   }
 ]
