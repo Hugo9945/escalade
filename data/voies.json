@@ -30444,9 +30444,7 @@
     "ambiance": "Calcaire des Rocheuses, de très bon à franchement mauvais selon les longueurs : blocs instables et vires de pierraille, surtout en L4 et dans le haut. Itinéraire peu évident, avec beaucoup de variantes. Presque tous les relais sont à construire sur coinceurs ou pitons. Vent fréquent (retour 2026).",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "bientot",
-    "raison_suggestion": "5.8 PG13 en terrain d'aventure, au-dessus de vos grandes voies actuelles : 10-11 longueurs, protection espacée, rocher à trier, itinéraire et descente difficiles à trouver.",
+    "statut": "bientot",
     "projet": "Canada",
     "approche": "1 h à 1 h 30. Parking du Galatea Trail (Highway 40). Descendre, passer le pont suspendu puis un petit pont ; au T, à droite sur le Terrace Trail sur quelques centaines de m jusqu'au 1er lit de ruisseau à sec. Le remonter env. 200 m, puis bonne sente à droite jusque sous Kidd Falls (eau). Traverser à gauche par des vires faciles vers un bosquet, descendre à son bord gauche, puis courte dalle (4e classe/5e facile) en haut à gauche jusqu'au gros arbre au pied de l'arête (MP).",
     "descente": "1 h 30 à 2 h (3 h 45 pour un retour). Du relais à 2 spits : R1 28-30 m vers la gauche (vue grimpeur, face au rocher) jusqu'à une petite vire ; R2 45-50 m plein vide, ou en deux avec un relais caché 12-15 m plus bas, puis 33 m. Du pierrier : sente, grand cairn à droite (vue skieur), longue traversée à droite sous les barres, retour loin à gauche sur l'arête, la descendre en tirant à gauche. Dans les arbres (cairn) : rappel de 20 m sur arbre, couloir raide, puis prairies à gauche vers la sente d'approche.",
@@ -30537,7 +30535,8 @@
       "Commentaires Mountain Project (jusqu'au 05/10/2026)",
       "Camptocamp : aucune fiche trouvée (recherches « The Fold » et « Mount Kidd » le 22/12/2026)",
       "Première ascension : Rudi Kranabitter et Ferdl Taxbock, 1985 (MP)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "brandywine-bastardo",
@@ -30571,9 +30570,7 @@
     "ambiance": "Paroi un peu cassée et végétale, coupée par trois larges vires ; belles longueurs en 5.7 et 5.8, les faciles sont moins intéressantes selon un retour. Marches de bruyère glissantes si mouillées (L2). Rocher friable en L12. Moustiques en août.",
     "equipement": "equipee",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "bientot",
-    "raison_suggestion": "Très bien équipée, mais 12 longueurs avec plusieurs 5.8 et un pas de 5.8+, longue journée en montagne et désescalade exposée si l'on descend à pied.",
+    "statut": "bientot",
     "projet": "Canada",
     "approche": "Du parking supérieur (4x4 selon le topo ; en 2026, un retour conseille 20 cm de garde au sol, un autre dit qu'un petit SUV suffit) : piste, puis sentier de Brandywine Meadows. Au bout des prairies, quitter le sentier et monter raide la côte un peu végétale juste à droite de la grande cascade, jusqu'aux rochers ; les longer à gauche par une sente (court passage en forêt) jusqu'au départ. 5,5 km, 450 m de montée, env. 1 h 30 à 2 h. Depuis le parking inférieur : 2 h 30 (retour 2026).",
     "descente": "En rappel dans la voie avec une corde de 60 m : conseillé par le topo à ceux qui viennent de la couenne ou cherchent mal leur chemin ; bien repérer les relais en montant. À pied (env. 2 h 30) : vers le SO, arête exposée de 4e classe équipée de spits (garder baudrier et corde, rester côté E du rocher), puis Metal Dome ou son contournement par l'O et le sentier cairné. Autre option, raide et broussailleuse, vers Brandywine Meadows à partir de 50.10722, -123.19129.",
@@ -30684,7 +30681,8 @@
         "titre": "Bastardo (Quickdraw Publications, PDF)",
         "url": "https://quickdrawpublications.com/wp-content/uploads/topos/Whistler_Bastardo.pdf"
       }
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "mount-rundle-gold-rush",
@@ -30711,9 +30709,7 @@
     "ambiance": "Dalle continue sur 9 longueurs, puis forêt, vire (Marmot Ledge) et trois longueurs plus haut. Rocher très bon par endroits, cassé à d'autres : chutes de pierres si une cordée est au-dessus.",
     "equipement": "equipee",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "Très bien équipée et dans votre niveau : surtout du 5.4 à 5.6, quelques pas de 5.7. Seuls la longueur (14 longueurs) et la descente pénible demandent de partir tôt.",
+    "statut": "faisable",
     "projet": "Canada",
     "approche": "Même parking que Rundlehorn (Banff Golf Course Road, près du clubhouse). Monter par le ravin de droite vers MacLab Slab, puis chercher à droite une sente et des cairns menant au pied de la plus grande partie de dalle. Départ à gauche d'une grande entaille, par une brèche dans les toits (MP). Premier spit difficile à trouver selon une légende de photo. Temps non donné.",
     "descente": "À pied (possible depuis 2020) : env. 1 h, balisée mais très raide, sur gravier et terre instables (retours 2024). En rappel, longueur par longueur avec une corde de 60 m selon les ouvreurs : 3 rappels, retour par les cairns, regrimper L10 en sens inverse, puis rappels dans la voie. N'enchaîner deux rappels qu'avec 2 cordes : avec une seule de 70 m, il a manqué 5 à 7 m sur L13+L12 (retour 2026).",
@@ -30830,7 +30826,8 @@
       "Gripped Magazine, article des ouvreurs du 18/08/2019 (https://gripped.com/news/gold-rush-is-new-banff-14-pitch-bolted-5-7/), consulté le 22/12/2026",
       "Camptocamp : aucune fiche trouvée (recherches « Gold Rush » et « Rundle » le 22/12/2026)",
       "Première ascension : David Smart et Brandon Pullan, 2019 (MP, Gripped)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "psyche-slab-tachypsychia",
@@ -30857,9 +30854,7 @@
     "ambiance": "Granite : fissures, dièdres peu marqués et dalles. Coin d'ombre en cours de voie l'après-midi. L1 ruisselle après la pluie ; L7 sale selon un retour de 2025.",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "5.6 bien protégé, sans passage bloquant, relais surtout spités et rappels possibles avec votre corde double ; décrite comme une bonne première grande voie.",
+    "statut": "faisable",
     "projet": "Canada",
     "approche": "Env. 20 min depuis le parking du CAD Memorial Camp. Sentier de gauche comme pour Day Pass / SRI ; avant SRI, suivre à gauche les rubans bleus sur une sente peu marquée : forêt, couloir d'éboulis ou d'avalanche, forêt, second couloir, puis pied de la voie à un gros cèdre. Si l'on perd la trace, revenir au dernier ruban. Pantalon long conseillé (broussailles) (MP).",
     "descente": "En rappel dans la voie avec 2 cordes de 60 m : sauter le relais sur coinceurs de L2 et aller directement du haut de L3 au haut de L1 (MP). La corde simple de 70 m ne suffit pas partout : un retour de 2025 a eu besoin d'une seconde corde du haut de L4 au haut de L2, puis de là au sol. Prendre la double 2 × 60 m. Sandales agréables pour les rappels.",
@@ -30931,7 +30926,8 @@
       "Commentaires Mountain Project (jusqu'au 05/08/2025)",
       "Camptocamp : aucune fiche trouvée (recherches « Tachypsychia » et « Eldred » le 22/12/2026)",
       "Première ascension : Rhymer, Ennis, Tucker, 2018-2019 (MP)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "stawamus-chief-calculus-crack",
@@ -30958,9 +30954,7 @@
     "ambiance": "Granite, partie la plus raide de l'Apron : fissures à doigts, à mains et à poings, avec une belle impression de vide selon un retour. Fin en dalle peu inclinée.",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "bientot",
-    "raison_suggestion": "5.8 (≈ 5b) en trad à répéter sur deux longueurs, avec des relais à construire : à votre limite actuelle, même si la voie se protège très bien.",
+    "statut": "bientot",
     "projet": "Canada",
     "approche": "Départ sur le contrefort nord de l'Apron. L1 et L2, communes avec St. Vitus' Dance, mènent à Baseline Ledge ; la suite part de cette vire (MP). Sentier, parking et temps de marche : non décrits sur Mountain Project, à vérifier.",
     "descente": "4 rappels dans le couloir, la corde simple de 70 m suffit (60 m juste) ; faire des nœuds en bout de corde. Du dernier arbre, redescendre quelques pas dans la dalle : chaînes à droite, entre deux arbres. R1 env. 15 m ; R2 30 m pile ; R3 env. 25 m jusqu'au bord d'une grande vire (ce n'est pas le sol !) ; R4 env. 20 m, relais à chaînes sur une toute petite vire (ne pas s'arrêter aux maillons vus juste après le départ de R3). Autre option selon un retour : monter à la vire Broadway, la traverser et descendre à pied par le sentier.",
@@ -31028,7 +31022,8 @@
       "Commentaires Mountain Project (jusqu'au 05/08/2025)",
       "Camptocamp : aucune fiche trouvée (recherches « Calculus Crack » et « Calculus Squamish » le 22/12/2026)",
       "Première ascension : Fred Beckey et D. Beckstead, 1966 (MP)"
-    ]
+    ],
+    "envie": 3
   },
   {
     "id": "mount-chek-how-did-i-get-here",
@@ -31055,9 +31050,7 @@
     "ambiance": "Suite de ressauts reliés par de la marche en forêt : dalles, courts murs raides, arête facile, traversée sur grosses prises de pieds et dièdre. Ambiance un peu aventure, belle vue au sommet (MP).",
     "equipement": "equipee",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "Équipée et bien protégée, un seul passage en 5.8 (≈ 5b) en L2, le reste en 5.7 maximum, et on peut s'échapper à pied.",
+    "statut": "faisable",
     "projet": "Canada",
     "approche": "Rejoindre Electric Avenue (env. 5 min depuis l'embranchement de la Conroy Forest Service Road), puis le départ de Frontside 180, quelques dizaines de mètres plus loin. De là, descendre le sentier de The Monastery pendant 2 min : L1 part juste au bord, avant que le sentier ne remonte. Pour partir directement de L2 : continuer 1 à 2 min en montée, puis à gauche vers la grande vire (MP).",
     "descente": "À pied, pas de rappel décrit : du dernier relais, suivre le sentier balisé par des rubans jusqu'au croisement avec celui du sommet (Frontside 180), puis descendre ce dernier par le versant O en passant par The Monastery (MP). La corde simple de 70 m suffit. Pour abandonner : à pied en haut de L1, L2 ou L4.",
@@ -31137,7 +31130,8 @@
       "Commentaires Mountain Project (jusqu'au 19/04/2026)",
       "Camptocamp : aucune fiche trouvée (recherche « How Did I Get Here » le 22/12/2026)",
       "Première ascension : Maltman, Somji et compagnons, 2024 (MP)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "shannon-falls-the-spirit-of-squamish",
@@ -31164,9 +31158,7 @@
     "ambiance": "Granite : fissure à mains et à doigts, dülfer raide sur écailles, fissure large mais facile, traversée en dalle bien équipée, dièdres. Passages dans les arbres entre les longueurs.",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "bientot",
-    "raison_suggestion": "Trois longueurs en 5.8 (≈ 5b) en trad sur 8 : à votre limite actuelle, même si les relais sont spités et la voie très appréciée.",
+    "statut": "bientot",
     "projet": "Canada",
     "approche": "Du parking de Shannon Falls, passer le pont, monter le sentier vers les chutes et prendre à gauche à l'intersection (MP). Départ au pied de Klahanie Crack. Temps de marche non donné.",
     "descente": "À pied, par la droite : sentier de descente des grimpeurs « Upper Falls », le même que pour Skywalker (MP). Pas de rappel : la corde simple de 70 m suffit.",
@@ -31244,7 +31236,8 @@
       "Commentaires Mountain Project (jusqu'au 29/05/2026)",
       "Camptocamp : aucune fiche trouvée (recherche « Spirit of Squamish » le 22/12/2026)",
       "Première ascension : Aaron Kristiansen et Cameron Hunt, avril 2021 (MP)"
-    ]
+    ],
+    "envie": 3
   },
   {
     "id": "stawamus-chief-banana-peel",
@@ -31289,9 +31282,7 @@
     "ambiance": "Granite : dalles en adhérence entre des îlots d'arbres, rail horizontal, écailles et « cuillères » creusées par l'eau. Quelques pas de 5.7, le reste souvent vers 5.4 selon un retour. Mollets et tendons d'Achille sollicités.",
     "equipement": "trad",
     "cote_equipement": "P3",
-    "statut": "a_etudier",
-    "statut_suggere": "engagee",
-    "raison_suggestion": "5.7 (≈ 5a), dans votre niveau, mais dalles PG13 avec plusieurs passages non protégeables ; C2C la réserve à des premiers de cordée capables de s'engager en dalle.",
+    "statut": "faisable",
     "projet": "Canada",
     "approche": "Départ commun avec Diedre, ou plus à droite par quelques spits (MP). Du parking, suivre le sentier le long de la paroi (C2C ; la suite de sa description vise surtout le départ de Bottom Line, plus bas). Le départ commun est à l'endroit où la dalle est la plus abordable. Temps de marche non donné ; voir aussi l'approche décrite sur la fiche de Diedre.",
     "descente": "À pied : suivre la vire Broadway vers la droite, avec quelques pas de désescalade, jusqu'à la forêt et au sentier qui ramène au pied (C2C). Descente non décrite sur la page MP. Le rappel de 40 m cité par C2C ne concerne que l'extension Granville Street. La corde simple de 70 m suffit.",
@@ -31365,6 +31356,7 @@
       "Commentaires Mountain Project (jusqu'au 13/08/2026)",
       "Camptocamp, itinéraire 349721 (sa cotation TD-, 5c, 5b obligatoire, vaut pour l'enchaînement avec les extensions, donc non reprise ici) et sortie 706596, consultés le 22/12/2026",
       "Première ascension : Dan Tate et Barry Hagen, juillet 1965 (MP et C2C)"
-    ]
+    ],
+    "envie": 2
   }
 ]
