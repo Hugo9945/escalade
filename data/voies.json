@@ -11640,8 +11640,8 @@
     "cotation_libre_max": "3a",
     "cotation_obligatoire": "",
     "engagement": "équipement P4+",
-    "hauteur": "",
-    "nb_longueurs": "",
+    "hauteur": "env. 182 m (600 ft)",
+    "nb_longueurs": "6",
     "orientation": "E",
     "duree": "1 jour",
     "ambiance": "",
@@ -11659,7 +11659,8 @@
     "sources": [
       "Camptocamp, itinéraire 1072851 (Freeway), consulté le 15/10/2026 (fiche sans description : seuls les champs structurés sont repris)",
       "Notre sortie Camptocamp 1939705 du 18/09/2025",
-      "Parkings / points d'accès : points d'accès Camptocamp associés à l'itinéraire, consultés le 18/11/2026"
+      "Parkings / points d'accès : points d'accès Camptocamp associés à l'itinéraire, consultés le 18/11/2026",
+      "Mountain Project, voie 105752023 (https://www.mountainproject.com/route/105752023/freeway), consultée le 22/12/2026 : hauteur et nombre de longueurs"
     ],
     "equipement": "trad",
     "cote_equipement": "P4+",
