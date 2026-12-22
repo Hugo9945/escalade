@@ -11635,24 +11635,31 @@
         "url": "https://www.camptocamp.org/routes/1072851"
       }
     ],
-    "objectif": "",
+    "objectif": "Grande classique facile de Boulder : remonter la face est du Second Flatiron en diagonale vers la droite, jusqu'au sentier entre le First et le Second Flatiron. La sortie n'est pas le vrai sommet : pour l'atteindre, il faut passer derrière la face et suivre une section nettement plus sérieuse.",
     "cotation_globale": "F",
     "cotation_libre_max": "3a",
     "cotation_obligatoire": "",
-    "engagement": "équipement P4+",
+    "engagement": "Équipement P4+ (C2C) : aucun point en place. Très souvent parcourue en solo, mais une chute y serait grave sur presque toute la voie (retour MP 2026)",
     "hauteur": "env. 182 m (600 ft)",
     "nb_longueurs": "6",
     "orientation": "E",
     "duree": "1 jour",
-    "ambiance": "",
+    "ambiance": "Dalles de grès peu raides et compactes, puis une arête logique et continue. Petit saut (env. 1,5 à 2 m vers le bas) à une brèche, contournable en désescalade. Vue sur les Flatirons, Boulder et Denver. Voie très fréquentée.",
     "statut": "fait",
     "projet": "États-Unis 2025",
-    "approche": "",
-    "descente": "",
-    "materiel": "",
+    "approche": "Env. 30 min (MP). De Chautauqua, prendre le Chautauqua Trail jusqu'au Flatirons Loop Trail, puis la branche du Second/Third Flatiron. Après un pierrier, le sentier s'élargit et passe au point le plus bas du Second Flatiron : la voie part là.",
+    "descente": "À pied, sans rappel : de l'arête nord, continuer jusqu'à la brèche d'où l'on sort de la face en marchant, puis suivre à droite le sentier entre le First et le Second Flatiron jusqu'à Chautauqua. Ne pas descendre dès que l'on voit le sentier sous l'arête (SummitPost).",
+    "materiel": "Encordé : rack standard (MP) ; SummitPost conseille un petit jeu de friends petits et moyens et des sangles pour les arbres, car le rocher compact se protège peu. Notre rack convient. Chaussons ou chaussures d'approche adhérentes.",
     "longueurs": [],
-    "strategie": [],
-    "retex": [],
+    "strategie": [
+      "Le bas (15 à 30 premiers mètres) et une section près du haut sont les passages les plus délicats, estimés 5.1 à 5.4 par des retours récents, contre 5.0 affiché sur MP.",
+      "Le bas n'a pas de ligne évidente, on peut vite s'égarer dans plus dur. Dans le haut, bien trouver l'endroit où passer côté nord pour rejoindre la dalle finale.",
+      "Fermetures pour les rapaces et les sentiers à vérifier auprès de la ville de Boulder. Été 2026 : sentier 1er/2e Flatiron fermé, mais descente des grimpeurs autorisée (retour MP)."
+    ],
+    "retex": [
+      "18/09/2025 (notre sortie) : faite en solo, sans matériel. Escalade très facile mais assez longue pour une vraie sensation de parcours. Départ trouvé grâce à la photo de l'attaque sur Mountain Project. Saut fait à la brèche. Arrêt à la sortie de Freeway, sans aller au vrai sommet.",
+      "13/07/2026 (MP) : vraie escalade au départ et près du haut, facile au milieu ; ne pas sous-estimer les conséquences d'une chute."
+    ],
     "horaires": "",
     "notes": "",
     "images": [],
@@ -11660,7 +11667,8 @@
       "Camptocamp, itinéraire 1072851 (Freeway), consulté le 15/10/2026 (fiche sans description : seuls les champs structurés sont repris)",
       "Notre sortie Camptocamp 1939705 du 18/09/2025",
       "Parkings / points d'accès : points d'accès Camptocamp associés à l'itinéraire, consultés le 18/11/2026",
-      "Mountain Project, voie 105752023 (https://www.mountainproject.com/route/105752023/freeway), consultée le 22/12/2026 : hauteur et nombre de longueurs"
+      "Mountain Project, voie 105752023 (https://www.mountainproject.com/route/105752023/freeway), page du secteur Second Flatiron et commentaires (jusqu'au 25/08/2026), consultés le 22/12/2026. La longueur vient de là ; SummitPost cite env. 245 m (800 ft) d'après le livre de Gerry Roach",
+      "SummitPost, « Second Flatiron – Freeway » (https://www.summitpost.org/second-flatiron-freeway/168046), consulté le 22/12/2026"
     ],
     "equipement": "trad",
     "cote_equipement": "P4+",
