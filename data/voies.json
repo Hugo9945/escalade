@@ -29184,5 +29184,1191 @@
       "Première ascension : Burrows, Schnackenberg, Patterson, 18/07/1941 (MP)"
     ],
     "envie": 2
+  },
+  {
+    "id": "guides-rock-aftonroe",
+    "nom": "Guides Rock – Aftonroe",
+    "sous_titre": "Voie équipée sur l'éperon de droite de Guides Rock (Mt. Cory), avec une descente séparée",
+    "massif": "Alberta (Canada)",
+    "secteur": "Parc national de Banff – Mt. Cory (Take it for Granite)",
+    "coordonnees": {
+      "lat": 51.17342,
+      "lon": -115.69507,
+      "repere": "Coordonnées GPS de la voie sur Mountain Project (à vérifier)"
+    },
+    "parkings": [],
+    "camptocamp": [],
+    "objectif": "Grande voie équipée très parcourue : 215 m en 8 longueurs, 5.7 maximum (≈ 5a), sur du bon calcaire, avec vue de Rundle à Pilot. Le nom est l'ancien nom local du marais au pied de la voie, choisi en mémoire du journaliste Jon Whyte (MP).",
+    "cotation_globale": "",
+    "cotation_libre_max": "≈ 5a (5.7 US)",
+    "cotation_obligatoire": "",
+    "engagement": "Voie équipée, relais en place ; échappatoire possible au sommet de L5 (vire). Pas de cotation d'engagement sur MP",
+    "hauteur": "215 m (708 ft)",
+    "nb_longueurs": "8 (enchaînables par deux, sauf L5)",
+    "orientation": "",
+    "duree": "1 jour",
+    "ambiance": "Calcaire gris très adhérent, parfois tranchant, un peu poli selon un retour de 2025. Dalles et murs courts à bonnes réglettes, grandes vires boisées où il reste des pierres instables.",
+    "equipement": "equipee",
+    "cote_equipement": "",
+    "statut": "a_etudier",
+    "statut_suggere": "faisable",
+    "raison_suggestion": "5.7 (≈ 5a) équipé, 3 à 7 points par longueur dans les sept premières, relais en place : dans le niveau. Vigilance : fermeture de route et chutes de pierres.",
+    "projet": "Canada",
+    "approche": "Se garer sur l'aire (point de vue) côté sud de la Bow Valley Parkway, à env. 3 km de la bifurcation, avant la séparation de la route en venant de Canmore. Une sente peu marquée monte au secteur Take it for Granite, sur pierres instables (MP). Aftonroe est la ligne de spits la plus à droite de l'éperon de droite, à côté de For Sure ; 1er spit à env. 5 m, sur rocher gris. Temps de marche non donné.",
+    "descente": "Descente séparée conseillée : 3 rappels (30, 25, 25 m) à droite de la voie (vu en montant) jusqu'à une bonne vire, la suivre vers l'est (Banff), sente cairnée, corde fixe, puis petit ravin en restant à gauche en descendant, et retour à l'ouest au pied. Autre option : rappels dans la voie ; le 3e fait 30 m pleins (nœuds en bout de corde), puis désescalade facile assurée. La corde simple de 70 m suffit dans les deux cas.",
+    "materiel": "15 dégaines et 2 sangles longues (MP), surtout si on enchaîne des longueurs. Notre rack convient : 33 dégaines, corde simple de 70 m. Casque indispensable.",
+    "horaires": "Non donnés sur MP ; un retour d'août 2025 mentionne une présence sur place de 8 h à 15 h 30.",
+    "notes": "",
+    "longueurs": [
+      {
+        "titre": "Aftonroe",
+        "lignes": [
+          {
+            "n": "L1",
+            "cotation": "≈ 5a (5.7)",
+            "longueur": 28,
+            "cheminement": "Tout droit sur 4 spits, puis passage plus dur en haut à droite ; relais sur Sofa Ledge (7 spits)."
+          },
+          {
+            "n": "L2",
+            "cotation": "≈ 4c (5.6)",
+            "longueur": 15,
+            "cheminement": "Murs gris courts, attention aux blocs instables dans un angle. Ignorer le relais de rappel à gauche (For Sure), aller à droite et gravir le mur orange (3 spits)."
+          },
+          {
+            "n": "L3",
+            "cotation": "≈ 5a (5.7)",
+            "longueur": 28,
+            "cheminement": "Partir droit, un peu à droite, passer sur le mur en haut du dièdre ; crux sur réglettes à travers les « vagues » de rocher, relais à droite (7 spits)."
+          },
+          {
+            "n": "L4",
+            "cotation": "≈ 4b (5.5)",
+            "longueur": 28,
+            "cheminement": "Belle dalle ; le 2e spit est un peu caché (4 spits)."
+          },
+          {
+            "n": "L5",
+            "cotation": "≈ 4c (5.6)",
+            "longueur": 45,
+            "cheminement": "Dalle, mur court, fissure en Dülfer, sortie à droite de l'arbre mort. Grande vire, puis terrain facile à droite du mur raide. Relais possible à l'arbre (4 spits)."
+          },
+          {
+            "n": "L6",
+            "cotation": "≈ 5a (5.7)",
+            "longueur": 29,
+            "cheminement": "Dalle facile, passer le petit surplomb (spit au-dessus), puis plus raide sur bonnes réglettes (7 spits)."
+          },
+          {
+            "n": "L7",
+            "cotation": "≈ 4c (5.6)",
+            "longueur": 28,
+            "cheminement": "Traverser à droite vers une dalle au rocher coupant, puis monter au relais (6 spits)."
+          },
+          {
+            "n": "L8",
+            "cotation": "≈ 3c (5.3)",
+            "longueur": 15,
+            "cheminement": "À gauche, puis terrain facile jusqu'à la grande vire ; relais sur chaîne autour d'un arbre."
+          }
+        ]
+      }
+    ],
+    "strategie": [
+      "Fermeture de la Bow Valley Parkway aux véhicules à moteur du 30 avril au 25 juin et du 1er septembre au 6 octobre ; vélos interdits de 20 h à 8 h pendant ces périodes (MP, dates à vérifier). Viser juillet-août ou après le 6 octobre.",
+      "Voie très fréquentée : partir tôt et prendre la descente séparée pour ne pas faire de rappels au-dessus des autres cordées.",
+      "L5 : des points et un relais récents ne figurent pas dans la description. Le mur vertical au-dessus du nouveau relais est plus dur ; l'original passe env. 10 m plus à droite.",
+      "Droits d'entrée du parc national de Banff : non décrits sur MP, à vérifier."
+    ],
+    "retex": [
+      "19/08/2026 (MP) : quelques spits ajoutés depuis le topo ; 7 rappels à droite de la voie, corde de 70 m utilisée, 60 m aurait suffi.",
+      "23/07/2026 (MP) : L3 ressentie comme la plus impressionnante ; beaucoup de pierres sur les grandes vires, un grimpeur touché par une pierre ; descente à pied lente depuis L5, raide et instable.",
+      "17/08/2025 (MP) : un peu poli, cotations justes ; hésitation d'itinéraire en L5 ; 2 spits en plus en L8."
+    ],
+    "images": [],
+    "sources": [
+      "Mountain Project, voie 107321855 (https://www.mountainproject.com/route/107321855/aftonroe), consultée le 22/12/2026",
+      "Mountain Project, secteur Mt. Cory (https://www.mountainproject.com/area/107321847/mt-cory), consulté le 22/12/2026",
+      "Commentaires Mountain Project (jusqu'au 19/08/2026)",
+      "Camptocamp : aucune fiche trouvée (recherches « Aftonroe » et « Guides Rock » le 22/12/2026)",
+      "Première ascension : Todd Anthony-Malone et Mark Klassen, 09/2011 (MP)"
+    ]
+  },
+  {
+    "id": "mount-norquay-escargot-corner",
+    "nom": "Mount Norquay – Escargot Corner",
+    "sous_titre": "Grand dièdre de la dalle supérieure, sur le versant ouest du Mt. Norquay",
+    "massif": "Alberta (Canada)",
+    "secteur": "Parc national de Banff – Mt. Norquay (Upper Norquay Slab)",
+    "coordonnees": {
+      "lat": 51.2025,
+      "lon": -115.5979,
+      "repere": "Point GPS général du Mt. Norquay, repris sur la page de la voie Mountain Project : le pied exact est à vérifier"
+    },
+    "parkings": [],
+    "camptocamp": [],
+    "objectif": "Voie de terrain d'aventure dans un dièdre : 242 m en 6 longueurs, 5.7 maximum (≈ 5a), relais spités. « Super classique » selon MP, sans doute la meilleure voie de ce niveau du parc de Banff selon l'auteur de la fiche ; peu de monde, ambiance alpine.",
+    "cotation_globale": "",
+    "cotation_libre_max": "≈ 5a (5.7 US)",
+    "cotation_obligatoire": "",
+    "engagement": "Grade III (échelle US : durée/engagement) ; approche longue et peu évidente, rappels dans la voie dangereux (pierres)",
+    "hauteur": "242 m (800 ft)",
+    "nb_longueurs": "6",
+    "orientation": "SO",
+    "duree": "1 jour",
+    "ambiance": "Très bon rocher à trous de dissolution, dalle assez peu raide coupée d'un dièdre : opposition, adhérence, Dülfer. Fossiles fragiles en L6, à ne pas utiliser comme prises. Soleil une grande partie de la journée en été.",
+    "equipement": "trad",
+    "cote_equipement": "",
+    "statut": "a_etudier",
+    "statut_suggere": "faisable",
+    "raison_suggestion": "5.7 (≈ 5a) bien protégeable, 6 longueurs, relais spités. Réserve : L4 très soutenue (45 m) et env. 2 h d'approche difficile à trouver ; à garder pour un jour de météo sûre.",
+    "projet": "Canada",
+    "approche": "Env. 2 h selon un retour de 2025, itinéraire jugé confus. Longer la clôture jusqu'au pied de l'arête, puis sente peu marquée jusqu'à un très gros cairn : tourner à gauche, perdre un peu d'altitude en contournant un petit éperon, puis suivre la sente. Un retour de 2023 place la bifurcation à 51.18978, -115.61391 (plusieurs replats trompeurs). La voie est le premier dièdre orienté à droite en partant de la gauche. Départ exact et parking non décrits sur MP.",
+    "descente": "Pas dans la voie, sauf urgence (chutes de pierres). Monter à gauche de la vire de sortie, puis à droite jusqu'à l'arête. La suivre en descente jusqu'à un ressaut net : bloc entouré d'une chaîne noire. Rappel avec corde double selon MP ; un retour de 2023 l'a fait en 2 rappels avec une corde simple de 70 m. Puis désescalade facile sur l'arête jusqu'au sentier d'approche. La double 2 × 60 m est le choix sûr.",
+    "materiel": "Friends jusqu'au Camalot #3, nuts, tricams (MP) ; relais tous spités. Notre rack convient pour les friends et les nuts. Manque : tricams (nous n'en avons pas). Corde double 2 × 60 m pour le rappel.",
+    "horaires": "Approche env. 2 h (retour MP 2025). Temps de montée et de descente non donnés.",
+    "notes": "",
+    "longueurs": [
+      {
+        "titre": "Escargot Corner",
+        "lignes": [
+          {
+            "n": "L1-L2",
+            "cotation": "≈ 4b (5.5)",
+            "longueur": 95,
+            "cheminement": "Rocher facile à trous de dissolution, deux relais spités."
+          },
+          {
+            "n": "L3",
+            "cotation": "≈ 4c (5.6)",
+            "longueur": 35,
+            "cheminement": "Petit surplomb, entrée dans le dièdre, Dülfer jusqu'à un relais spité presque suspendu."
+          },
+          {
+            "n": "L4",
+            "cotation": "≈ 5a (5.7)",
+            "longueur": 45,
+            "cheminement": "Longueur très soutenue : opposition, adhérence et Dülfer dans le dièdre ; bonnes protections sur toute la longueur."
+          },
+          {
+            "n": "L5",
+            "cotation": "≈ 4b (5.5)",
+            "longueur": 25,
+            "cheminement": "Le dièdre se couche et devient brisé : contourner par la droite les parties cassées et les éboulis, relais spité."
+          },
+          {
+            "n": "L6",
+            "cotation": "≈ 5a (5.7)",
+            "longueur": 45,
+            "cheminement": "Partie brisée, puis retour dans le dièdre ; fossiles cassants. À la fin, partir à gauche dès la petite vire couverte de pierraille (retour MP 2025). Relais 2 spits."
+          }
+        ]
+      }
+    ],
+    "strategie": [
+      "Saison à partir de fin juin en général, après la fonte de la neige (MP) : nous n'avons ni crampons ni piolet.",
+      "Préparer la trace GPS de l'approche avant de partir : c'est la principale difficulté signalée.",
+      "Garder des protections pour L4, longue et soutenue ; ne pas suivre la fissure tout droit à la fin de L6 (estimée 5.9/5.10 par un retour).",
+      "Voie de face SO en ambiance alpine : partir tôt et surveiller les orages. Accès au parc de Banff : à vérifier."
+    ],
+    "retex": [
+      "11/09/2025 (MP) : ne pas descendre en rappel dans la voie sauf urgence, danger important de chutes de pierres.",
+      "14/07/2025 (MP) : approche parfois difficile, compter 2 h ; itinéraire dans la voie assez simple ; escalade « fantastique ».",
+      "17/09/2023 (MP) : descriptions d'approche confuses ; après la bonne bifurcation, suivre les cairns ; 2 rappels avec une corde de 70 m."
+    ],
+    "images": [],
+    "sources": [
+      "Mountain Project, voie 105934330 (https://www.mountainproject.com/route/105934330/escargot-corner), consultée le 22/12/2026",
+      "Mountain Project, secteur Upper Norquay Slab (https://www.mountainproject.com/area/105934322/upper-norquay-slab), consulté le 22/12/2026",
+      "Commentaires Mountain Project (jusqu'au 11/09/2025)",
+      "Camptocamp : aucune fiche trouvée (recherches « Escargot Corner » le 22/12/2026)",
+      "Première ascension : Murray Toft et Allan Derbyshire, 1980 (MP)"
+    ]
+  },
+  {
+    "id": "cascade-mountain-mothers-day-buttress",
+    "nom": "Cascade Mountain – Mothers Day Buttress",
+    "sous_titre": "Éperon de calcaire gris à quelques minutes de Banff",
+    "massif": "Alberta (Canada)",
+    "secteur": "Parc national de Banff – Cascade Mountain",
+    "coordonnees": {
+      "lat": 51.2139,
+      "lon": -115.5373,
+      "repere": "Coordonnées GPS de la voie sur Mountain Project (à vérifier)"
+    },
+    "parkings": [],
+    "camptocamp": [],
+    "objectif": "Grande classique modérée : env. 333 m en 8 longueurs, 5.6 (≈ 4c), ou 5.7 (≈ 5a) avec une variante en L2. Conseillée par MP comme premier objectif long en tête, avec de bonnes protections. Descente à pied.",
+    "cotation_globale": "",
+    "cotation_libre_max": "≈ 4c (5.6 US)",
+    "cotation_obligatoire": "",
+    "engagement": "Pas de cotation d'engagement sur MP ; descente « non triviale » d'env. 1 h 30. Accident mortel en 2022 sur la variante de L5",
+    "hauteur": "env. 333 m (1100 ft)",
+    "nb_longueurs": "8",
+    "orientation": "",
+    "duree": "1 jour",
+    "ambiance": "Calcaire gris, globalement bon, sur un éperon marqué. Très ensoleillé. Itinéraire simple à suivre selon un retour ; rocher moins bon dans une variante récemment équipée.",
+    "equipement": "trad",
+    "cote_equipement": "",
+    "statut": "a_etudier",
+    "statut_suggere": "faisable",
+    "raison_suggestion": "5.6 (≈ 4c), protections jugées excellentes, relais spités sauf deux sur arbres, descente à pied : bien dans le niveau. Journée longue à prévoir.",
+    "projet": "Canada",
+    "approche": "Se garer au « cadet pullout » sur la Lake Minnewanka Scenic Drive, env. 200 m au nord de la Transcanadienne. Remonter la route sur 100 m jusqu'à un ravin de graviers, le suivre env. 5 min et guetter à droite une bonne sente de grimpeurs avec un cairn. Au ressaut rocheux, grimper facilement en restant à droite du GRAND ravin, puis reprendre la sente jusqu'au pied (MP). Temps total non donné.",
+    "descente": "À pied, env. 1 h 30, « non triviale » mais assez simple selon MP ; tracé non détaillé dans le texte (photo et topo TABVAR cités sur la page). La sente part juste au-dessus d'un relais à 2 spits, près des grands arbres. Aucun rappel décrit : la corde simple de 70 m suffit.",
+    "materiel": "Un jeu de friends des petites tailles au Camalot #2, un jeu de nuts, sangles (MP). Notre rack convient. Corde simple de 70 m ; sangles pour les deux relais sur arbres.",
+    "horaires": "Montée 2 à 6 h, descente env. 1 h 30, voiture à voiture 5 à 10 h (MP).",
+    "notes": "",
+    "longueurs": [],
+    "strategie": [
+      "Rester sur la voie normale en L5 : un grimpeur est mort en 2022 sur la variante de cette longueur, chute avec beaucoup de corde sortie et peu de protections (MP). Protéger régulièrement, même en terrain facile.",
+      "La variante de L2 monte à 5.7 (≈ 5a) ; la ligne normale reste en 5.6.",
+      "Des spits récents montent tout droit après la traversée à droite du « crux » : un retour y décrit du 5.7/5.7+ sur rocher moins bon.",
+      "Face très ensoleillée : emporter de l'eau. Accès au parc de Banff : à vérifier."
+    ],
+    "retex": [
+      "21/09/2026 (MP) : topo TABVAR assez juste ; en haut de L8, 2 spits près des arbres, juste sous le départ de la sente de descente, évitent de chercher un arbre ; atteints depuis L7 avec une corde de 70 m.",
+      "11/06/2024 (MP) : très bien pour une première grande voie sur coinceurs, protections excellentes, itinéraire évident ; longueurs enchaînées avec une corde de 70 m, un relais à construire.",
+      "25/07/2023 (MP) : escalade facile, surtout dans le bas du 5e degré américain."
+    ],
+    "images": [],
+    "sources": [
+      "Mountain Project, voie 107247310 (https://www.mountainproject.com/route/107247310/mothers-day-buttress), consultée le 22/12/2026",
+      "Mountain Project, secteur Mothers Day Buttress (https://www.mountainproject.com/area/107247306/mothers-day-buttress), consulté le 22/12/2026",
+      "Mountain Project, secteur Cascade Mountain (https://www.mountainproject.com/area/107247301/cascade-mountain), consulté le 22/12/2026",
+      "Commentaires Mountain Project (jusqu'au 21/09/2026)",
+      "Camptocamp : aucune fiche trouvée (recherches « Mothers Day Buttress » et « Mother's Day » le 22/12/2026)",
+      "Première ascension : inconnue (MP)"
+    ],
+    "topos": [
+      {
+        "titre": "Mothers Day Buttress (TABVAR, PDF)",
+        "url": "https://topos.tabvar.org/sites/default/files/MothersDayButtressTABVARver1.pdf"
+      }
+    ]
+  },
+  {
+    "id": "castle-mountain-brewer-buttress",
+    "nom": "Castle Mountain – Brewer Buttress",
+    "sous_titre": "Éperon des falaises supérieures, au-dessus du Goat Plateau",
+    "massif": "Alberta (Canada)",
+    "secteur": "Parc national de Banff – Castle Mountain",
+    "coordonnees": {
+      "lat": 51.3006,
+      "lon": -115.9301,
+      "repere": "Point GPS général de Castle Mountain, repris sur la page de la voie Mountain Project : le pied exact est à vérifier"
+    },
+    "parkings": [],
+    "camptocamp": [],
+    "objectif": "Une des deux voies les plus parcourues de Castle Mountain (2766 m) : env. 375 m en 13 longueurs, affichée 5.6 PG13 (≈ 4c) mais avec L9 en 5.7 (≈ 5a). Bon rocher, relais spités, grande vue. Peut se combiner avec une nuit au petit refuge du Goat Plateau.",
+    "cotation_globale": "",
+    "cotation_libre_max": "≈ 4c (5.6 PG13 US)",
+    "cotation_obligatoire": "",
+    "engagement": "Grade II (échelle US : durée/engagement) ; PG13 = protection parfois espacée, chute potentiellement méchante. Longue descente (12 rappels ou ravin)",
+    "hauteur": "env. 375 m (somme des longueurs données par MP)",
+    "nb_longueurs": "13 (12 si on relie la fin ; plusieurs enchaînables)",
+    "orientation": "",
+    "duree": "1 jour (ou 2 jours avec nuit au refuge)",
+    "ambiance": "Calcaire parmi les meilleurs des Rocheuses canadiennes selon l'auteur de la page du secteur, encore instable par endroits. Suite de dièdres, de vires et de murs courts ; L1 est la moins bonne.",
+    "equipement": "trad",
+    "cote_equipement": "",
+    "statut": "a_etudier",
+    "statut_suggere": "bientot",
+    "raison_suggestion": "13 longueurs avec PG13, L9 en 5.7, approche en montagne et descente longue (12 rappels) : trop engagé pour une première grande course ; à garder pour plus tard.",
+    "projet": "Canada",
+    "approche": "Deux accès possibles (MP) : par le refuge du Goat Plateau, sans doute le plus rapide, ou par Rockbound Lake et l'Eisenhower Tower, plus agréable selon l'auteur. Du refuge, suivre la sente vers l'est au pied de la falaise jusqu'à un renfoncement à droite de l'éperon, le dernier avant l'Eisenhower Tower ; un spit de relais marque le départ. Temps de marche et parking : à vérifier.",
+    "descente": "Ligne de rappel de 2025 : 12 rappels de 18 à 30 m, une corde simple de 60 m suffit, donc notre 70 m aussi. Du sommet, 50 m à l'est sur la vire (cairns). R8 et R11 font 30 m pleins : nœuds en bout de corde ; R8 est impressionnant. Puis ravin facile jusqu'au Goat Plateau. Ancienne descente : marcher très loin à l'ouest jusqu'à un ravin d'éboulis cairné, puis désescalade et rappels courts, en restant à droite en descendant.",
+    "materiel": "Petit jeu de nuts et de friends, dégaines longues (MP). Notre rack convient. L'auteur conseille la corde double (tirage, retraite en cas d'orage) : notre 2 × 60 m est le meilleur choix, la simple de 70 m suffit pour les rappels décrits.",
+    "horaires": "9 h au total pour une cordée en 2023, avec longueurs enchaînées et corde tendue (MP).",
+    "notes": "",
+    "longueurs": [
+      {
+        "titre": "Brewer Buttress",
+        "lignes": [
+          {
+            "n": "L1",
+            "cotation": "≈ 3a (5e degré facile)",
+            "longueur": 40,
+            "cheminement": "Rocher brisé en haut à gauche ; la seule mauvaise longueur selon l'auteur."
+          },
+          {
+            "n": "L2",
+            "cotation": "≈ 4b (5.5)",
+            "longueur": 30,
+            "cheminement": "Jusqu'à la grande vire en haut du piédestal. Un retour la situe bien plus à gauche que prévu, par la cheminée évidente."
+          },
+          {
+            "n": "L3-L4",
+            "cotation": "≈ 3a (5e degré facile)",
+            "longueur": 55,
+            "cheminement": "Faille en haut à droite, passer un relais, relais sur une petite vire. À enchaîner."
+          },
+          {
+            "n": "L5",
+            "cotation": "≈ 4b (5.5)",
+            "longueur": 35,
+            "cheminement": "Mur brisé jusqu'à une bonne vire, puis à gauche derrière l'angle. À ne pas enchaîner (retour 2025)."
+          },
+          {
+            "n": "L6",
+            "cotation": "≈ 3a (5e degré facile)",
+            "longueur": 30,
+            "cheminement": "En haut à droite jusqu'au pied d'un dièdre orienté à gauche."
+          },
+          {
+            "n": "L7",
+            "cotation": "≈ 4c (5.6)",
+            "longueur": 25,
+            "cheminement": "Haut du dièdre, puis à droite au relais."
+          },
+          {
+            "n": "L8",
+            "cotation": "≈ 4b (5.5)",
+            "longueur": 25,
+            "cheminement": "Autre dièdre orienté à gauche jusqu'à une vire."
+          },
+          {
+            "n": "L9",
+            "cotation": "≈ 5a (5.7)",
+            "longueur": 40,
+            "cheminement": "Dièdre orienté à droite, passer un bombement, continuer jusqu'au relais."
+          },
+          {
+            "n": "L10",
+            "cotation": "≈ 2 (4e classe)",
+            "longueur": 20,
+            "cheminement": "Dalle facile jusqu'au pied d'un mur plus raide."
+          },
+          {
+            "n": "L11",
+            "cotation": "≈ 4c (5.6)",
+            "longueur": 35,
+            "cheminement": "Passage raide, puis plus facile jusqu'à une bonne vire."
+          },
+          {
+            "n": "L12",
+            "cotation": "≈ 4c (5.6)",
+            "longueur": 40,
+            "cheminement": "Dièdre, puis à droite sur un mur raide jusqu'au sommet ; relais difficile à trouver. Variante : rester dans le dièdre (35 m), puis mur court (15 m)."
+          }
+        ]
+      }
+    ],
+    "strategie": [
+      "La voie est affichée 5.6 mais MP note L9 en 5.7 ; un retour annonce aussi du 5.9 si on quitte la bonne fissure vers la fin.",
+      "Orage ou retraite : partir tôt, météo sûre, corde double conseillée par MP. Neige dans les ravins en début de saison : à vérifier, nous n'avons ni crampons ni piolet.",
+      "Refuge minuscule : réserver auprès du club alpin (MP) ; un retour signale des rats.",
+      "Vers le sommet on s'entend mal : convenir de signaux avant L12. Accès au parc de Banff et fermetures de route : à vérifier."
+    ],
+    "retex": [
+      "27/07/2025 (MP) : voie faite en enchaînement avec une autre ; L2 plus à gauche qu'on croit ; ne pas relier L5 ; l'avant-dernière longueur en 5.6 passe par le système de fissures supérieur, celui du dessous ferait 5.9.",
+      "09/07/2023 (MP) : rocher solide, bonnes protections ; descente entièrement faite avec une corde de 60 m ; pas de neige dans les ravins.",
+      "07/09/2021 (MP) : se protège facilement dans les passages durs, espacé seulement en 5.4 et moins ; deux friends 0.5 utiles, #3 inutile."
+    ],
+    "images": [],
+    "sources": [
+      "Mountain Project, voie 106073047 (https://www.mountainproject.com/route/106073047/brewer-buttress), consultée le 22/12/2026",
+      "Mountain Project, secteur Castle Mountain (https://www.mountainproject.com/area/106073044/castle-mountain), consulté le 22/12/2026",
+      "Commentaires Mountain Project (jusqu'au 27/07/2025)",
+      "Camptocamp : aucune fiche trouvée (recherches « Brewer Buttress » le 22/12/2026)",
+      "Première ascension : Dave Brewer et Lyle Irwin, 1961 (MP)"
+    ]
+  },
+  {
+    "id": "big-sister-cyclops",
+    "nom": "Big Sister – Cyclops",
+    "sous_titre": "Très longue dalle équipée de la face sud de Big Sister, au-dessus de la Spray Lakes Road",
+    "massif": "Alberta (Canada)",
+    "secteur": "Kananaskis – Big Sister",
+    "coordonnees": {
+      "lat": 51.01345,
+      "lon": -115.3521,
+      "repere": "Point GPS du secteur, repris sur la page de la voie Mountain Project ; il tombe à env. 2 km du parking indiqué alors que l'approche est donnée pour 20 min : pied à vérifier"
+    },
+    "parkings": [],
+    "camptocamp": [],
+    "objectif": "Longue voie équipée et facile : 545 à 570 m en 16 longueurs, 5.4 maximum (≈ 4a), sur dalles à gros silex. Ouverte en 2024. Pas de descente à pied depuis le haut : les rappels sont obligatoires.",
+    "cotation_globale": "",
+    "cotation_libre_max": "≈ 4a (5.4 US)",
+    "cotation_obligatoire": "",
+    "engagement": "Pas de cotation d'engagement sur MP ; MP la déconseille à ceux qui n'ont pas l'habitude d'enchaîner des rappels en terrain peu raide",
+    "hauteur": "545 m (1800 ft) selon la fiche MP, 570 m dans la description",
+    "nb_longueurs": "16",
+    "orientation": "S",
+    "duree": "1 jour",
+    "ambiance": "Dalles solides avec gros silex, itinéraire facile à suivre. Env. une longueur et demie d'éboulis à remonter. Un retour parle d'une « randonnée équipée » avec quelques pas d'escalade, sur rocher correct pour les Rocheuses.",
+    "equipement": "equipee",
+    "cote_equipement": "",
+    "statut": "a_etudier",
+    "statut_suggere": "bientot",
+    "raison_suggestion": "Très facile (5.4) et bien équipée, mais 16 longueurs et 6 à 16 rappels obligatoires de 35 m : longue journée, retraite lente. Bon objectif après une voie équipée plus courte.",
+    "projet": "Canada",
+    "approche": "Env. 20 min. Parking MP : 50.994848, -115.362033 (Spray Lakes road). Balises à droite d'un vieil arbre tombé ; les suivre dans la forêt, puis monter à gauche vers une clairière sous les dalles. Pente herbeuse, puis lit de ruisseau facile à grimper jusqu'à la première dalle avec des spits (MP).",
+    "descente": "Option conseillée, 6 rappels : descendre au relais L12 (3 spits), puis à droite à un relais à env. 6 m de la voie (35 m), en diagonale à droite vers le ravin (35 m), puis dans le ravin d'éboulis (15 m). Finir à pied jusqu'à la route en restant à droite dans les arbres, raide par endroits : on ne repasse pas au pied, tout emporter. Sinon, 16 rappels dans la voie. MP demande une corde de 70 m : la nôtre suffit, sans marge (35 m). L1 fait 45 m : la double 2 × 60 m est plus sûre si on redescend tout.",
+    "materiel": "15 dégaines, corde de 70 m, casque, matériel de rappel (MP). Notre rack convient : 33 dégaines, corde simple de 70 m (vérifier sa longueur réelle) ou double 2 × 60 m.",
+    "horaires": "Approche 20 min (MP). Temps de montée et de descente non donnés.",
+    "notes": "",
+    "longueurs": [
+      {
+        "titre": "Cyclops",
+        "lignes": [
+          {
+            "n": "L1",
+            "cotation": "≈ 3b (5.2)",
+            "longueur": 45,
+            "cheminement": "Dalle."
+          },
+          {
+            "n": "L2-L3",
+            "cotation": "≈ 3b (5.2)",
+            "longueur": 70,
+            "cheminement": "Dalles (35 m chacune)."
+          },
+          {
+            "n": "L4",
+            "cotation": "≈ 3b (5.2)",
+            "longueur": 35,
+            "cheminement": "Dalle vers la gauche."
+          },
+          {
+            "n": "L5",
+            "cotation": "≈ 4a (5.4)",
+            "longueur": 35,
+            "cheminement": "Face à droite."
+          },
+          {
+            "n": "L6-L7",
+            "cotation": "≈ 4a (5.4)",
+            "longueur": 70,
+            "cheminement": "Dalles à gauche (35 m chacune)."
+          },
+          {
+            "n": "L8",
+            "cotation": "facile (non coté)",
+            "longueur": 35,
+            "cheminement": "Terrain facile à droite jusqu'à un arbre, puis à gauche au relais."
+          },
+          {
+            "n": "L9",
+            "cotation": "≈ 3c (5.3)",
+            "longueur": 35,
+            "cheminement": "Silex et vires."
+          },
+          {
+            "n": "L10",
+            "cotation": "≈ 3a (5.0)",
+            "longueur": 35,
+            "cheminement": "Dalle puis éboulis, en haut à droite."
+          },
+          {
+            "n": "L11-L12",
+            "cotation": "≈ 4a (5.4)",
+            "longueur": 70,
+            "cheminement": "Dalles à silex (35 m chacune) ; relais de L12 sur 3 spits."
+          },
+          {
+            "n": "L13-L15",
+            "cotation": "≈ 4a (5.4)",
+            "longueur": 105,
+            "cheminement": "Dalles vers la droite (35 m chacune)."
+          },
+          {
+            "n": "L16",
+            "cotation": "≈ 4a (5.4)",
+            "longueur": 35,
+            "cheminement": "Dalle ; fin au 2e relais à 3 spits, plus aucun spit visible au-dessus."
+          }
+        ]
+      }
+    ],
+    "strategie": [
+      "Faire un nœud à chaque bout de corde à tous les rappels : ils font 35 m, juste la moitié de la corde de 70 m.",
+      "S'arrêter au 2e relais à 3 spits (L16) : au-dessus, Goliath continue en 5.8 R avec une descente technique (MP).",
+      "Emporter une petite clé : des plaquettes desserrées sont signalées en 2026. Attention aux pierres dans les éboulis et sous une autre cordée.",
+      "Les auteurs préviennent que les cotations entre 5.0 et 5.4 peuvent varier. Permis de stationnement de la région de Kananaskis : non décrit sur MP, à vérifier."
+    ],
+    "retex": [
+      "02/10/2026 (MP) : deux plaquettes qui tournent en L1, dont une resserrée ; points jugés corrects ; le vrai souci est de faire tomber des pierres.",
+      "17/08/2026 (MP) : un grimpeur signale au contraire la moitié des plaquettes très desserrées, une plaquette absente au 2e relais et d'autres en L3 : à contrôler.",
+      "28/09/2025 (MP) : escalade amusante, rocher correct ; la descente en 6 rappels est nettement conseillée."
+    ],
+    "images": [],
+    "sources": [
+      "Mountain Project, voie 201164602 (https://www.mountainproject.com/route/201164602/cyclops), consultée le 22/12/2026",
+      "Mountain Project, secteur Big Sister (https://www.mountainproject.com/area/201163746/big-sister), consulté le 22/12/2026",
+      "Commentaires Mountain Project (jusqu'au 02/10/2026)",
+      "Camptocamp : aucune fiche trouvée (recherches « Cyclops » : seulement des homonymes le 22/12/2026)",
+      "Première ascension : Brandon Pullan et Dave Smart, 2024 (MP)"
+    ]
+  },
+  {
+    "id": "mount-indefatigable-joy",
+    "nom": "Mount Indefatigable – Joy",
+    "sous_titre": "Dièdre géant de la grande dalle du Mt. Indefatigable, au-dessus des lacs Kananaskis",
+    "massif": "Alberta (Canada)",
+    "secteur": "Kananaskis – Mount Indefatigable",
+    "coordonnees": {
+      "lat": 50.6371,
+      "lon": -115.1681,
+      "repere": "Point GPS du secteur, repris sur la page de la voie Mountain Project (à vérifier)"
+    },
+    "parkings": [],
+    "camptocamp": [],
+    "objectif": "Grande classique : env. 600 m de dièdre et de dalle en 10 longueurs, affichée 5.6 (≈ 4c). La difficulté va de 5.4 à 5.8 selon la ligne choisie : plus facile sur la dalle, plus dure dans le dièdre. Aucun relais en place.",
+    "cotation_globale": "",
+    "cotation_libre_max": "≈ 4c (5.6 US)",
+    "cotation_obligatoire": "",
+    "engagement": "Pas de cotation d'engagement sur MP, mais 600 m sans relais en place : retraite difficile (matériel à abandonner) et arête exposée après la sortie",
+    "hauteur": "606 m (2000 ft)",
+    "nb_longueurs": "10 (longueurs de 60 m)",
+    "orientation": "",
+    "duree": "1 jour",
+    "ambiance": "Rocher généralement très solide et adhérent, dièdre très marqué, orienté à droite. Pierres accumulées sur les nombreuses petites vires, surtout en début de saison. Fatigant pour les mollets. Soleil de la fin de matinée à l'après-midi.",
+    "equipement": "trad",
+    "cote_equipement": "",
+    "statut": "a_etudier",
+    "statut_suggere": "bientot",
+    "raison_suggestion": "5.6 bien protégeable, mais 600 m, tous les relais à construire, retraite très difficile, arête exposée puis éboulis : une très grosse journée, à préparer avec des voies plus courtes.",
+    "projet": "Canada",
+    "approche": "Env. 45 min. Parking Interlakes (Kananaskis Lakes Trail), traverser le barrage et suivre le sentier principal, plat, le long du lac jusqu'au pierrier (25 min) ; ne pas prendre l'ancien sentier du sommet, fermé (ours), ni les sentes qui descendent au lac. Remonter le pierrier. Départ par le petit dièdre orienté à droite, où le rocher est bon ; les premières centaines de pieds (env. 60 à 100 m) peuvent se faire à pied ou sans corde (MP).",
+    "descente": "À pied, 1 à 2 h, sans rappel. À la sortie, monter env. 5 m, passer côté est (4e classe), suivre la sente peu marquée puis une brèche facile mais très exposée (assurage possible) jusqu'à l'alpage. Contourner et compter les ravins : prendre le 3e, large et tout en éboulis, caché derrière des arbres. Éviter le 2e (désescalade, blocs coupants).",
+    "materiel": "Friends en double des plus petits au #1, un #2, quelques nuts, 1 ou 2 petits en plus ; surtout du #0.3 au #0.75 (MP). Sangles. Notre rack convient, les Aliens complétant les petites tailles ; relais et longueurs se partagent les mêmes friends. Corde simple de 70 m : utile pour atteindre certains relais, pas de rappel. Frontale, 2 L d'eau, spray anti-ours.",
+    "horaires": "Approche 45 min, montée 4 à 8 h, descente 1 à 2 h, voiture à voiture 7 à 12 h (MP). Un retour de 2025 : 21 h.",
+    "notes": "",
+    "longueurs": [],
+    "strategie": [
+      "Si c'est dur, se décaler horizontalement : la ligne facile est toujours à côté. Un topo récent cote la voie 5.8 et des retours ressentent du 5.7 au milieu.",
+      "Partir très tôt, jamais sous une autre cordée, et seulement par météo sûre : pluie et retraite y sont très délicates.",
+      "Repérer le 3e ravin sur une carte hors ligne avant de partir ; prévoir de s'encorder sur l'arête après la sortie.",
+      "Zone à grizzlis : sentier de descente principal en fermeture permanente « recommandée » (MP, à vérifier). Permis de Kananaskis : à vérifier."
+    ],
+    "retex": [
+      "16/08/2026 (MP) : bonnes protections, mais beaucoup de rocher instable à ne pas envoyer sur le second ; pierrier de descente agréable.",
+      "21/06/2025 (MP) : 21 h voiture à voiture : départ tardif (pied à 11 h), sortie à 21 h 30, env. 6 petites longueurs de plus sur l'arête de nuit, mauvais ravin ; manque d'eau. Passages ressentis 5.7 ; #3 inutile.",
+      "14/07/2024 (MP) : approche 1 h, voie 5 h, descente 2 h ; 10 longueurs de 60 m ; grizzli dans le bas des ravins ; échappatoire possible sur les points de Thriller, juste à côté."
+    ],
+    "images": [],
+    "sources": [
+      "Mountain Project, voie 107186623 (https://www.mountainproject.com/route/107186623/joy), consultée le 22/12/2026",
+      "Mountain Project, secteur Mount Indefatigable (https://www.mountainproject.com/area/107186619/mount-indefatigable), consulté le 22/12/2026",
+      "Commentaires Mountain Project (jusqu'au 16/08/2026)",
+      "Camptocamp : aucune fiche trouvée (recherches « Joy Indefatigable » et « Mount Indefatigable » le 22/12/2026)",
+      "Première ascension : Paul Stoliker, Dave Clay et Keith Cover, 28/08/1982 (MP)"
+    ]
+  },
+  {
+    "id": "rainy-day-slab-free-diver",
+    "nom": "Rainy Day Slab – Free Diver",
+    "sous_titre": "Dalle à cannelures très bien équipée au-dessus de Medicine Lake",
+    "massif": "Alberta (Canada)",
+    "secteur": "Parc national de Jasper – Rainy Day Slab",
+    "coordonnees": {
+      "lat": 52.88184,
+      "lon": -117.81623,
+      "repere": "Coordonnées GPS de la voie sur Mountain Project ; un retour de 2023 donne le pied à 52.882045, -117.815827, tout proche"
+    },
+    "parkings": [],
+    "camptocamp": [],
+    "objectif": "Grande voie équipée de 230 m en 11 courtes longueurs (25 m en moyenne), 5.7 maximum (≈ 5a), avec vue sur Medicine Lake. Le passage le plus dur est dans la dernière longueur, jugée la plus belle par un retour.",
+    "cotation_globale": "",
+    "cotation_libre_max": "≈ 5a (5.7 US)",
+    "cotation_obligatoire": "",
+    "engagement": "Voie très bien équipée, relais spités ; pas de cotation d'engagement sur MP",
+    "hauteur": "230 m (760 ft)",
+    "nb_longueurs": "11 (enchaînables par deux)",
+    "orientation": "O",
+    "duree": "1 jour",
+    "ambiance": "Dalle peu raide, très bon rocher pour les Rocheuses, avec des cannelures creusées par l'eau. Soleil du milieu de matinée au soir.",
+    "equipement": "equipee",
+    "cote_equipement": "",
+    "statut": "a_etudier",
+    "statut_suggere": "faisable",
+    "raison_suggestion": "5.7 (≈ 5a) très bien équipé, longueurs courtes, relais spités, descente en rappel possible avec notre corde de 70 m : très adapté.",
+    "projet": "Canada",
+    "approche": "40 min à 1 h 10 selon les retours. Départ du sentier entre deux gros blocs, à 52.8763, -117.8271 (retour 2022) ; prendre le sentier de droite, sans monter au secteur Big Rock. Sente balisée de rubans. La voie part des arbres, env. 300 m au sud de l'angle nord de la dalle ; rubans sur les arbres au pied, pas toujours sur le 1er spit (retours MP).",
+    "descente": "En rappel dans la voie, ou à pied (tracé non décrit sur MP). La corde simple de 70 m suffit selon un retour de 2022, et elle est peut-être plus rapide sur cette dalle. Avec la double 2 × 60 m : 6 rappels. Une cordée a coincé ses cordes au dernier rappel : MP conseille de couper les deux dernières longueurs.",
+    "materiel": "Dégaines : jusqu'à 8 points par longueur, donc 16 pour enchaîner par deux, 19 pour relier L9-L10-L11 (retour 2020). Notre rack convient : 33 dégaines, corde simple de 70 m ou double 2 × 60 m.",
+    "horaires": "Voie 3 h à 4 h 30, rappels env. 1 h 10, retour 20 à 50 min ; 6 h 30 voiture à voiture en 2022 (retours MP).",
+    "notes": "",
+    "longueurs": [],
+    "strategie": [
+      "Enchaînements habituels : L1-L2, L3-L4, L7-L8, L9-L10 ; faire L11 seule, pour que l'assureur soit près du passage dur.",
+      "Après L2, rester à droite sur la dalle : une autre ligne de spits part dans la fissure brisée et végétalisée.",
+      "Passages les plus durs en L5, L7 et L11 (MP), plus un petit surplomb au départ de L6 (retour 2020).",
+      "Accès au parc national de Jasper (droits d'entrée, fermetures) : non décrit sur MP, à vérifier."
+    ],
+    "retex": [
+      "10/08/2023 (MP) : très bien équipé ; sentier facile à suivre (rubans bleus), mais départ de la voie difficile à trouver : rubans jaune et rouge sur les arbres.",
+      "20/07/2022 (MP) : L1-L2 en 5.2-5.3, au moins un pas de 5.6-5.7 dans chacune des autres longueurs ; rappels possibles avec une seule corde de 70 m.",
+      "17/09/2020 (MP) : env. 40 min de montée, 20 min de retour ; voie en 4 h 30 environ ; 6 rappels avec 2 × 60 m."
+    ],
+    "images": [],
+    "sources": [
+      "Mountain Project, voie 117397383 (https://www.mountainproject.com/route/117397383/free-diver), consultée le 22/12/2026",
+      "Mountain Project, secteur Rainy Day Slab (https://www.mountainproject.com/area/117397286/rainy-day-slab), consulté le 22/12/2026",
+      "Commentaires Mountain Project (jusqu'au 10/08/2023)",
+      "Camptocamp : aucune fiche trouvée (recherches « Free Diver » le 22/12/2026)",
+      "Première ascension : Paul Valuilis, 2004 (MP)"
+    ]
+  },
+  {
+    "id": "mount-andromache-achilles-spire",
+    "nom": "Mount Andromache – Achilles Spire",
+    "sous_titre": "Longue voie équipée sur une flèche de dolomie, au-dessus de l'Icefields Parkway",
+    "massif": "Alberta (Canada)",
+    "secteur": "Icefields Parkway – Mount Hector et Mount Andromache",
+    "coordonnees": {
+      "lat": 51.6109,
+      "lon": -116.29464,
+      "repere": "Point GPS du secteur, repris sur la page de la voie Mountain Project (à vérifier)"
+    },
+    "parkings": [],
+    "camptocamp": [],
+    "objectif": "Atteindre le sommet d'une flèche élancée par une voie entièrement équipée : 13 longueurs (dont 70 m de marche), 5.8- maximum (≈ 5b), vue sur le centre des Rocheuses. Première ascension : Eric Dumerac (guide), Sid Cupido, Chad Casey, 07/09/2012 (MP).",
+    "cotation_globale": "",
+    "cotation_libre_max": "≈ 5b (5.8- US)",
+    "cotation_obligatoire": "",
+    "engagement": "Grade III (échelle US : durée/engagement) ; ambiance alpine, blocs instables sur les vires, retour par 14 rappels",
+    "hauteur": "env. 303 m (1000 ft)",
+    "nb_longueurs": "13 (dont L7 : 70 m de marche facile)",
+    "orientation": "",
+    "duree": "1 jour",
+    "ambiance": "Dolomie très saine dans l'ensemble, mais pierres instables sur les vires, qui peuvent tomber sur l'assureur. Murs, rainures, arêtes et courte cheminée ; positions superbes dans le haut.",
+    "equipement": "equipee",
+    "cote_equipement": "",
+    "statut": "a_etudier",
+    "statut_suggere": "bientot",
+    "raison_suggestion": "Bien équipée et surtout en 5.6-5.7, mais 13 longueurs, crux en 5.7/5.8, 14 rappels et une journée de 8 à 13 h en ambiance alpine.",
+    "projet": "Canada",
+    "approche": "1 h 30 à 2 h. Parking à l'O de la Hwy 93 N, face à Hector Creek, 20 min au N de Lake Louise. Sentier du Mt. Hector côté S du torrent jusqu'en haut de la cascade (45 min à 1 h). Passer rive S, suivre les cairns vers le vallon suspendu, puis vires et couloir facile à gauche. En haut, traverser à gauche et longer les tours jusqu'à la combe la plus à gauche. Ne pas confondre avec la tour de droite : Achilles est la tour centrale, repérée par un grand toit noir. Départ en bas à gauche du toit, relais à 1 spit (MP).",
+    "descente": "En rappel dans la voie : 14 rappels de 12 à 30 m, donc la corde simple de 70 m suffit (MP : 60 m). Du sommet : 12, 30 (puis env. 8 m à désescalader), 25, 20, 20 m, un court, 28 m ; revenir à pied autour du contrefort ; puis 20, 20, 25, 30, 20, 20 et 28 m. Le rappel de 30 m en surplomb est dur à rappeler : nœuds en bout de corde (MP).",
+    "materiel": "10 dégaines, corde de 60 m, chaussures de montagne, frontale (MP) ; sangles longues pour L5. Notre rack convient : 33 dégaines, corde simple de 70 m. Casque.",
+    "horaires": "Approche 1 h 30 à 2 h (MP). Exemples 2026 : 8 h voiture-voiture (montée 3 h, en partie en corde tendue) ; 13 h un samedi chargé.",
+    "notes": "",
+    "longueurs": [
+      {
+        "titre": "Achilles Spire",
+        "lignes": [
+          {
+            "n": "L1",
+            "cotation": "≈ 4c (5.6)",
+            "longueur": 30,
+            "cheminement": "6 spits. À droite puis à gauche jusqu'au 1er spit (à 10 m du sol), dièdre, petit toit, relais à gauche."
+          },
+          {
+            "n": "L2",
+            "cotation": "≈ 4a (5.4)",
+            "longueur": 45,
+            "cheminement": "5 spits. Tout droit, dépasser le relais de rappel, puis à droite. Pierres instables sur la vire."
+          },
+          {
+            "n": "L3",
+            "cotation": "≈ 4c (5.6)",
+            "longueur": 40,
+            "cheminement": "7 spits. Mur raide à droite, arête, rainure ; relais de rappel à droite."
+          },
+          {
+            "n": "L4",
+            "cotation": "≈ 4c (5.6)",
+            "longueur": 25,
+            "cheminement": "4 spits. 1er spit peu visible, à droite dans une bande noire ; relais sous le toit."
+          },
+          {
+            "n": "L5",
+            "cotation": "≈ 4c (5.6), 5b (5.8) ou A0",
+            "longueur": 20,
+            "cheminement": "4 spits. À gauche ; au dernier spit, pas de 5.8 direct, A0, ou contournement à droite en 5.6 (conseillé, risque de pendule)."
+          },
+          {
+            "n": "L6",
+            "cotation": "≈ 3b (5.2)",
+            "longueur": 20,
+            "cheminement": "1 spit. Rocher facile à gauche, relais à droite sous la crête."
+          },
+          {
+            "n": "L7",
+            "cotation": "marche (3rd class)",
+            "longueur": 70,
+            "cheminement": "Derrière la crête, contourner le contrefort par la gauche (O) jusqu'au pied du beau mur."
+          },
+          {
+            "n": "L8",
+            "cotation": "≈ 5a (5.7)",
+            "longueur": 28,
+            "cheminement": "6 spits. À gauche puis droit jusqu'à une niche."
+          },
+          {
+            "n": "L9",
+            "cotation": "≈ 4c (5.6)",
+            "longueur": 20,
+            "cheminement": "4 spits. Courte cheminée, grande vire sableuse. S'enchaîne avec L8."
+          },
+          {
+            "n": "L10",
+            "cotation": "≈ 5a/5b (5.7/5.8)",
+            "longueur": 25,
+            "cheminement": "8 spits, crux. Rainure, toit contourné par la gauche, retour à droite ; relais semi-suspendu."
+          },
+          {
+            "n": "L11",
+            "cotation": "≈ 4c (5.6)",
+            "longueur": 25,
+            "cheminement": "6 spits. Rainure à gauche puis sortie à droite."
+          },
+          {
+            "n": "L12",
+            "cotation": "≈ 4b (5.5)",
+            "longueur": 25,
+            "cheminement": "4 spits. Arête, grande vire. S'enchaîne avec L11."
+          },
+          {
+            "n": "L13",
+            "cotation": "≈ 4b (5.5)",
+            "longueur": 50,
+            "cheminement": "5 spits. Env. 10 m faciles avant le 1er spit, arête à gauche, petite dalle, sommet."
+          }
+        ]
+      }
+    ],
+    "strategie": [
+      "Partir tôt et en semaine : file d'attente à la montée et aux rappels les week-ends d'été ; prévoir un plan B (retour MP 2026).",
+      "Garder une large marge météo : 14 rappels avec une marche au milieu. Casque conseillé (pierres sur les vires).",
+      "Droits d'entrée, permis et fermetures : non décrits sur MP, à vérifier."
+    ],
+    "retex": [
+      "23/08/2026 (MP) : samedi 18/07, 6 cordées devant, dont 2 ont renoncé ; attente à la montée et à la descente ; env. 13 h voiture-voiture.",
+      "03/08/2026 (MP) : 8 h voiture-voiture à 3, en partie en corde tendue ; bon sentier jusqu'au pied ; départ sur un spit isolé avec un maillon, puis à gauche."
+    ],
+    "images": [],
+    "sources": [
+      "Mountain Project, voie 112143604 (https://www.mountainproject.com/route/112143604/achilles-spire), consultée le 22/12/2026",
+      "Mountain Project, secteur Mount Hector and Mount Andromache (https://www.mountainproject.com/area/106980116/mount-hector-and-mount-andromache), consulté le 22/12/2026",
+      "Commentaires Mountain Project (jusqu'au 23/08/2026)",
+      "Camptocamp : aucune fiche trouvée (recherches « Achilles Spire » et « Andromache » le 22/12/2026)",
+      "Première ascension : Eric Dumerac, Sid Cupido, Chad Casey, 07/09/2012 (MP)"
+    ]
+  },
+  {
+    "id": "mount-chek-frontside-180",
+    "nom": "Mount Chek – Frontside 180",
+    "sous_titre": "Grande voie équipée d'initiation, en trois étages jusqu'au sommet",
+    "massif": "Colombie-Britannique (Canada)",
+    "secteur": "Sea to Sky – Cheakamus Canyon (Chek), Electric Avenue",
+    "coordonnees": {
+      "lat": 49.90226,
+      "lon": -123.16048,
+      "repere": "Coordonnées GPS de la voie sur Mountain Project (à vérifier)"
+    },
+    "parkings": [],
+    "camptocamp": [],
+    "objectif": "10 longueurs équipées en 5.7 maximum (≈ 5a) jusqu'au sommet du Mount Chek : très bon choix pour une première grande voie selon MP. Ouvreurs : James Foord-Kelcey, Jay Robinson, Kye Egan-Robinson, Tess Egan, Toby Foord-Kelcey (date non indiquée).",
+    "cotation_globale": "",
+    "cotation_libre_max": "≈ 5a (5.7 US)",
+    "cotation_obligatoire": "",
+    "engagement": "Faible : points très rapprochés, deux échappatoires à pied (pied de L4 et pied de L7) (MP)",
+    "hauteur": "env. 218 m (720 ft)",
+    "nb_longueurs": "10",
+    "orientation": "O (dalle de départ)",
+    "duree": "1/2 journée",
+    "ambiance": "Trois étages de rocher séparés par de grandes terrasses ; départ en dalle, longueurs courtes, L7 presque toute en bacs. Dernière longueur très facile.",
+    "equipement": "equipee",
+    "cote_equipement": "",
+    "statut": "a_etudier",
+    "statut_suggere": "faisable",
+    "raison_suggestion": "5.7 maximum, équipement très rapproché, échappatoires à pied et descente par un sentier.",
+    "projet": "Canada",
+    "approche": "Env. 5 min de marche depuis l'embranchement de la Conroy Forest Service Road jusqu'à Electric Avenue. Départ env. 30 m au S des falaises principales, sur une dalle à spits orientée O, juste au-dessus du sentier, dans les arbres (MP).",
+    "descente": "À PIED, jamais en rappel dans la voie : MP le demande expressément (chutes de pierres et de matériel, embouteillages). Du dernier relais, suivre les cairns jusqu'au sommet, puis le sentier du versant E vers The Monastery et Electric Avenue. Ne pas prendre le sentier cairné qui descend à l'O au-dessus de Rock of Ages : pierres sur les grimpeurs. Pour abandonner : à pied depuis le pied de L4 (continuer le sentier) ou de L7 (à gauche vers Rock of Ages, puis son sentier d'approche).",
+    "materiel": "12 dégaines ; L2 a 16 points, dont 4 peuvent être sautés sans risque (MP). Corde de 40 m suffisante sans enchaîner, 70 m pour enchaîner (60 m trop court pour les plus longs enchaînements). Notre rack convient : 33 dégaines, corde simple de 70 m ; pas besoin de la double.",
+    "horaires": "Approche 5 min (MP). Exemple 2026 : un peu moins de 2 h de montée sans enchaîner. Descente à pied : durée non donnée.",
+    "notes": "",
+    "longueurs": [],
+    "strategie": [
+      "Avec la corde de 70 m, une cordée a enchaîné L1-L2, L4 à L6 et L7 à L10 ; prendre alors des dégaines longues.",
+      "Vérifier les relais : écrou desserré à L2 et plaquette manquante à L6 signalés en 09/2026. La page du secteur conseille d'avoir une clé.",
+      "Electric Avenue est très fréquentée par les groupes de débutants : venir tôt ou en semaine."
+    ],
+    "retex": [
+      "14/09/2026 (MP) : plaquette qui tourne au relais de L2 (écrou desserré) ; plaquette et écrou manquants en haut de L6 ; voie peu fréquentée ce jour-là.",
+      "23/08/2026 (MP) : moins de 2 h avec une corde de 40 m, utilisée en entier dans la dernière longueur ; équipement très serré, 6 à 8 dégaines suffiraient."
+    ],
+    "images": [],
+    "sources": [
+      "Mountain Project, voie 117387778 (https://www.mountainproject.com/route/117387778/frontside-180), consultée le 22/12/2026",
+      "Mountain Project, secteur Electric Avenue (https://www.mountainproject.com/area/116961775/electric-avenue), consulté le 22/12/2026",
+      "Commentaires Mountain Project (jusqu'au 28/09/2026)",
+      "Camptocamp : aucune fiche trouvée (recherches « Frontside 180 » et « Mount Chek » le 22/12/2026)"
+    ]
+  },
+  {
+    "id": "shannon-falls-skywalker",
+    "nom": "Shannon Falls – Skywalker",
+    "sous_titre": "Fissures bien protégées et traversée aérienne, à côté des chutes",
+    "massif": "Colombie-Britannique (Canada)",
+    "secteur": "Squamish – Shannon Falls (Shannon Falls Wall)",
+    "coordonnees": {
+      "lat": 49.6693,
+      "lon": -123.15833,
+      "repere": "Coordonnées GPS de la voie sur Mountain Project (à vérifier)"
+    },
+    "parkings": [],
+    "camptocamp": [
+      {
+        "titre": "Chief's Campground : Skywalker",
+        "url": "https://www.camptocamp.org/routes/1231117"
+      }
+    ],
+    "objectif": "Classique très populaire de Squamish : 5 longueurs en 5.8 maximum (≈ 5b), relais fixes, et la traversée aérienne de L4 qui donne son nom à la voie. Première ascension : Jeremy Frimer, 2011 ; parties de L2 et L3 : Dick Culbert et Mike Warr, 1967 (MP).",
+    "cotation_globale": "",
+    "cotation_libre_max": "≈ 5b (5.8 US)",
+    "cotation_obligatoire": "",
+    "engagement": "Non coté ; bien protégée, sans relais à construire (MP)",
+    "hauteur": "env. 91 m (300 ft) ; les longueurs annoncées totalisent env. 135 m",
+    "nb_longueurs": "5",
+    "orientation": "",
+    "duree": "",
+    "ambiance": "Granite : fissures à doigts, dièdre étroit où l'on se coince, écailles en bacs, puis traversée en dalle sous une écaille. Suintements possibles au départ de L1.",
+    "equipement": "trad",
+    "cote_equipement": "",
+    "statut": "a_etudier",
+    "statut_suggere": "bientot",
+    "raison_suggestion": "Très bien protégée, mais L2 est en 5.8 sur coinceurs et plusieurs retours la trouvent dure pour la cote.",
+    "projet": "Canada",
+    "approche": "Suivre le sentier à droite de Local Boys Slab, juste après Magic Carpet Ride et Not Your Normal Nightmare. Repérer un spit à env. 3 m du sol, 30 cm à gauche d'une fissure (MP). Temps de marche non donné. Parking : non décrit sur MP, à vérifier.",
+    "descente": "À pied, par la droite (Shannon Pools à gauche) (MP). Pas de rappel : la corde simple de 70 m suffit.",
+    "materiel": "Coinceurs à poser malgré les relais fixes et quelques spits : un jeu de câblés et des friends jusqu'à 1\", doublés dans les tailles de doigts ; emplacements jusqu'au #4 mais non nécessaires (MP). Notre rack convient (Aliens et câblés en double).",
+    "horaires": "",
+    "notes": "",
+    "longueurs": [
+      {
+        "titre": "Skywalker",
+        "lignes": [
+          {
+            "n": "L1",
+            "cotation": "≈ 5a (5.7)",
+            "longueur": 30,
+            "cheminement": "Fissure humide ou dalle à côté, fissure à doigts, traversée à droite en dalle (2 spits très proches), puis fissure à doigts."
+          },
+          {
+            "n": "L2",
+            "cotation": "≈ 5b (5.8)",
+            "longueur": 25,
+            "cheminement": "« The Flume », crux : se coincer dans un dièdre étroit orienté à gauche ; peu de bons verrous de doigts."
+          },
+          {
+            "n": "L3",
+            "cotation": "≈ 5a (5.7)",
+            "longueur": 30,
+            "cheminement": "« The Fork » : bacs et écailles le long de la fissure de droite ; un pas délicat avant le relais."
+          },
+          {
+            "n": "L4",
+            "cotation": "≈ 4b (5.5)",
+            "longueur": 20,
+            "cheminement": "« Skywalker » : traversée à droite en dalle, mains sous une écaille ; aérien pour la cote."
+          },
+          {
+            "n": "L5",
+            "cotation": "≈ 4a (5.4)",
+            "longueur": 30,
+            "cheminement": "Souches, un pas en fissure à poing, puis dalle facile avec 4 spits."
+          }
+        ]
+      }
+    ],
+    "strategie": [
+      "Voie bondée : partir tôt ou en semaine.",
+      "L2 : ne pas partir 2 m à gauche du dièdre ; un retour y signale une variante 5.10a, avec un crux peu protégé au-dessus du relais.",
+      "Dormir dans son véhicule ou camper hors camping est interdit sur la commune de Squamish (amendes) ; campings du Chief ou de la Mamquam River (MP)."
+    ],
+    "retex": [
+      "18/09/2026 (MP) : se protège très bien partout ; la difficulté de L2 est exagérée, c'est un vrai 5.8.",
+      "27/08/2026 (MP) : un leader débutant trouve L2 plus dure que tous les 5.9 qu'il a faits.",
+      "14/06/2026 (MP) : traversée de L4 « incroyable » ; L3 plus proche de 5.8 que de 5.7."
+    ],
+    "images": [],
+    "sources": [
+      "Mountain Project, voie 107198282 (https://www.mountainproject.com/route/107198282/skywalker), consultée le 22/12/2026",
+      "Commentaires Mountain Project (jusqu'au 18/09/2026)",
+      "Camptocamp, itinéraire 1231117 (ébauche : 5a, P2, sans description ni sortie), consulté le 22/12/2026",
+      "Première ascension : Jeremy Frimer, 2011 ; Dick Culbert et Mike Warr, 1967 (parties de L2 et L3) (MP)"
+    ]
+  },
+  {
+    "id": "stawamus-chief-diedre",
+    "nom": "Stawamus Chief – Diedre",
+    "sous_titre": "Plus de 100 m de dülfer dans un dièdre de l'Apron",
+    "massif": "Colombie-Britannique (Canada)",
+    "secteur": "Squamish – Stawamus Chief (The Apron, South Apron)",
+    "coordonnees": {
+      "lat": 49.68697,
+      "lon": -123.147,
+      "repere": "Coordonnées GPS de la voie sur Mountain Project (à vérifier)"
+    },
+    "parkings": [],
+    "camptocamp": [],
+    "objectif": "Grande classique de Squamish : 6 longueurs en 5.8 maximum (≈ 5b), dans un petit dièdre orienté à droite, jusqu'à la vire Broadway. Première ascension : Baldwin et Sinclair, 1962 ; en libre : Woodsworth et Lasserre, 1963 (MP).",
+    "cotation_globale": "",
+    "cotation_libre_max": "≈ 5b (5.8 US)",
+    "cotation_obligatoire": "",
+    "engagement": "Grade II (échelle US : durée/engagement) ; pas de R sur MP, mais L1, L2 et L6 ont des passages peu ou pas protégés, et un retour juge le R mérité (chute dangereuse)",
+    "hauteur": "env. 242 m (800 ft)",
+    "nb_longueurs": "6",
+    "orientation": "",
+    "duree": "",
+    "ambiance": "Granite bien texturé : dalles en adhérence au départ, puis dülfer et adhérence dans le dièdre, qui se couche peu à peu. Mollets sollicités.",
+    "equipement": "trad",
+    "cote_equipement": "",
+    "statut": "a_etudier",
+    "statut_suggere": "bientot",
+    "raison_suggestion": "Trois longueurs de 5.8 sur coinceurs, et surtout des dalles exposées en L1 et L6 où un retour redoute la blessure en cas de chute.",
+    "projet": "Canada",
+    "approche": "Du parking, sentier après les toilettes, puis à gauche jusqu'à un couloir de 3e classe qui monte à droite. Suivre ensuite les vires à droite, un ressaut de 3e classe, puis une dernière vire vers les dalles du South Apron (MP). Départ difficile à trouver selon un retour, qui donne 49.68699, -123.14717 et décrit un 2e couloir à prendre à gauche, puis à droite dans le bois. Temps non donné.",
+    "descente": "À pied : suivre la vire Broadway vers le S jusqu'au sentier (MP) ; autre option citée, une descente en dalles de 3e classe. En dépannage seulement, rappels dans la voie avec deux cordes : double 2 × 60 m obligatoire, la simple de 70 m ne suffit pas.",
+    "materiel": "Câblés et petits friends surtout, rien au-dessus du #2 ; doubler les câblés petits et moyens et quelques friends sous 0.75 (MP). Un retour conseille 2 friends du 0.3 au 0.5 et des nuts offset. Relais spités. Notre rack convient (Aliens et nuts offset) ; le tricam rose cité pour L6 nous manque, il n'est pas indispensable.",
+    "horaires": "",
+    "notes": "",
+    "longueurs": [
+      {
+        "titre": "Diedre",
+        "lignes": [
+          {
+            "n": "L1",
+            "cotation": "≈ 5a (5.7)",
+            "longueur": 55,
+            "cheminement": "Dalle jusqu'à un arbre, pas en face, fissure à gauche, traversée légèrement descendante, 2e fissure jusqu'à la vire. Sangler l'arbre : seule protection du crux selon un retour."
+          },
+          {
+            "n": "L2",
+            "cotation": "≈ 4c (5.6)",
+            "longueur": 15,
+            "cheminement": "Traversée en dalle à gauche, non protégée ; le plus dur est au début."
+          },
+          {
+            "n": "L3",
+            "cotation": "≈ 5b (5.8)",
+            "longueur": 45,
+            "cheminement": "Dièdre en dülfer et adhérence, petit ressaut ; relais semi-suspendu."
+          },
+          {
+            "n": "L4",
+            "cotation": "≈ 5b (5.8)",
+            "longueur": 50,
+            "cheminement": "Suite évidente du dièdre."
+          },
+          {
+            "n": "L5",
+            "cotation": "≈ 5a (5.7)",
+            "longueur": 50,
+            "cheminement": "Le dièdre se couche ; relais sur une belle vire."
+          },
+          {
+            "n": "L6",
+            "cotation": "≈ 5b (5.8)",
+            "longueur": 40,
+            "cheminement": "La fissure s'efface : adhérence et opposition, petites protections espacées ; bombement délicat, bien protégé, pour sortir sur Broadway."
+          }
+        ]
+      }
+    ],
+    "strategie": [
+      "Arriver tôt : voie très populaire, file d'attente fréquente.",
+      "Mettre le plus à l'aise en dalle devant en L1, et protéger la traversée de L2 pour le second.",
+      "Prévoir la descente à pied par Broadway : cela évite d'emporter la corde double.",
+      "Dormir dans son véhicule ou camper hors camping est interdit sur la commune de Squamish (amendes) ; campings du Chief ou de la Mamquam River (MP)."
+    ],
+    "retex": [
+      "07/09/2026 (MP) : départ assez difficile à trouver ; coordonnées données.",
+      "21/07/2024 (MP) : plus facile que Calculus mais plus sérieuse ; chute possible de plus de 9 m sur les dalles en L1 ; L3 à L5 se protègent bien (0.2 à 0.5 et nuts offset).",
+      "18/07/2024 (MP) : à réserver à des leaders expérimentés, à l'aise au-dessus du 5.8."
+    ],
+    "images": [],
+    "sources": [
+      "Mountain Project, voie 105857666 (https://www.mountainproject.com/route/105857666/diedre), consultée le 22/12/2026",
+      "Mountain Project, secteur The Apron (https://www.mountainproject.com/area/105843778/the-apron), consulté le 22/12/2026",
+      "Commentaires Mountain Project (jusqu'au 07/09/2026)",
+      "Camptocamp : aucune fiche trouvée (recherches « Diedre Squamish » et « Stawamus Chief Diedre » le 22/12/2026)",
+      "Première ascension : Baldwin et Sinclair, 1962 ; en libre : Woodsworth et Lasserre, 1963 (MP)"
+    ]
+  },
+  {
+    "id": "bugaboo-spire-kain-route",
+    "nom": "Bugaboo Spire – Kain Route (South Ridge)",
+    "sous_titre": "L'arête S historique de 1916, course glaciaire et rocheuse",
+    "massif": "Colombie-Britannique (Canada)",
+    "secteur": "Bugaboos – Bugaboo Spire (Bugaboo Provincial Park)",
+    "coordonnees": {
+      "lat": 50.74546,
+      "lon": -116.78853,
+      "repere": "Point GPS du secteur, repris sur la page de la voie Mountain Project (à vérifier)"
+    },
+    "parkings": [
+      {
+        "nom": "Parking des Bugaboo's",
+        "lat": 50.74581,
+        "lon": -116.72627,
+        "altitude": 1500
+      }
+    ],
+    "camptocamp": [],
+    "objectif": "Le sommet S du Bugaboo Spire (3176 m) par sa voie historique : longue partie facile, puis cheminée et gendarme, 5.6 (≈ 4c). Première ascension : Conrad Kain, M. et Mme A. H. MacCarthy, J. Vincent, août 1916 ; Kain la tenait pour son passage le plus dur en tête (MP).",
+    "cotation_globale": "",
+    "cotation_libre_max": "≈ 4c (5.6 US)",
+    "cotation_obligatoire": "",
+    "engagement": "Grade III (échelle US : durée/engagement) ; course alpine : glacier, col raide, longue descente, météo changeante",
+    "hauteur": "env. 455 m (1500 ft) ; sommet à 3176 m (C2C)",
+    "nb_longueurs": "4 longueurs encordées, plus de 150 m d'escalade facile avant",
+    "orientation": "S (arête)",
+    "duree": "2 jours (par analogie avec l'arête NE, C2C)",
+    "ambiance": "Granite alpin d'excellente qualité, au milieu des glaciers. Vires faciles, cheminée raide et physique, arête, puis gendarme aérien avec fissure courbe et traversée sur les doigts.",
+    "equipement": "trad",
+    "cote_equipement": "",
+    "statut": "a_etudier",
+    "statut_suggere": "materiel",
+    "raison_suggestion": "Piolet et crampons nécessaires (nous n'en avons pas) et marche sur glacier ; c'est aussi une course alpine sérieuse, malgré le 5.6.",
+    "projet": "Canada",
+    "approche": "Par la moraine latérale N du glacier Bugaboo et un champ de neige jusqu'au col Snowpatch-Bugaboo, puis l'arête S (MP). Glacier : piolet et crampons obligatoires selon la page du secteur, surtout en fin de saison, et savoir évoluer sur glacier. Nuit au refuge Conrad Kain (C2C : 2000 m) ou au camping Applebee. Éboulement du Snowpatch Spire en 12/2022 : zone fermée par BC Parks jusqu'au 31/08/2025, pas de prolongation trouvée ; état du col à vérifier avant de partir.",
+    "descente": "Par la même voie, rappels et désescalade (MP). Détail C2C (descente de l'arête NE) : au pied du gendarme, rappel de 30 m versant O, vire, 2 rappels de 30 m décalés vers l'arête, courts rappels, puis désescalade jusqu'au col. Sous le col, si la pente ne se désescalade pas, 2 rappels de 50 m sur chaînes par-dessus la rimaye : double 2 × 60 m nécessaire (la simple de 70 m ne suffit que pour ceux de 30 m). Longue et complexe.",
+    "materiel": "Rack alpin standard, piolet et peut-être crampons (MP) ; la page du secteur juge les deux obligatoires. Notre rack convient pour le rocher, avec la corde double. Manque : piolets, crampons, matériel de sécurité sur glacier.",
+    "horaires": "Non donnés pour cette voie. C2C compte 2 jours pour l'arête NE, qui descend par ici.",
+    "notes": "",
+    "longueurs": [
+      {
+        "titre": "Kain Route (étapes, d'après un topo de 1955 cité par MP)",
+        "lignes": [
+          {
+            "n": "1",
+            "cotation": "facile",
+            "longueur": null,
+            "cheminement": "Plus de 150 m (500 ft) de vires faciles, souvent sans corde, jusqu'au pied d'une cheminée raide."
+          },
+          {
+            "n": "2",
+            "cotation": "",
+            "longueur": 36,
+            "cheminement": "Cheminée physique, en 2 longueurs, jusqu'à la crête puis au pied du gendarme."
+          },
+          {
+            "n": "3",
+            "cotation": "≈ 4c (5.6)",
+            "longueur": null,
+            "cheminement": "Gendarme, crux : 2 longueurs jusqu'à une rainure, mur fissuré, angle à gauche, fissure courbe raide, courte traversée à gauche, couloir et relais derrière."
+          },
+          {
+            "n": "4",
+            "cotation": "",
+            "longueur": null,
+            "cheminement": "Courte escalade jusqu'au sommet S. Le sommet NE, de même hauteur, demande un bout d'arête brisée court mais difficile."
+          }
+        ]
+      }
+    ],
+    "strategie": [
+      "À garder pour plus tard : équipement et formation glacier d'abord, ou partir avec un guide.",
+      "Cotation discutée : 5.6 est le consensus, mais un retour donne 5.8 (≈ 5b) à la longueur du gendarme.",
+      "Fissure large au début du gendarme : ne pas y coincer la cuisse ou le genou ; passer dessous, par la droite (retour 2025).",
+      "Saison juin à septembre, surtout juillet-août ; orages et neige possibles à tout moment (MP)."
+    ],
+    "retex": [
+      "05/08/2026 (MP) : gendarme en 5.8, le reste surtout en 4e classe ; chercher les passages sans lichen ; bien préparer la descente.",
+      "23/07/2025 (MP) : genou coincé 1 h dans une fissure large avant le gendarme ; un secours précédent au même endroit aurait duré 8 h, avec hélicoptère."
+    ],
+    "images": [],
+    "sources": [
+      "Mountain Project, voie 105889985 (https://www.mountainproject.com/route/105889985/kain-route-south-ridge), consultée le 22/12/2026",
+      "Mountain Project, secteur Bugaboos (https://www.mountainproject.com/area/105868061/bugaboos), consulté le 22/12/2026",
+      "Commentaires Mountain Project (jusqu'au 05/08/2026)",
+      "Camptocamp : pas de fiche pour cette voie ; itinéraire 57256 (arête NE) utilisé pour la descente, le parking et l'altitude, consulté le 22/12/2026",
+      "Première ascension : C. Kain, M. et Mme A. H. MacCarthy, J. Vincent, 08/1916 (MP)",
+      "BC Parks, arrêté de fermeture du Snowpatch Spire (15/03/2024 au 31/08/2025), via une recherche web du 22/12/2026"
+    ]
+  },
+  {
+    "id": "glacier-point-apron-coonyard-pinnacle",
+    "nom": "Glacier Point Apron – Coonyard Pinnacle",
+    "sous_titre": "La dalle historique de l'Apron, au-dessus de Monday Morning Slab",
+    "massif": "Californie (États-Unis)",
+    "secteur": "Yosemite Valley – Glacier Point Apron (secteur Monday Morning Slab)",
+    "coordonnees": {
+      "lat": 37.73295,
+      "lon": -119.56601,
+      "repere": "Point GPS du secteur, repris sur la page de la voie Mountain Project (à vérifier)"
+    },
+    "parkings": [],
+    "camptocamp": [],
+    "objectif": "La voie qui a lancé l'escalade sur le Glacier Point Apron, selon MP : 5 longueurs de dalle en 5.9 R (≈ 5c) jusqu'au sommet du Coonyard Pinnacle. Première ascension : Bill Amborn, Joe McKeown, Rich Calderwood, 09/1960 ; en libre : Chuck Ostin et Frank Sacherer, 1961 (MP).",
+    "cotation_globale": "",
+    "cotation_libre_max": "≈ 5c (5.9 R US)",
+    "cotation_obligatoire": "",
+    "engagement": "Grade II (échelle US : durée/engagement) ; R = protection très espacée, chute dangereuse",
+    "hauteur": "env. 121 m (400 ft)",
+    "nb_longueurs": "5",
+    "orientation": "",
+    "duree": "",
+    "ambiance": "Granite très lisse, escalade d'adhérence avec peu de fissures ; rétablissement technique au départ, dièdre facile à la fin.",
+    "equipement": "trad",
+    "cote_equipement": "",
+    "statut": "a_etudier",
+    "statut_suggere": "bientot",
+    "raison_suggestion": "Trois longueurs de 5.9 en dalle avec protection très espacée (R) : nettement au-dessus de notre niveau en grande voie.",
+    "projet": "Road trip USA",
+    "approche": "Départ au sommet de Monday Morning Slab (MP). La façon d'y monter n'est pas décrite sur MP, à vérifier : il faut sans doute grimper d'abord cette dalle. La marche d'approche est annoncée très courte sur la page du secteur.",
+    "descente": "3 rappels avec deux cordes jusqu'au sommet de Monday Morning Slab (MP) : double 2 × 60 m obligatoire, la simple de 70 m ne suffit pas. Nœuds en bout de corde : un retour raconte être arrivé en bout de brins 6 à 9 m avant le relais. Descente depuis Monday Morning Slab : non décrite sur MP, à vérifier.",
+    "materiel": "Un jeu de câblés et des friends jusqu'à 2\" en complément des spits (MP). Notre rack convient, avec la corde double 2 × 60 m.",
+    "horaires": "",
+    "notes": "",
+    "longueurs": [
+      {
+        "titre": "Coonyard Pinnacle",
+        "lignes": [
+          {
+            "n": "L1",
+            "cotation": "≈ 5c (5.9)",
+            "longueur": null,
+            "cheminement": "Attraper un trou et se rétablir : crux technique. Monter à une petite vire, relais."
+          },
+          {
+            "n": "L2",
+            "cotation": "≈ 5b (5.8)",
+            "longueur": null,
+            "cheminement": "Côté droit de la vire, un spit, puis petit pinacle avec un spit, relais."
+          },
+          {
+            "n": "L3",
+            "cotation": "≈ 5c (5.9)",
+            "longueur": null,
+            "cheminement": "Traverser à gauche jusqu'à un relais à 2 spits."
+          },
+          {
+            "n": "L4",
+            "cotation": "≈ 5c (5.9)",
+            "longueur": null,
+            "cheminement": "Longueur exposée : autrefois 12 m sans protection en 5.8/5.9 ; un spit ajouté depuis l'a un peu adoucie."
+          },
+          {
+            "n": "L5",
+            "cotation": "≈ 4c (5.6)",
+            "longueur": null,
+            "cheminement": "Court dièdre orienté à droite jusqu'au sommet du pinacle."
+          }
+        ]
+      }
+    ],
+    "strategie": [
+      "Chutes de pierres : en 2016, le parc déconseillait de grimper sur l'Apron, resté ouvert ; accident mortel en 1999. Vérifier l'état actuel sur nps.gov.",
+      "Faucon pèlerin : fermetures au Yosemite du 1er mars au 15 juillet ; vérifier si ce secteur est concerné, ainsi que les conditions d'entrée du parc.",
+      "Commencer par The Grack (Center), en 5.6 sur le même Apron, pour s'habituer à la dalle."
+    ],
+    "retex": [
+      "30/08/2024 (MP) : longue glissade dans L4 (vers 2008-2012), arrêtée par un câblé passé sur un spit cassé ; retraite en rappel."
+    ],
+    "images": [],
+    "sources": [
+      "Mountain Project, voie 109750229 (https://www.mountainproject.com/route/109750229/coonyard-pinnacle), consultée le 22/12/2026",
+      "Mountain Project, secteur Glacier Point Apron (https://www.mountainproject.com/area/105862612/glacier-point-apron), consulté le 22/12/2026",
+      "Commentaires Mountain Project (jusqu'au 30/08/2024)",
+      "Camptocamp : aucune fiche trouvée (recherches « Coonyard » et « Glacier Point Apron » le 22/12/2026)",
+      "Première ascension : Amborn, McKeown, Calderwood, 09/1960 ; en libre : Ostin, Sacherer, 1961 (MP)"
+    ]
   }
 ]
