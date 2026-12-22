@@ -11282,7 +11282,7 @@
     "projet": "États-Unis 2025",
     "approche": "Env. 20 min. Rejoindre la face WSW de Lone Mountain et remonter le grand couloir qui entaille cette face ; la voie se trouve dans ce secteur. Attention à ne pas partir dans la voie située immédiatement à gauche, dont l'équipement est nettement plus espacé.",
     "descente": "Env. 30 min. Plusieurs possibilités : 3 rappels avec une corde à simple de 60 m ; 2 rappels avec deux cordes de 60 m ; ou rejoindre à pied le sentier principal situé au N et redescendre par celui-ci.",
-    "materiel": "",
+    "materiel": "Dégaines seulement : 10 points dans L3, la longueur la plus équipée. Corde simple de 60 m suffisante pour descendre en 3 rappels (MP), donc notre 70 m convient. Casque : quelques blocs et cailloux instables.",
     "longueurs": [
       {
         "titre": "Training Grounds",
@@ -11310,9 +11310,15 @@
     ],
     "strategie": [
       "Ne pas partir dans la voie située immédiatement à gauche, dont l'équipement est nettement plus espacé.",
-      "L1 et L2 peuvent être enchaînées."
+      "L1 et L2 peuvent être enchaînées.",
+      "Le matin, la face est à l'ombre (MP). Se garer côté ouest et monter en restant à droite dans le couloir : env. 15 min de pierrier et de petits ressauts faciles, plus fatigant que la voie selon un retour.",
+      "Au-dessus de R3, le terrain se couche vite : on rejoint le sommet facilement, puis le sentier principal."
     ],
-    "retex": [],
+    "retex": [
+      "10/11/2025 (notre 2e sortie) : L1 et L3 pour l'un, L2 pour l'autre ; sortie au sommet au coucher du soleil, avec vue sur Las Vegas. Descente de nuit par un sentier raide et sablonneux.",
+      "08/10/2025 (notre 1re sortie) : très bien équipée et facile, parfaite pour travailler les manœuvres de relais. Quelques blocs bougent, calcaire très abrasif. Sortie facile au sommet et descente à pied plutôt qu'en rappel.",
+      "24/11/2025 (MP) : gros blocs instables presque tous partis, encore des cailloux après R3 ; la descente à pied est jugée préférable aux 3 rappels suivis du pierrier."
+    ],
     "horaires": "Approche env. 20 min, voie env. 1 h, descente env. 30 min.",
     "notes": "",
     "images": [],
@@ -11320,7 +11326,8 @@
       "Camptocamp, itinéraire 1940094 (Training Grounds), consulté le 15/10/2026",
       "Notre sortie Camptocamp 1940412 du 10/11/2025",
       "Notre sortie Camptocamp 1940096 du 08/10/2025",
-      "Ressource citée par C2C : Mountain Project, https://www.mountainproject.com/route/118771443/training-grounds"
+      "Ressource citée par C2C : Mountain Project, https://www.mountainproject.com/route/118771443/training-grounds",
+      "Mountain Project, voie 118771443, page et commentaires récents consultés le 22/12/2026"
     ],
     "equipement": "equipee",
     "cote_equipement": "P1",
@@ -11383,8 +11390,16 @@
         ]
       }
     ],
-    "strategie": [],
-    "retex": [],
+    "strategie": [
+      "Bonne voie pour apprendre à grimper sur coinceurs et à construire ses relais : protections partout (MP) et grandes vires confortables.",
+      "Approche au choix : tout droit depuis la route (raide, végétation dense) ou par le sentier de Little Baldy, à quitter juste avant le dôme pour descendre le long de la face ouest (MP).",
+      "Corde de 70 m conseillée : avec 60 m, un retour finit presque en bout de corde dans L1 et L2. Avec 70 m, une cordée a fait la voie en 2 longueurs. Garder quelques très petits friends pour le relais du haut.",
+      "Vérifier l'état des routes du parc et les fermetures pour le faucon pèlerin. Zone à ours."
+    ],
+    "retex": [
+      "30/10/2025 (notre sortie) : nos premiers relais entièrement sur coinceurs. Deux premières longueurs très chouettes, seuls sur la paroi, vue dégagée. Approche directe raide et dans la végétation : le sentier de randonnée aurait peut-être été plus agréable.",
+      "13/10/2026 (MP) : approche peu claire, une cordée s'est perdue en partant du parking du sentier de Little Baldy."
+    ],
     "horaires": "Approche env. 20 min, voie env. 1 h 30, descente env. 30 min.",
     "notes": "",
     "images": [],
@@ -11392,7 +11407,8 @@
       "Camptocamp, itinéraire 1940382 (Regular Route), consulté le 15/10/2026",
       "Notre sortie Camptocamp 1940385 du 30/10/2025",
       "Ressources citées par C2C : Mountain Project (https://www.mountainproject.com/route/108101266/regular-route) et SEKIclimbing (https://www.sekiclimbing.com/little-baldy.html)",
-      "Historique C2C : première ascension par Boone et LaRue"
+      "Historique C2C : première ascension par Boone et LaRue",
+      "Mountain Project, voie 108101266, page et commentaires récents consultés le 22/12/2026"
     ],
     "equipement": "trad",
     "cote_equipement": "P4",
@@ -11415,7 +11431,7 @@
         "url": "https://www.camptocamp.org/routes/1024071"
       }
     ],
-    "objectif": "",
+    "objectif": "Une des grandes voies les plus faciles de la vallée du Yosemite, et l'accès le plus direct au sommet de Lower Yosemite Falls (MP). Cotation : 5b sur Camptocamp, mais seulement 5.5 (≈ 4b) sur Mountain Project.",
     "cotation_globale": "D-",
     "cotation_libre_max": "5b",
     "cotation_obligatoire": "5a",
@@ -11427,7 +11443,7 @@
     "ambiance": "Granite ; couloir, dalles, vire, fissure dans une dalle.",
     "statut": "fait",
     "projet": "États-Unis 2025",
-    "approche": "",
+    "approche": "Prendre le sentier de Lower Yosemite Falls jusqu'au pont, le traverser et continuer un peu vers l'est : la falaise est à gauche. La voie est sur la partie gauche de Sunnyside Bench, à l'angle après Jamcrack. Grimper des blocs faciles (3e classe) jusqu'au départ (MP).",
     "descente": "Continuer à vue jusqu'à un sentier, le suivre vers l'E jusqu'à descendre dans une forêt par des sentes évidentes (~2 km).",
     "materiel": "Jeu de friends du #.3 au #3 et jeu de câblés.",
     "longueurs": [
@@ -11443,33 +11459,43 @@
           {
             "n": "L2",
             "cotation": "5.2",
-            "longueur": null,
+            "longueur": 25,
             "cheminement": "Couloir et dalle. Relais avant une bonne vire."
           },
           {
             "n": "L3",
             "cotation": "4",
-            "longueur": null,
+            "longueur": 30,
             "cheminement": "Traverser la vire vers la droite."
           },
           {
             "n": "L4",
             "cotation": "5.5 ou 5.4",
-            "longueur": null,
+            "longueur": 45,
             "cheminement": "Passer quelques ressauts puis suivre une fissure au milieu d'une dalle (5.5) ; après un spit, sortir par une dalle (plus aisée à droite) ou aller plus à droite chercher un dièdre (5.4)."
           }
         ]
       }
     ],
-    "strategie": [],
-    "retex": [],
-    "horaires": "",
+    "strategie": [
+      "Après la cheminée du départ, sortir à gauche par-dessus l'écaille (protections dans la fissure large à sa gauche). Ensuite, ne pas monter dans le couloir évident : aller à droite vers les fissures (MP).",
+      "Passage clé au choix : fissure ou dièdre en 5.5, ou bonnes prises en 5.4 mais sans protection, à droite (MP).",
+      "Autre descente : 3 rappels dans le couloir visible depuis le 2e relais ; premier relais à gauche en sortant, tout en haut du couloir (MP).",
+      "Pierres instables en haut et à la descente, au-dessus d'autres voies : ne rien faire tomber. Une écaille bouge à la fin de la traversée (retour MP du 21/10/2026).",
+      "Eau possible dans la 1re longueur en début de saison. Fermetures faucon pèlerin au Yosemite du 1er mars au 15 juillet : à vérifier."
+    ],
+    "retex": [
+      "23/10/2025 (notre sortie) : notre première grande voie entièrement sur coinceurs. Froid à l'ombre au départ ; cheminée peu pratique avec un sac. Variante 5.5 et traversée à droite très chouettes. Relais tous sur arbres ; le dernier est loin, plus de 60 m de corde utilisés. Nuts non utilisés. Descente assez longue, pierrier à la fin.",
+      "12/05/2026 (MP) : sentier de descente abîmé par endroits par de petits glissements de terrain, mais praticable."
+    ],
+    "horaires": "Notre sortie : départ vers 8 h 15-8 h 30, arrivée en haut vers 10 h 30-11 h, en prenant notre temps. Descente à pied : 30 à 45 min selon MP.",
     "notes": "",
     "images": [],
     "sources": [
       "Camptocamp, itinéraire 1024071 (Sunnyside bench regular route), consulté le 15/10/2026",
       "Notre sortie Camptocamp 1939630 du 23/10/2025",
-      "Parkings / points d'accès : points d'accès Camptocamp associés à l'itinéraire, consultés le 18/11/2026"
+      "Parkings / points d'accès : points d'accès Camptocamp associés à l'itinéraire, consultés le 18/11/2026",
+      "Mountain Project, voie 106561511 (https://www.mountainproject.com/route/106561511/sunnyside-bench-regular-route), page et commentaires récents consultés le 22/12/2026"
     ],
     "equipement": "trad",
     "cote_equipement": "P3",
@@ -11533,15 +11559,24 @@
         ]
       }
     ],
-    "strategie": [],
-    "retex": [],
+    "strategie": [
+      "Relais du haut : pas de points utilisables (spits coupés) ; entourer le bloc d'une sangle ou poser un bon nut (MP). Un arbre plus à gauche sert aussi de relais.",
+      "Grandes tailles de friends pour Oak Tree Flake, petites pour la fissure à doigts de Bay Tree Crack. MP conseille un jeu jusqu'à 2,5\".",
+      "Descente : suivre la sente à gauche jusqu'à un arbre. Un petit rappel sur cet arbre est conseillé par un retour ; sinon courte désescalade facile mais impressionnante.",
+      "Secteur très fréquenté par les débutants. Fermetures faucon pèlerin au Yosemite du 1er mars au 15 juillet : à vérifier."
+    ],
+    "retex": [
+      "23/10/2025 (notre sortie) : Oak Tree Flake peu mémorable, Bay Tree Crack très belle mais ressentie plus dure que 5.6. Blocs qui bougent au-dessus de la fissure : relais sur un arbre à gauche, sans voir le second (talkies utiles). Rappel de 5 à 10 m sur un arbre à la descente.",
+      "07/07/2023 (MP) : 5.6 jugé juste ; R1 avec une sangle autour du becquet ; rappel sur l'arbre recommandé."
+    ],
     "horaires": "Approche env. 5 min, voie env. 30 min, descente env. 10 min.",
     "notes": "",
     "images": [],
     "sources": [
       "Camptocamp, itinéraire 1940122 (Oak Tree Flake - Bay Tree Crack), consulté le 15/10/2026",
       "Notre sortie Camptocamp 1940134 du 23/10/2025",
-      "Ressources citées par C2C : Mountain Project (https://www.mountainproject.com/route/105997635/oak-tree-flake et https://www.mountainproject.com/route/106698827/bay-tree-crack)"
+      "Ressources citées par C2C : Mountain Project (https://www.mountainproject.com/route/105997635/oak-tree-flake et https://www.mountainproject.com/route/106698827/bay-tree-crack)",
+      "Mountain Project, voies 105997635 et 106698827, page et commentaires récents consultés le 22/12/2026"
     ],
     "equipement": "trad",
     "cote_equipement": "P3",
@@ -11587,32 +11622,42 @@
             "n": "L1",
             "cotation": "",
             "longueur": null,
-            "cheminement": "Remonter le début de l'arête. Quelques mouvements d'escalade au départ permettent de rejoindre un terrain nettement plus facile. Relais équipé."
+            "cheminement": "Remonter le début de l'arête. Quelques mouvements d'escalade au départ permettent de rejoindre un terrain nettement plus facile. Relais équipé. 5 points (MP)."
           },
           {
             "n": "L2",
             "cotation": "",
             "longueur": null,
-            "cheminement": "Poursuivre directement sur l'arête. Quelques passages de dalle constituent l'essentiel des difficultés. Relais équipé sur une large zone confortable."
+            "cheminement": "Poursuivre directement sur l'arête. Quelques passages de dalle constituent l'essentiel des difficultés. Relais équipé sur une large zone confortable. 6 points (MP)."
           },
           {
             "n": "L3",
             "cotation": "",
             "longueur": null,
-            "cheminement": "Continuer dans du terrain très facile jusqu'au dernier relais équipé. Possibilité ensuite de poursuivre facilement jusqu'au sommet de Looking Glass Rock."
+            "cheminement": "Continuer dans du terrain très facile jusqu'au dernier relais équipé. Possibilité ensuite de poursuivre facilement jusqu'au sommet de Looking Glass Rock. 3 points (MP)."
           }
         ]
       }
     ],
-    "strategie": [],
-    "retex": [],
+    "strategie": [
+      "Serpents à sonnette possibles au pied : assurer le départ depuis le premier bloc plutôt que depuis le sol.",
+      "Grand rappel de l'arche : avec la corde simple de 70 m, elle n'atteint le sol qu'une fois tendue par le poids ; nœuds en bout de corde indispensables. Notre double 2 × 60 m est le choix sûr.",
+      "Relais du grand rappel : env. 5 m sous le sommet, chaînes entre le rocher principal et le bloc détaché. Ne pas utiliser les 3 plaquettes au sol, au centre de l'arche (retour MP d'octobre 2026).",
+      "Ne pas grimper pendant ou après la pluie : le grès mouillé casse (MP). Fermetures pour les rapaces au printemps : à vérifier.",
+      "Laisser descendre les autres avant de faire du saut pendulaire ; plusieurs accidents, dont deux signalés en 2026 (MP)."
+    ],
+    "retex": [
+      "27/09/2025 (notre sortie) : escalade très facile, équipement suffisant pour le niveau, mais fine couche de sable glissante par endroits. Serpents au pied. Grand rappel évité (corde de 70 m trop juste) : descente par la voie jusqu'à R1 en restant bien dans l'axe, puis dernier rappel sur le côté.",
+      "06/05/2026 (MP) : points et relais solides ; L3 descendue à pied, puis 2 rappels."
+    ],
     "horaires": "Approche 0 h 10 ; voie 1 h 30 à 2 h ; descente 0 h 30",
     "notes": "",
     "images": [],
     "sources": [
       "Camptocamp, itinéraire 1939740 (Regular Route (\"East Rib\")), consulté le 15/10/2026",
       "Notre sortie Camptocamp 1939741 du 27/09/2025",
-      "Lien cité par C2C : Mountain Project, https://www.mountainproject.com/route/106861093/regular-route-east-rib"
+      "Lien cité par C2C : Mountain Project, https://www.mountainproject.com/route/106861093/regular-route-east-rib",
+      "Mountain Project, voie 106861093, page et commentaires récents consultés le 22/12/2026"
     ],
     "equipement": "equipee",
     "cote_equipement": "P1+",
@@ -11660,7 +11705,7 @@
       "18/09/2025 (notre sortie) : faite en solo, sans matériel. Escalade très facile mais assez longue pour une vraie sensation de parcours. Départ trouvé grâce à la photo de l'attaque sur Mountain Project. Saut fait à la brèche. Arrêt à la sortie de Freeway, sans aller au vrai sommet.",
       "13/07/2026 (MP) : vraie escalade au départ et près du haut, facile au milieu ; ne pas sous-estimer les conséquences d'une chute."
     ],
-    "horaires": "",
+    "horaires": "Approche env. 30 min (MP). Temps dans la voie et de descente non donnés.",
     "notes": "",
     "images": [],
     "sources": [
@@ -11702,7 +11747,7 @@
     "cotation_globale": "",
     "cotation_libre_max": "5a",
     "cotation_obligatoire": "",
-    "engagement": "",
+    "engagement": "Équipement espacé : 4 points en L1, un seul en L2, 2 en L3 et 2 en L4 (MP) ; chute à éviter en L2",
     "hauteur": "env. 80 m (dénivelé des difficultés)",
     "nb_longueurs": "4",
     "orientation": "NW",
@@ -11745,9 +11790,15 @@
       }
     ],
     "strategie": [
-      "Bien que la voie soit classée « Sport » sur Mountain Project et dans le topo, l'équipement est parfois très espacé : quelques protections amovibles permettent de compléter utilement les spits, notamment dans les premières longueurs."
+      "Bien que la voie soit classée « Sport » sur Mountain Project et dans le topo, l'équipement est parfois très espacé : quelques protections amovibles permettent de compléter utilement les spits, notamment dans les premières longueurs.",
+      "Départ : 3e voie à gauche de Mr. Browning, après un petit ressaut derrière un arbre près du rocher (MP).",
+      "L'approche de Stone Depot a changé en 2024 : consulter la carte de la Carolina Climbers Coalition (MP). Paroi NO, chaude en été, qui met plusieurs jours à sécher après la pluie."
     ],
-    "retex": [],
+    "retex": [
+      "10/09/2025 (notre sortie) : première grande voie du voyage. Points peu nombreux et parfois très espacés ; Camalots 0.75 et 1 utilisés dans les longueurs du milieu. Voie difficile à repérer : aller bien à gauche de la falaise. Descente en 3 rappels avec une corde de 70 m.",
+      "30/11/2020 (MP) : passage le plus dur juste au départ ; un #0.4 et un #1 protègent la fin de L2 ; descente à pied possible depuis le haut du rocher.",
+      "26/08/2020 (MP) : passage clé vers le 2e point de L1, en adhérence ; voie sèche alors que ses voisines étaient mouillées. En 2017, une écaille instable était signalée à droite de R1."
+    ],
     "horaires": "Approche 45 min ; voie 1 à 2 h ; descente 30 min",
     "notes": "",
     "images": [],
@@ -11755,7 +11806,8 @@
       "Camptocamp, itinéraire 1939683 (Trinacious), consulté le 15/10/2026",
       "Notre sortie Camptocamp 1939684 du 10/09/2025",
       "Lien cité par C2C : Mountain Project, https://www.mountainproject.com/route/109131619/trinacious",
-      "Type d'équipement (semi-équipée) : indiqué par le propriétaire, pas de cote d'équipement sur C2C"
+      "Type d'équipement (semi-équipée) : indiqué par le propriétaire, pas de cote d'équipement sur C2C",
+      "Mountain Project, voie 109131619, page et commentaires récents consultés le 22/12/2026"
     ],
     "equipement": "semi",
     "cote_equipement": "",
