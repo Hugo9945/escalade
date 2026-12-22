@@ -24737,9 +24737,7 @@
     "ambiance": "Ressauts raides et fissures dans un très bon granite ; ambiance glaciaire et sauvage.",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "materiel",
-    "raison_suggestion": "Crampons et piolet demandés (glacier et couloirs), et descente exposée où une glissade serait mortelle selon MP.",
+    "statut": "materiel",
     "projet": "Road trip USA",
     "approche": "Env. 1 h 30 depuis Sam Mack Meadow (vallée de North Fork Big Pine Creek ; marche jusqu'à la prairie non décrite). Ravine de gauche au fond de la prairie, puis à droite sous la moraine et une 2e ravine peu marquée pour gagner la crête de la moraine. La suivre jusqu'au bout, traverser le glacier vers Glacier Notch, monter son couloir (instable si peu de neige), puis le L-Shaped Couloir jusqu'à un accès commode à l'arête (MP).",
     "descente": "Par le North Couloir (L-Shaped Couloir), 4e classe. Suivre l'arête vers North Palisade, la quitter avant le replat (juste avant un gendarme fendu), en général par plusieurs rappels, puis traversée exposée jusqu'à la brèche en haut du couloir. Très exposé : une glissade non assurée serait mortelle. Redescendre ensuite le couloir de Glacier Notch, encore délicat (MP).",
@@ -24787,7 +24785,8 @@
       "Commentaires Mountain Project (26/09/2024 au 17/08/2025)",
       "Pas d'itinéraire trouvé sur Camptocamp (recherche du 22/12/2026)",
       "Première ascension : D. Jones, S. Austin, R. Dyer, R. Ingwersen, J. Momyer, 07/1938 (MP)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "temple-crag-moon-goddess-arete",
@@ -24814,9 +24813,7 @@
     "ambiance": "Arête de granite très aérienne, gendarmes, traversées exposées et parties en rocher instable.",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "bientot",
-    "raison_suggestion": "18 longueurs alpines en 5.8 (Grade IV), itinéraire difficile à trouver, rocher instable par endroits et accès par un couloir de neige.",
+    "statut": "bientot",
     "projet": "Road trip USA",
     "approche": "Départ commun avec Venusian Blind : remonter le couloir de neige le plus long, entre Sun Ribbon Arete et Moon Goddess Arete ; assez raide pour justifier des crampons, sauf bonne neige et expérience (page MP de Venusian Blind). Traverser une vire à gauche jusqu'à l'éperon, puis env. 100 m faciles jusqu'au redressement où l'on s'encorde (MP). Marche depuis la vallée non décrite sur MP.",
     "descente": "Par les pentes arrière de Temple Crag jusqu'à des rochers raides, rappel pour gagner Contact Pass, puis neige ou éboulis (MP). La page de Venusian Blind indique un rappel d'env. 24 m sur sangles.",
@@ -24877,7 +24874,8 @@
       "Commentaires Mountain Project (30/05/2025 au 17/08/2026)",
       "Pas d'itinéraire trouvé sur Camptocamp (recherche du 22/12/2026)",
       "Première ascension : Carl Dreisbach, Pat Armstrong, 09/1969 (MP)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "temple-crag-venusian-blind",
@@ -24904,9 +24902,7 @@
     "ambiance": "Arête de granite aérienne ; rocher fragile, surtout en bas, qui s'améliore en montant.",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "bientot",
-    "raison_suggestion": "Longue course alpine (13 longueurs, Grade IV), rocher instable et accès en neige raide ; MP la déconseille comme première course alpine.",
+    "statut": "bientot",
     "projet": "Road trip USA",
     "approche": "Monter le couloir de neige le plus long, entre Sun Ribbon Arete et Moon Goddess Arete, puis traverser neige et rocher jusqu'au pied. Neige assez raide pour justifier des crampons, sauf bonne neige et expérience. Env. 90 m en 3e/4e classe jusqu'à des vires : Moon Goddess part à droite, Venusian à gauche, à un petit dièdre orienté à droite où l'on s'encorde (MP). Marche depuis la vallée non décrite.",
     "descente": "Vers l'E par un sentier de grimpeurs en direction de Contact Pass : 3e classe, puis 4e et 5e ; la plupart font un rappel d'env. 24 m sur sangles jusqu'au col. Ensuite éboulis et neige jusqu'aux lacs (MP). Beaucoup de pierres instables dans l'éboulis (retour 2021).",
@@ -24967,7 +24963,8 @@
       "Commentaires Mountain Project (01/06/2021 au 14/08/2021)",
       "Pas d'itinéraire trouvé sur Camptocamp (recherche du 22/12/2026)",
       "Première ascension : Don Jensen, S. Petroff, A. Walker, sans date (MP)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "mount-whitney-east-buttress",
@@ -25006,9 +25003,7 @@
     "ambiance": "Très bon granite, fissures et blocs, nombreuses vires et relais naturels. Face est à l'ombre l'après-midi : froid possible même en été.",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "bientot",
-    "raison_suggestion": "Dans le niveau en 5.7, mais course alpine de 11 longueurs à plus de 4000 m ; crampons et piolet nécessaires en début de saison.",
+    "statut": "bientot",
     "projet": "Road trip USA",
     "approche": "J1 : de Whitney Portal, sentier du North Fork of Lone Pine Creek jusqu'à Iceberg Lake (env. 3850 m) ou Upper Boy Scout Lake, moins froid (MP, C2C). J2 : monter au SO depuis Iceberg Lake, comme pour l'East Face, et attaquer la « second tower » 50 m avant le petit col qui mène à l'East Face (C2C) ; pente d'éboulis puis dièdre orienté à gauche, côté droit de la tour (MP).",
     "descente": "À pied par la Mountaineer's Route : versant NO (facile mais exposé) jusqu'au col North Fork Saddle vers 4300 m, puis couloir raide plein de pierres instables jusqu'à Iceberg Lake (MP, C2C). Enneigé en début de saison.",
@@ -25071,7 +25066,8 @@
       "Commentaires Mountain Project (29/09/2025 au 03/09/2026)",
       "Camptocamp, itinéraire 635062 (+ 52926 pour la descente), consultés le 22/12/2026 ; sortie C2C 637754 (09/09/2014)",
       "Première ascension : B. Brinton, G. Dawson, R. Jones, H. Koster, M. Dawson, 09/1937 (MP)"
-    ]
+    ],
+    "envie": 3
   },
   {
     "id": "clyde-minaret-starrs-route",
@@ -25098,9 +25094,7 @@
     "ambiance": "Rocher métamorphique ancien (pas du granite), sommet en forme d'aiguille ; qualité du rocher non précisée sur MP.",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "bientot",
-    "raison_suggestion": "Facile techniquement, mais env. 300 m exposés faits sans corde, avec descente par le même chemin, et neige selon la saison.",
+    "statut": "bientot",
     "projet": "Road trip USA",
     "approche": "Depuis Minaret Lake ou Cecile Lake (MP). Accès aux Minarets par l'est : Minaret Road depuis Mammoth Lakes, trailhead de Red's Meadow ; Iceberg Lake est un camp habituel (page secteur MP). Sur le côté E du sommet, une zone de rocher rouge donne accès à la vire qui longe le bas de la face. Temps de marche non indiqué.",
     "descente": "Par le même itinéraire, en désescalade (MP).",
@@ -25144,7 +25138,8 @@
       "Pages secteur Mountain Project : 04 - Ritter & Minarets (https://www.mountainproject.com/area/110847705/04-ritter-minarets) et Clyde Minaret (https://www.mountainproject.com/area/105809043/clyde-minaret)",
       "Pas d'itinéraire trouvé sur Camptocamp (recherche du 22/12/2026)",
       "Première ascension : Walter Starr, 08/1932 (MP)"
-    ]
+    ],
+    "envie": 1
   },
   {
     "id": "matthes-crest-traverse-south-to-north",
@@ -25171,9 +25166,7 @@
     "ambiance": "Granite très sculpté, crête effilée avec grand vide des deux côtés ; site sauvage, loin de la route. Soleil du matin à la fin d'après-midi.",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "bientot",
-    "raison_suggestion": "Cotation abordable, mais très longue arête exposée (Grade IV) à parcourir en corde tendue ou sans corde pour tenir l'horaire.",
+    "statut": "bientot",
     "projet": "Road trip USA",
     "approche": "2 à 3 h (MP). Un retour 2026 conseille le sentier de Cathedral, à suivre le plus longtemps possible, puis de passer à droite des Echo Peaks plutôt que par Budd Lake (2 h 15). Départ à l'extrême sud de la crête, juste au-dessus d'un bouquet de pins, un peu à gauche.",
     "descente": "Marche de retour 2 à 3 h (MP). Depuis la brèche entre les sommets : rappels dans la large ravine O, corde simple de 60 m, becquets à gauche en descendant. Depuis le sommet nord : 2 rappels côté O avec corde double, ou 3-4 avec une simple de 60 m. Prévoir sangles et anneaux à laisser.",
@@ -25240,7 +25233,8 @@
       "Commentaires Mountain Project (30/07/2026 au 01/10/2026)",
       "Pas d'itinéraire trouvé sur Camptocamp (recherche du 22/12/2026)",
       "Première ascension : Chuck et Ellen Wilts, 06/1947 (MP)"
-    ]
+    ],
+    "envie": 1
   },
   {
     "id": "mariuolumne-dome-hobbit-book",
@@ -25267,9 +25261,7 @@
     "ambiance": "Granite de grande qualité : dièdre, fissures, puis mur raide à grosses prises et « knobs » ; relais aériens.",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "engagee",
-    "raison_suggestion": "Dans le niveau en 5.7, mais L3 impose env. 30 m presque sans protection dans du raide, sur de très grosses prises.",
+    "statut": "engagee",
     "projet": "Road trip USA",
     "approche": "Le dôme est au-dessus et à droite de Drug Dome (page secteur MP). Départ au bout droit de la vire, dans un dièdre orienté à gauche ; vu de la route, c'est la fissure en croissant qui fend le dôme, un peu à droite du centre. Marche non décrite sur la page. Deux retours 2026 préfèrent arriver en grimpant EuroPop (cotation non indiquée) plutôt que contourner.",
     "descente": "À pied. Option A : du sommet vers l'E, puis N par une grande ravine étroite (3e classe, quelques pas de 4e) et retour par la descente de Drug Dome. Option B : ne pas prendre cette ravine, continuer vers l'E jusqu'aux cairns, dalles peu raides puis sentier en forêt qui contourne les deux dômes jusqu'au parking (MP ; confirmée en 2026).",
@@ -25324,7 +25316,8 @@
       "Commentaires Mountain Project (04/07/2026 au 30/07/2026)",
       "Pas d'itinéraire trouvé sur Camptocamp (recherche du 22/12/2026)",
       "Première ascension : Charlie Raymond, Gordon Webster, 1965 (MP)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "stately-pleasure-dome-west-country",
@@ -25356,9 +25349,7 @@
     "ambiance": "Océan de granite compact : fissures à mains et à doigts, dülfer, dalle en adhérence. Plein soleil, au bord de la route et du lac.",
     "equipement": "trad",
     "cote_equipement": "P3",
-    "statut": "a_etudier",
-    "statut_suggere": "engagee",
-    "raison_suggestion": "Dans le niveau, mais L3 est une dalle d'env. 40-50 m avec 3 ou 4 spits, et L2 est soutenue pour la cotation.",
+    "statut": "faisable",
     "projet": "Road trip USA",
     "approche": "Au bord de la route, au-dessus du lac Tenaya (MP). Départ d'une bonne vire, commun avec Hermaphrodite Flake. Accès précis à la vire non décrit.",
     "descente": "Rappels (2 × 60 m) : aller à l'O sous le mur raide, relais à droite du petit arbre (ne pas utiliser l'arbre). 1er rappel sous le mur jusqu'à un relais caché, puis relais en haut de Jabberwalky, court rappel, et 60 m dans Aoxomoxoa jusqu'à la vire sableuse. Ou à pied : monter à gauche au-dessus du mur, suivre les cairns et le terrain le moins raide (3e classe). Descente délicate ou exposée selon des sorties C2C.",
@@ -25415,7 +25406,8 @@
       "Commentaires Mountain Project (23/09/2025 au 26/05/2026)",
       "Camptocamp, itinéraire 535932, consulté le 22/12/2026 ; sorties C2C 1922270 (21/06/2026), 802278 (07/08/2016), 535933 (09/06/2014)",
       "Première ascension : Bob Summers, John Fisher, 07/1969 (MP)"
-    ]
+    ],
+    "envie": 3
   },
   {
     "id": "tahquitz-fingertrip",
@@ -25442,9 +25434,7 @@
     "ambiance": "Dülfer, opposition, fissures, traversée en face et dalle en adhérence : une escalade différente à chaque longueur.",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "5.7 bien protégeable (les deux premières longueurs avalent les câblés) ; relais suspendu évitable.",
+    "statut": "faisable",
     "projet": "Road trip USA",
     "approche": "Non décrite sur la page MP de la voie. Départ juste à droite de The Slab, dans un dièdre peu profond taché de rouge, derrière un énorme pin (MP). Accès général à Tahquitz : depuis Idyllwild, Fern Valley, puis sentier et sente raide de 15-20 min jusqu'à un gros bloc, et continuer vers la droite (C2C, itinéraire Open Book) ; à vérifier.",
     "descente": "Non décrite sur la page MP : à vérifier. Depuis le sommet, C2C (Open Book) décrit une descente en zigzag dans le versant S puis un couloir à gauche, « pas évident et bien expo ». Le livre-guide proposerait aussi un rappel depuis Lunch Ledge, avant L4 (retour MP 2025).",
@@ -25498,7 +25488,8 @@
       "Commentaires Mountain Project (21/10/2025 au 18/10/2026)",
       "Camptocamp : pas d'itinéraire Fingertrip (recherche du 22/12/2026) ; itinéraire voisin 804042 (Open Book) pour l'accès et la descente",
       "Première ascension : Chuck Wilts, Don Gillespie, Jerry Rosenblatt, 09/1946 (MP)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "mount-hubris-cosmic-wall",
@@ -25525,9 +25516,7 @@
     "ambiance": "Granite : filons en relief (dikes), dalles, rampes, puis arête sommitale effilée. Très chaud en été selon un retour.",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "engagee",
-    "raison_suggestion": "Cotation facile (5.6), mais cotée R : protections très espacées, dont env. 12 m sans rien en L3 selon un retour.",
+    "statut": "engagee",
     "projet": "Road trip USA",
     "approche": "Longue montée raide : à Castle Crags, compter au moins 1 h et jusqu'à 2 h 30, avec env. 450 à 900 m de dénivelé (page secteur MP). Itinéraire précis vers l'Ogre non décrit. Départ au point bas de la face E, à un grand pin sous un énorme dièdre orienté à droite (MP).",
     "descente": "2 rappels en face NE : env. 30 m depuis le relais spité du sommet, puis env. 26 m sur un arbre ; ensuite ravine en bas à droite jusqu'au pied (MP). Corde de 60 m (200 ft) demandée pour le premier (page secteur). 2 des 3 spits du relais sommital bougeaient en octobre 2026 : le renforcer.",
@@ -25594,7 +25583,8 @@
       "Commentaires Mountain Project (25/08/2025 au 16/10/2026)",
       "Pas d'itinéraire trouvé sur Camptocamp (recherche du 22/12/2026)",
       "Première ascension : Michael Zanger, Andre Nowacki, Chris Bonington, 1979 (MP)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "crestone-needle-ellingwood-ledges",
@@ -25621,9 +25611,7 @@
     "ambiance": "Conglomérat à galets : fissures à doigts et à mains, avec des galets comme prises. Rochers et blocs instables signalés dans le départ direct.",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "bientot",
-    "raison_suggestion": "Course alpine sérieuse à plus de 4300 m : longue journée, orages, chutes de pierres, descente à bien connaître.",
+    "statut": "bientot",
     "projet": "Road trip USA",
     "approche": "Accès par South Colony Lakes. Depuis l'avant-dernier lac en montant, au moins trois départs bien séparés. Départ classique : dalle en 3e classe jusqu'à une rampe de la face E, puis arête en 4e classe. Départ direct : 2 longueurs en 5.6 de plus (MP). Route d'accès et temps de marche non décrits sur la page, à vérifier.",
     "descente": "Non décrite sur la page de la voie. La page MP de Crestone Traverse conseille la face S du Needle (3e classe), départ marqué d'un cairn juste au SE du sommet, vers Broken Hand Pass. Ne pas se tromper de couloir : un retour de 2026 raconte des ressauts en 5.6/5.7 à désescalader.",
@@ -25649,7 +25637,8 @@
       "Commentaires Mountain Project (jusqu'au 03/09/2026)",
       "Pas d'itinéraire trouvé sur Camptocamp (recherche du 22/12/2026)",
       "Première ascension : Albert Ellingwood et Eleanor Davis, 1925 (MP)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "batman-pinnacle-batman-and-robin",
@@ -25681,9 +25670,7 @@
     "ambiance": "Granite : dalle fracturée, belles fissures et petite cheminée. Plein sud, donc soleil ; nettement plus soutenu que la cotation américaine selon C2C.",
     "equipement": "trad",
     "cote_equipement": "P4",
-    "statut": "a_etudier",
-    "statut_suggere": "engagee",
-    "raison_suggestion": "Dans le niveau, mais L1 est peu protégée et trompeuse (accidents signalés) ; C2C la cote 5b.",
+    "statut": "engagee",
     "projet": "Road trip USA",
     "approche": "1 h (C2C). Du parking au bout de Lumpy Ridge Road (départ aussi du sentier de Gem Lake), suivre vers le NO le sentier au pied des falaises, passer Twin Owls. Quitter le sentier principal à droite au panneau Batman Rock ; deux intersections sans panneau : à gauche à chaque fois, puis panneau Batman Pinnacle. Pied près de 2 arbres secs.",
     "descente": "Rappel de 25 m versant E (corde de 50 m suffisante), traverser env. 100 m vers l'E sur cairns au pied de Batman Rock, courte fissure facile, continuer à l'E jusqu'au terrain facile puis revenir au pied (C2C, MP). MP et C2C déconseillent les rappels sur arbres (coincements, pierres) ; des retours de 2026 y descendent pourtant en 2 rappels avec une corde de 70 m et un pas de désescalade.",
@@ -25740,7 +25727,8 @@
       "Commentaires Mountain Project (jusqu'au 15/11/2026)",
       "Camptocamp, itinéraire 1418999 et sortie 1419001 (11/08/2018), consultés le 22/12/2026",
       "Première ascension : Joanne et Jorge Urioste, Tom Savitz, juin 1971 ? (MP)"
-    ]
+    ],
+    "envie": 1
   },
   {
     "id": "first-flatiron-direct-route",
@@ -25779,9 +25767,7 @@
     "ambiance": "Grès rouge conglomératique, très adhérent : dalles, écailles, une petite cheminée, puis arête horizontale. À l'ombre l'après-midi, vite frais. Beaucoup de monde, souvent des grimpeurs sans corde.",
     "equipement": "trad",
     "cote_equipement": "P3",
-    "statut": "a_etudier",
-    "statut_suggere": "engagee",
-    "raison_suggestion": "Dans le niveau US, mais cotée R : L1 en dalle avec seulement 3 points en place sur 60 m, cotée 5c sur C2C.",
+    "statut": "engagee",
     "projet": "Road trip USA",
     "approche": "De Chautauqua, remonter le sentier des Flatirons jusqu'au pied du First Flatiron et attaquer au point le plus bas de la face, près de marches en bois (C2C) ; juste en face et à gauche du pont (MP). Environ 200 m de dénivelé d'approche (C2C).",
     "descente": "Versant O, juste sous le sommet : rappel de 30 m en place, fin surplombante. Puis descendre au S par un très bon sentier entre le First et le Second Flatiron, qui ramène à l'attaque (C2C).",
@@ -25854,7 +25840,8 @@
       "Commentaires Mountain Project (jusqu'au 28/05/2026)",
       "Camptocamp, itinéraire 1418152 et sortie 1418167 (15/07/2018), consultés le 22/12/2026",
       "Première ascension : Pat Ament et Larry Dalke, vers 1960 (MP)"
-    ]
+    ],
+    "envie": 3
   },
   {
     "id": "music-mountain-south-ridge",
@@ -25881,9 +25868,7 @@
     "ambiance": "Rocher de qualité exceptionnelle sur la plus grande partie (MP). Arête de blocs et de ressauts, isolée, dans une zone sauvage protégée (Sangre de Cristo Wilderness, Great Sand Dunes National Preserve).",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "engagee",
-    "raison_suggestion": "Très facile, mais exposée, peu protégeable et isolée à plus de 4000 m.",
+    "statut": "engagee",
     "projet": "Road trip USA",
     "approche": "Sentiers balisés jusqu'aux Sand Creek Lakes, puis hors sentier. Rejoindre le col entre Tijeras Peak et Music Mountain par un des deux couloirs en 3e classe décrits pour la voie El Camino de Cabra ; l'auteur conseille le couloir supérieur, plus proche du col (MP). Neige probable dans le couloir en début de saison. Parking et durée non décrits, à vérifier.",
     "descente": "Revenir au S jusqu'à l'antécime où finit l'East Ridge. Descendre cette arête, raide mais surtout en 2e classe (quelques pas de 3e), jusqu'à une zone herbeuse ; prendre alors le couloir herbeux du versant S vers le haut bassin au-dessus de Lower Sand Creek Lake (MP).",
@@ -25907,7 +25892,8 @@
       "Commentaires Mountain Project (jusqu'au 07/07/2024)",
       "Pas d'itinéraire trouvé sur Camptocamp (recherche du 22/12/2026)",
       "Première ascension : inconnue (MP)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "little-bear-peak-west-ridge-direct",
@@ -25934,9 +25920,7 @@
     "ambiance": "Exposition extrême, rocher médiocre (« pas terrible » pour l'auteur) : une lame ondulée semble prête à s'écrouler si on la prend de front (retour 2025). Ambiance de haute montagne.",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "bientot",
-    "raison_suggestion": "Terrain à chute interdite, sur rocher médiocre et sans vraie protection possible, en haute montagne.",
+    "statut": "bientot",
     "projet": "Road trip USA",
     "approche": "Presque toujours depuis la route d'accès de Lake Como ; un autre départ, plus facile, est fermé (terrain privé, MP secteur). Gagner l'arête O comme pour la voie West Ridge (Hourglass), puis, après la dernière grande brèche, monter sur le fil au lieu de traverser au S. Le détail de cet accès et sa durée ne sont pas sur la page.",
     "descente": "Non décrite sur Mountain Project, à vérifier. La voie normale (Hourglass) est, selon la page du secteur, une des plus difficiles et dangereuses des sommets de 14 000 ft du Colorado ; chutes de pierres.",
@@ -25962,7 +25946,8 @@
       "Commentaires Mountain Project (jusqu'au 05/08/2025)",
       "Pas d'itinéraire trouvé sur Camptocamp (recherche du 22/12/2026)",
       "Première ascension : inconnue (MP)"
-    ]
+    ],
+    "envie": 1
   },
   {
     "id": "blanca-peak-gash-ridge",
@@ -25989,9 +25974,7 @@
     "ambiance": "Escalade jamais difficile mais forte exposition. Granite surtout, un peu de quartzite ; rocher « un peu instable » sur la face N du Blanca d'après la page du secteur.",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "bientot",
-    "raison_suggestion": "Course alpine longue et exposée au-dessus de 4000 m, faite le plus souvent sans corde.",
+    "statut": "bientot",
     "projet": "Road trip USA",
     "approche": "Même approche que la voie Ormes Buttress (non détaillée sur la page). La page du secteur indique l'accès à la face N par le trailhead de Lilly Lake, dans la vallée de la Huerfano (versant E), en remontant la vallée le long de la rivière. Route d'accès, distance et durée à vérifier.",
     "descente": "MP renvoie à celle d'Ormes Buttress. La page du secteur conseille, depuis Lilly Lake, de traverser par Ellingwood Peak puis de descendre son arête N. L'auteur de la fiche est aussi redescendu deux fois par l'arête : la brèche se remonte alors par 6 à 9 m en 5.6/5.7.",
@@ -26014,7 +25997,8 @@
       "Commentaires Mountain Project (jusqu'au 03/08/2025)",
       "Pas d'itinéraire trouvé sur Camptocamp (recherche du 22/12/2026)",
       "Première ascension : Enos A. Mills, 1911 ?, ou Carl Blaurock et Mary Cronin, 1937 ? (MP)"
-    ]
+    ],
+    "envie": 1
   },
   {
     "id": "crestone-peak-crestone-traverse",
@@ -26041,9 +26025,7 @@
     "ambiance": "Bon rocher, terrain varié (couloirs, gradins, dalles). Grande exposition, surtout vers la fin sous le Needle (retour 2024).",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "bientot",
-    "raison_suggestion": "Course alpine à plus de 4300 m : itinéraire complexe, orages violents, passages exposés sans corde.",
+    "statut": "bientot",
     "projet": "Road trip USA",
     "approche": "D'abord gravir le Crestone Peak : face S (3e classe facile), couloir NO (3e classe, souvent instable et rempli de glace) ou North Buttress (4e classe, classique) (MP). Accès routier et durée non décrits sur la page, à vérifier.",
     "descente": "Face S du Needle, en 3e classe : départ marqué d'un cairn juste au SE du sommet, vers Broken Hand Pass. Bien choisir le couloir : une cordée qui s'est trompée a dû désescalader des ressauts en 5.6/5.7 sous l'orage (retour 2026).",
@@ -26069,7 +26051,8 @@
       "Commentaires Mountain Project (jusqu'au 12/05/2026)",
       "Pas d'itinéraire trouvé sur Camptocamp (recherche du 22/12/2026)",
       "Première ascension : Albert Ellingwood et Eleanor Davis, 24/07/1916 (MP)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "blanca-peak-little-bear-blanca-traverse",
@@ -26096,9 +26079,7 @@
     "ambiance": "Fil très étroit entre deux vallées. Rocher en général bon, mais prises à tester et pierres instables. Arête souvent ventée (MP). Pas de passage soutenu, mais une concentration à tenir longtemps.",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "bientot",
-    "raison_suggestion": "Exposition mortelle sur 1,6 km, sans corde ni échappatoire, à plus de 4000 m.",
+    "statut": "bientot",
     "projet": "Road trip USA",
     "approche": "D'abord gravir le Little Bear Peak, depuis la route de Lake Como : voie normale (Hourglass, difficile et dangereuse : chutes de pierres), arête O ou face NO (vires fuyantes et rochers instables, retour 2023). Exemple 2024 : voiture laissée à 8500 ft (env. 2590 m), camp à 10 200 ft (env. 3110 m). Voir aussi la fiche West Ridge Direct.",
     "descente": "Du Blanca Peak, descente facile par la face NO et l'arête N jusqu'à Lake Como (MP, secteur). Longue marche pénible ensuite, sans ombre, jusqu'à la voiture (retour 2024).",
@@ -26124,7 +26105,8 @@
       "Commentaires Mountain Project (jusqu'au 27/09/2026)",
       "Pas d'itinéraire trouvé sur Camptocamp (recherche du 22/12/2026)",
       "Première ascension : Joe Merhar et Dale Norton, 1931 ; hivernale : Charley Mace, seul, 1981 (MP)"
-    ]
+    ],
+    "envie": 1
   },
   {
     "id": "angel-food-wall-group-therapy",
@@ -26163,9 +26145,7 @@
     "ambiance": "Grès, face NE à l'ombre avant midi : fissures, off-width peu raide, cheminée, dalles. Aucun point en place.",
     "equipement": "trad",
     "cote_equipement": "P4",
-    "statut": "a_etudier",
-    "statut_suggere": "materiel",
-    "raison_suggestion": "Friends #5 et #6 recommandés pour L2 et L5 ; notre rack s'arrête au #3, et la protection est déjà rare.",
+    "statut": "materiel",
     "projet": "Road trip USA",
     "approche": "Depuis le parking de White Rock Spring (Scenic Drive), marcher vers la paroi. Rejoindre le pied de Tunnel Vision, puis aller env. 30 m à droite jusqu'à une niche avec un pin (MP, C2C). Env. 20 min jusqu'au Angel Food Wall (C2C, fiche Tunnel Vision).",
     "descente": "À pied par un sentier cairné, tout se désescalade (C2C). Même versant que Tunnel Vision : couloir en 3e classe à gauche de la voie, rappel facultatif (MP, page Tunnel Vision).",
@@ -26234,7 +26214,8 @@
       "Commentaires Mountain Project (jusqu'au 15/06/2026)",
       "Camptocamp, itinéraire 143405 et sorties 1163708 (25/11/2019), 143406 (18/10/2008), consultés le 22/12/2026",
       "Première ascension : Joe et Betsy Herbst, Randal Grandstaff, Matt McMackin, 1974 (MP)"
-    ]
+    ],
+    "envie": 1
   },
   {
     "id": "angel-food-wall-tunnel-vision",
@@ -26273,9 +26254,7 @@
     "ambiance": "Grès très sculpté : cheminées, dièdres, fissure à mains, tunnel au rocher poli. Face NE, à l'ombre avant midi : froide hors saison.",
     "equipement": "trad",
     "cote_equipement": "P4",
-    "statut": "a_etudier",
-    "statut_suggere": "engagee",
-    "raison_suggestion": "Cotation dans le niveau, mais cheminées peu protégeables et tunnel presque sans protection (E4 et 5c sur C2C).",
+    "statut": "engagee",
     "projet": "Road trip USA",
     "approche": "Env. 20 min depuis le parking de White Rock Spring (C2C). Repérer une fissure qui bute sur un toit à 4-5 m du sol (MP). C2C : trouver la grande écaille en arc de cercle formant une cheminée dans un dièdre ; la voie part 5 m à droite.",
     "descente": "Couloir facile en 3e classe à gauche de la voie, un rappel facultatif (MP). C2C : descendre tout de suite dans le couloir évident jusqu'à une terrasse, traverser à flanc à droite, puis deuxième couloir jusqu'en bas ; bien cairné. Env. 1 h ; 2 petits rappels possibles sur arbres (C2C 2015).",
@@ -26345,7 +26324,8 @@
       "Commentaires Mountain Project (jusqu'au 13/12/2026)",
       "Camptocamp, itinéraire 470908 et sorties 1797943 (09/10/2024), 703260 (07/11/2015), 470909 (30/10/2013), consultés le 22/12/2026",
       "Première ascension : Joe Herbst et Randal Grandstaff, 1974 (MP)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "rose-tower-olive-oil",
@@ -26377,9 +26357,7 @@
     "ambiance": "Grès : dalle, fissures, dièdre et cheminée, beaucoup de grosses prises. Face SE : soleil le matin, frais à l'ombre l'après-midi en automne (C2C 2009).",
     "equipement": "trad",
     "cote_equipement": "P4",
-    "statut": "a_etudier",
-    "statut_suggere": "engagee",
-    "raison_suggestion": "Dans le niveau et bien protégée ensuite, mais le début de L1 est exposé (jugé R par un retour récent) ; relais à construire.",
+    "statut": "engagee",
     "projet": "Road trip USA",
     "approche": "Se garer à Pine Creek Canyon, presque à la fin de la Scenic Drive. Sentier vers Juniper Canyon ; après la maison en ruine, à gauche, traverser le lit de la rivière, puis le sentier cairné le plus à droite jusqu'au canyon à gauche de la Rose Tower (C2C). Départ : contrefort arrondi en haut à gauche d'un renfoncement profond (MP). Env. 1 h (retour 2025).",
     "descente": "Du sommet, partir vers l'O derrière la tour (deux courtes désescalades, quelques pas de IV selon C2C, à parer si besoin), puis descendre à droite dans l'Olive Oil Descent Gully, côté N, en 3e classe : sentier raide bien marqué (MP). Env. 1 h. On ne repasse pas au pied de la voie : emporter toutes ses affaires.",
@@ -26441,7 +26419,8 @@
       "Commentaires Mountain Project (jusqu'au 16/11/2026)",
       "Camptocamp, itinéraire 192983 et sortie 192991 (14/11/2009), consultés le 22/12/2026",
       "Première ascension : Jorge et Joanne Urioste, John Williamson, 1978 (MP)"
-    ]
+    ],
+    "envie": 1
   },
   {
     "id": "cathedral-ledge-thin-air",
@@ -26480,9 +26459,7 @@
     "ambiance": "Dalle sombre à reliefs, traversée au-dessus du vide, cheminée ludique, petit toit. Au soleil jusqu'à 15 h fin juin, il peut y faire très chaud (C2C).",
     "equipement": "trad",
     "cote_equipement": "P3",
-    "statut": "a_etudier",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "Dans le niveau et bien protégeable, sauf le début de L1 (facile) ; la grimpe peut paraître engagée en L3 et L4 selon C2C.",
+    "statut": "faisable",
     "projet": "Road trip USA",
     "approche": "Se garer sur la route de Cathedral Ledge, au panneau d'information. Suivre la route env. 100 m, prendre le chemin à gauche (« Thin Air » indiqué, entre deux gros blocs) jusqu'à la face, puis longer la paroi vers la gauche en montant. Départ peu évident : au pied d'une dalle, sous un petit pilier décollé avec un relais au sommet, après la grande arche de Turner's Flake (C2C).",
     "descente": "À pied. De la large vire finale, partir à droite par un sentier qui revient à gauche et rejoint la route du sommet en quelques minutes ; descendre par la route. Plus court : le sentier de grimpeurs près du bord (env. 15 min, un peu glissant) ou la piste de VTT, qui coupe la route env. 30 m sous le parking du sommet (10-12 min) (MP).",
@@ -26543,7 +26520,8 @@
       "Commentaires Mountain Project (jusqu'au 08/08/2026)",
       "Camptocamp, itinéraire 186384, consulté le 22/12/2026 ; sorties C2C 1285730 (19/07/2020), 1285728 (21/07/2019), 357571 (02/07/2012)",
       "Première ascension : John Turner et Craig Merrihue, 07/1956 (MP)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "cathedral-ledge-upper-refuse",
@@ -26577,9 +26555,7 @@
     "ambiance": "Rampe, cheminée en V ou fissures au choix, puis dalle et fissures aériennes jusqu'en haut de la falaise. Falaise à l'ombre l'après-midi (MP).",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "Facile, courte et très bien protégeable ; seule vigilance : l'accès exposé, où il faut s'encorder.",
+    "statut": "faisable",
     "projet": "Road trip USA",
     "approche": "En contournant par le haut, puis par la grande vire qui coupe la partie gauche de la falaise ; ou en grimpant d'abord une autre voie. Départ tout à droite de la vire, juste à droite du dièdre de The Book of Solemnity : une rampe facile. Attention : la fin de l'accès est un peu technique et une chute y serait mortelle. Au moindre doute, s'encorder (MP).",
     "descente": "Non décrite sur la page de la voie, à vérifier. La sortie est en haut de la falaise ; la page de Thin Air (même falaise) indique la route du sommet, un sentier de grimpeurs (env. 15 min) et une piste de VTT (10-12 min) pour redescendre.",
@@ -26628,7 +26604,8 @@
       "Commentaires Mountain Project (jusqu'au 11/11/2024)",
       "Pas d'itinéraire trouvé sur Camptocamp (recherche du 22/12/2026) ; parking : point C2C 357502",
       "Première ascension : John Turner (MP, date non indiquée)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "trapps-moonlight",
@@ -26662,9 +26639,7 @@
     "ambiance": "Conglomérat de quartzite solide ; dièdre facile puis traversée toute en équilibre, sans grosses prises, et fissure à doigts.",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "engagee",
-    "raison_suggestion": "Cotée 5.6 mais traversée du crux à protection un peu espacée selon des retours, avec risque de pendule pour le second.",
+    "statut": "engagee",
     "projet": "Road trip USA",
     "approche": "Parking West Trapps (route 44) : chemin jusqu'au pont métallique, puis Undercliff Road, env. 650 m jusqu'au début de la falaise (C2C). Prendre ensuite le même sentier d'accès que CCK, juste après le bloc Andrew. En haut du sentier : fissure/dièdre évident tout droit, env. 10 m à gauche du grand dièdre d'Erect Direction (MP).",
     "descente": "Ligne de rappel sur spits assez proche vers le sud, à partir des chaînes au-dessus de No Glow ; une seule corde suffit (MP).",
@@ -26709,7 +26684,8 @@
       "Pas d'itinéraire trouvé sur Camptocamp (recherche du 22/12/2026)",
       "Camptocamp, points 42307 (The Gunks), 187027 (Trapps) et 466083 (parking), consultés le 22/12/2026",
       "Première ascension : Bill Ryan et Willie Crowther, 1960 (MP)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "trapps-madame-grunnebaums-wulst",
@@ -26748,9 +26724,7 @@
     "ambiance": "Conglomérat de quartzite solide, éperon orange raide entre deux grands dièdres ; bacs horizontaux et surplombs, très aérien.",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "Cotation dans le niveau et bonne protection, mais voie raide, exposée et cotée sec : à garder pour après une voie plus facile.",
+    "statut": "faisable",
     "projet": "Road trip USA",
     "approche": "Parking West Trapps (route 44) : chemin jusqu'au pont métallique, puis Undercliff Road, env. 650 m jusqu'au début de la falaise (C2C). Le sentier d'accès est le premier après Minty, env. 9 min à pied de l'Uberfall. Contourner la pointe gauche de l'éperon et partir de blocs, sous une fissure fine qui mène à un grand chêne (MP). Parking plus proche mais raide : Wawarsing (« Stairmaster »), env. 41.7369, -74.1846 (C2C).",
     "descente": "2 rappels sur spits côté Northern Pillar avec une corde de 60 m (ou un seul long rappel en grande partie dans le vide avec 2 × 60 m). Spits du haut un peu cachés : regarder derrière un gros bloc à droite (en grimpant). Depuis le haut de la falaise, redescendre d'abord sur le sommet de l'éperon (MP).",
@@ -26801,7 +26775,8 @@
       "Camptocamp, itinéraire 1580708 (ébauche) et sortie 1580705 (19/09/2023), consultés le 22/12/2026",
       "Camptocamp, points 42307 (The Gunks), 187027 (Trapps) et 466083 (parking), consultés le 22/12/2026",
       "Première ascension : Hans Kraus et Harry Snyder, 1943 (MP)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "trapps-the-ceiling",
@@ -26835,9 +26810,7 @@
     "ambiance": "Conglomérat de quartzite solide ; dièdres et cheminée faciles, puis toit en fissure à mains et second toit.",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "Dans le niveau et protégeable, mais le toit de L3 est jugé plus dur que les autres 5.6 du site par un retour récent.",
+    "statut": "faisable",
     "projet": "Road trip USA",
     "approche": "Parking West Trapps (route 44) : chemin jusqu'au pont métallique, puis Undercliff Road, env. 650 m jusqu'au début de la falaise (C2C). Le sentier d'accès est presque à l'arrivée de l'East Trapps Connector, à env. 5 min de l'Uberfall (MP). Départ env. 8 m à droite et au-dessus de Strictly From Nowhere, dans un grand dièdre ouvert à droite. Parking plus proche, montée raide en escaliers : Wawarsing (« Stairmaster »), env. 41.7369, -74.1846 (C2C).",
     "descente": "Longer le haut de la falaise vers la gauche env. 60 m jusqu'à la ligne de rappel spitée de Ribs : 3 rappels avec une corde de 60 m (MP).",
@@ -26888,7 +26861,8 @@
       "Pas d'itinéraire trouvé sur Camptocamp (recherche du 22/12/2026)",
       "Camptocamp, points 42307 (The Gunks), 187027 (Trapps) et 466083 (parking), consultés le 22/12/2026",
       "Première ascension : Bill Shockley et Doug Kerr, 1953 (MP)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "rogers-rock-little-finger",
@@ -26915,9 +26889,7 @@
     "ambiance": "Dalle au-dessus de l'eau, fissure continue puis filon rocheux (dike). Énormément de soleil en été, rocher brûlant : partir tôt (MP).",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "Facile et bien protégeable, mais il faut un bateau, et le relais de L2 est moyen selon un retour récent.",
+    "statut": "faisable",
     "projet": "Road trip USA",
     "approche": "En bateau (canoë) sur le lac George ; par la terre, compter 4 h pénibles dans la broussaille (MP). Une grosse corde blanche attachée à un arbre sert à amarrer le canoë. De là, courte montée (env. 15 m) à droite puis en haut jusqu'au départ, à l'évident système de fissures partant du point le plus bas de la dalle. Lieu de mise à l'eau non décrit sur MP, à vérifier.",
     "descente": "3 rappels avec 2 cordes de 60 m, sur relais spités situés plus bas, à droite de la ligne de la voie selon MP (à repérer en montant). Le 1er et le 3e sont longs, le 2e est court (MP).",
@@ -26966,7 +26938,8 @@
       "Commentaires Mountain Project (jusqu'au 26/10/2026)",
       "Pas d'itinéraire trouvé sur Camptocamp (recherche du 22/12/2026)",
       "Première ascension : Demetri Kolokotronis et Bob Perlee, 17/07/1971 (MP)"
-    ]
+    ],
+    "envie": 1
   },
   {
     "id": "near-trapps-gelsa",
@@ -27000,9 +26973,7 @@
     "ambiance": "Conglomérat de quartzite ; traversées sur vires, puis grand dièdre raide et très aérien. Des blocs instables dans la dernière longueur.",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "Facile et protégeable ; attention aux blocs instables de L3.",
+    "statut": "faisable",
     "projet": "Road trip USA",
     "approche": "Parking West Trapps (route 44). Monter vers le pont métallique sans prendre les marches, passer sous le pont par la route (circulation rapide, prudence), env. 120 m, puis traverser : un petit sentier non balisé part à droite juste avant la glissière et rejoint le pied en 55 m environ ; suivre la falaise à gauche (C2C). Départ à un tas de blocs, près d'un arbre qui pousse vers l'extérieur, env. 6 m à gauche de Fat City Direct (MP).",
     "descente": "À pied : longer le haut de la falaise vers la droite (en grimpant) et chercher un passage facile qui ramène au pied, juste avant la route (MP). C2C conseille de le repérer avant de grimper.",
@@ -27052,7 +27023,8 @@
       "Pas d'itinéraire trouvé sur Camptocamp (recherche du 22/12/2026)",
       "Camptocamp, points 42307 (The Gunks), 187026 (Near Trapps) et 466083 (parking), consultés le 22/12/2026",
       "Première ascension : Fritz Wiessner, Beckett Howorth et George Temple, 1942 (MP)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "near-trapps-yellow-ridge",
@@ -27086,9 +27058,7 @@
     "ambiance": "Conglomérat de quartzite ; fissure large penchée à gauche, longues traversées et arête finale très exposée sous un toit à grosses prises.",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "engagee",
-    "raison_suggestion": "5.7 coté sec aux Gunks ; L3 exposée avec vieux pitons, et risque de pendule pour le second dans les traversées.",
+    "statut": "engagee",
     "projet": "Road trip USA",
     "approche": "Parking West Trapps (route 44). Monter vers le pont métallique sans prendre les marches, passer sous le pont par la route (circulation rapide, prudence), env. 120 m, puis traverser : un petit sentier non balisé part à droite juste avant la glissière et rejoint le pied en 55 m environ ; suivre la falaise à gauche (C2C). La voie est à quelques minutes de la route, après Disneyland et juste avant l'énorme toit de Fat Stick. Repère : une fissure large penchée à gauche, à env. 4,5 m du sol (MP).",
     "descente": "À pied : longer le haut de la falaise vers la droite (en grimpant) jusqu'à un passage facile qui ramène au pied, juste avant la route (MP). C2C conseille de le repérer avant de grimper.",
@@ -27139,7 +27109,8 @@
       "Pas d'itinéraire trouvé sur Camptocamp (recherche du 22/12/2026)",
       "Camptocamp, points 42307 (The Gunks), 187026 (Near Trapps) et 466083 (parking), consultés le 22/12/2026",
       "Première ascension : Fritz Wiessner, Edward et Ann Gross, 1944 (MP)"
-    ]
+    ],
+    "envie": 1
   },
   {
     "id": "trapps-high-exposure",
@@ -27173,9 +27144,7 @@
     "ambiance": "Conglomérat de quartzite solide ; éperon bien visible depuis la route, grande vire de relais, puis face raide à grosses prises et pitons, énorme exposition.",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "Dans le niveau, bien protégeable, deux longueurs seulement ; l'exposition au passage du toit est très impressionnante.",
+    "statut": "faisable",
     "projet": "Road trip USA",
     "approche": "Parking West Trapps (route 44) : chemin jusqu'au pont métallique, puis Undercliff Road, env. 650 m jusqu'au début de la falaise (C2C). Sentier d'accès « High E » à env. 15 min de marche de l'Uberfall, vers le milieu de la falaise. Départ dans une cheminée/dièdre à gauche de l'arête (MP).",
     "descente": "Dièdre/couloir à droite (en grimpant) : 3 rappels sur spits avec une seule corde (MP).",
@@ -27219,7 +27188,8 @@
       "Pas d'itinéraire trouvé sur Camptocamp (recherche du 22/12/2026)",
       "Camptocamp, points 42307 (The Gunks), 187027 (Trapps) et 466083 (parking), consultés le 22/12/2026",
       "Première ascension : Hans Kraus et Fritz Wiessner, 1941 (MP)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "chapel-pond-slab-regular-route",
@@ -27251,9 +27221,7 @@
     "ambiance": "Anorthosite (cousine du granite) : dalle en adhérence peu raide, quelques fissures, un mur plus raide. Ambiance de grande dalle exposée, vue sur Giant Mountain.",
     "equipement": "trad",
     "cote_equipement": "P4",
-    "statut": "a_etudier",
-    "statut_suggere": "engagee",
-    "raison_suggestion": "Technique facile mais cotée PG13 : grands espaces entre les protections et relais à construire.",
+    "statut": "faisable",
     "projet": "Road trip USA",
     "approche": "Presque inexistante : la dalle est bien visible de la route 73, juste après le lac en venant du nord ; une minute par le sentier du bivouac (C2C). Départ par le filon au pied du grand dièdre ouvert à gauche où commence Empress (MP).",
     "descente": "Du haut, traverser à droite dans les arbres et ne pas manquer le cairn sur la droite, côté pente : si on suit de vieux sentiers bouchés, on est allé trop loin. Descente raide (rochers, racines) avec 2 cordes fixes (MP). C2C : rappel de 30 m sur arbre, puis un 2e facultatif de 5 m si c'est humide.",
@@ -27327,7 +27295,8 @@
       "Commentaires Mountain Project (jusqu'au 24/10/2026)",
       "Camptocamp, itinéraire 233396, consulté le 22/12/2026 ; sorties C2C 943660 (20/09/2017) et 233397 (05/08/2010)",
       "Première ascension : Ben Poisson, années 1960 (MP)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "pamola-peak-pamola-5-0",
@@ -27354,9 +27323,7 @@
     "ambiance": "Rocher très instable sur une grande partie de la voie (« une bonne partie ne doit pas être touchée, sinon ça tombe »), végétation, cheminée sale et humide ; meilleur rocher au-dessus du 2e bloc coincé. Belles vires de relais.",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "engagee",
-    "raison_suggestion": "Très facile techniquement, mais PG13, rocher très instable tout du long et itinéraire peu documenté ; seulement 2/4 sur Mountain Project.",
+    "statut": "engagee",
     "projet": "Road trip USA",
     "approche": "Depuis Chimney Pond, suivre l'approche principale de l'Armadillo, puis couper à gauche jusqu'au pied du « waterfall gully », cascade noire évidente en haut des ravines d'éboulis. La cheminée est env. 35 m (40 yards) plus à gauche (MP). Temps et accès à Chimney Pond non décrits sur la page, à vérifier.",
     "descente": "Par le Dudley Trail jusqu'à Chimney Pond (MP).",
@@ -27404,7 +27371,8 @@
       "Commentaire Mountain Project du 31/07/2017",
       "Pas d'itinéraire correspondant sur Camptocamp (recherche du 22/12/2026)",
       "Ascension décrite : 08/09/2014, sans certitude que ce soit la première (MP)"
-    ]
+    ],
+    "envie": 1
   },
   {
     "id": "katahdin-the-armadillo",
@@ -27431,9 +27399,7 @@
     "ambiance": "Terrain alpin isolé et varié : cheminée, face, fissure, arête, très forte exposition. Blocs instables en haut de L3, en L4 et sur l'arête ; écailles fines d'aspect fragile en L1-L2.",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "materiel",
-    "raison_suggestion": "Les rangers exigent un friend #4 (absent de notre rack) ; en plus, course très engagée avec une approche exposée et une retraite très difficile.",
+    "statut": "materiel",
     "projet": "Road trip USA",
     "approche": "2 à 3 h depuis Chimney Pond : contourner l'étang par la droite, remonter le lit du ruisseau jusqu'à la barre de la cascade, la passer à gauche (arbres ou gradins grimpants), retraverser le ruisseau, puis dalles mouillées et végétation en montant à droite jusqu'à une vire étroite qui ramène à gauche au pied. Bloc coincé très exposé sur la vire : s'encorder avant. Plusieurs variantes dans les retours, jusqu'à 5.7 (MP).",
     "descente": "Rejoindre le sentier Knife Edge. À droite (NO) : Baxter Peak puis Saddle Trail (le plus agréable avec le matériel) ou Cathedral Trail. À gauche : Knife Edge, Chimney Peak et Pamola, puis Dudley Trail (MP).",
@@ -27494,7 +27460,8 @@
       "Commentaires Mountain Project (jusqu'au 14/08/2026)",
       "Pas d'itinéraire correspondant sur Camptocamp (recherche du 22/12/2026)",
       "Première ascension : Herbert Towle, 1935 (MP)"
-    ]
+    ],
+    "envie": 1
   },
   {
     "id": "baboquivari-peak-southeast-arete",
@@ -27521,9 +27488,7 @@
     "ambiance": "Escalade d'arête et de dièdres entrecoupée de gradins de 3e/4e classe et de broussailles ; très forte exposition à gauche. Rocher jugé plutôt bon pour l'arrière-pays de l'Arizona (retour 2025).",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "engagee",
-    "raison_suggestion": "Dans le niveau et protégeable, mais journée très longue, itinéraire et descente compliqués, risque réel de finir de nuit.",
+    "statut": "engagee",
     "projet": "Road trip USA",
     "approche": "Par l'E (selle E, haut de Thomas Canyon) ou par l'O (Great Ramp), puis Lion's Ledge jusqu'à son extrémité SE. Repérer un gros bloc d'env. 15 m détaché de la paroi : monter env. 30 m dans l'encoche entre les deux (arbre mort avec sangles), puis encore 6 m à gauche (S) dans les broussailles jusqu'à la vire de départ. Un retour de 2025 déconseille la Great Ramp et conseille la selle N (MP).",
     "descente": "Par la voie Forbes/Montoya, env. 2 h jusqu'à la selle E : sentier côté N du sommet, couloir d'éboulis à droite, désescalade d'env. 5 m, puis rappel de la Ladder Pitch (chaînes). Ensuite, à gauche vers la Great Ramp ou à droite vers la selle E : rappel sur dalles où une corde de 60 m est trop courte (nœuds en bout, 6 m à désescalader), puis encoche à 2 spits. Ne pas suivre les mauvaises sentes. Autre option : l'arête en rappels à 2 cordes (MP).",
@@ -27591,7 +27556,8 @@
       "Commentaires Mountain Project (jusqu'au 13/11/2026)",
       "Pas d'itinéraire correspondant sur Camptocamp (recherche du 22/12/2026)",
       "Première ascension : Don Morris, Jerry Robertson, Rick Tidrick, Dave Ganci, Tom Hale, 03/1957 (MP)"
-    ]
+    ],
+    "envie": 1
   },
   {
     "id": "mount-kinesava-cowboy-ridge",
@@ -27618,9 +27584,7 @@
     "ambiance": "Arête sauvage de grès dans le désert : tours, brèches, cheminées, beaucoup de sable, de blocs instables et de cactus. Grande solitude, plein soleil.",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "bientot",
-    "raison_suggestion": "Escalade dans le niveau, mais Grade IV : très longue journée, gradins exposés sur rocher instable et itinéraire à trouver à la montée comme à la descente.",
+    "statut": "bientot",
     "projet": "Road trip USA",
     "approche": "2 à 3 h jusqu'à l'arête. De Springdale, SR 9 vers Rockville, puis route Anasazi Plateau jusqu'au parking du Chinle Trail. Suivre le sentier ; 200 à 300 m après la 2e traversée de la route, le quitter vers le N par un ravin (sente). Passer la clôture du parc, viser les pylônes sur une butte fendue, puis la faille évidente dans la barre de Springdale. Au-dessus, longer la barre vers l'O jusqu'à l'entaille qui mène au bas SO de l'arête (MP).",
     "descente": "Env. 3 h, 3e classe, sans rappel si l'on est sur le bon itinéraire. À l'E de la prairie, couloir en diagonale vers le SE ; ne pas entrer dans la cheminée profonde de 1 m de large au départ. Descendre au S, un peu à gauche, puis au S le long du mur au-delà d'un petit ravin ; quelques centaines de mètres le long du mur, contourner les gros blocs rouges, brèche à l'E, puis ravin jusqu'à la barre de Springdale. À repérer dès l'approche (MP).",
@@ -27688,7 +27652,8 @@
       "Commentaires Mountain Project (jusqu'au 30/04/2026)",
       "Pas d'itinéraire correspondant sur Camptocamp (recherche du 22/12/2026)",
       "Première ascension : « Jersey » Dave Littman, Gordy Loritz, 04/2006 (MP)"
-    ]
+    ],
+    "envie": 3
   },
   {
     "id": "prusik-peak-west-ridge",
@@ -27715,9 +27680,7 @@
     "ambiance": "Granite très solide, parmi les meilleurs du massif selon MP ; arête exposée, beau lac au pied, cadre alpin. Blocs instables et fissures qui coincent la corde dans les rappels (retour 2026).",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "bientot",
-    "raison_suggestion": "Escalade courte dans le niveau et bien protégeable, mais env. 17 h voiture-voiture (31 km, 2300 m de dénivelé) selon un retour, en terrain alpin.",
+    "statut": "bientot",
     "projet": "Road trip USA",
     "approche": "Env. 6 h. Par Icicle Canyon, longer le lac par l'O puis monter au col à l'O du sommet, Prusik Pass (MP). Autre accès (retour 2026) : parking de Colchuck, lac Colchuck, Aasgard Pass puis Prusik Pass, env. 7 h pauses comprises.",
     "descente": "4 rappels simples côté N, puis retour à pied par Prusik Pass (MP). Avec une 60 m, rappels à la limite de la corde (retour 2026) : nœuds en bout, attention aux blocs instables et aux fissures qui coincent la corde.",
@@ -27772,7 +27735,8 @@
       "Commentaires Mountain Project (jusqu'au 15/10/2026)",
       "Pas d'itinéraire correspondant sur Camptocamp (recherche du 22/12/2026)",
       "Première ascension : inconnue (MP)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "liberty-bell-group-liberty-traverse",
@@ -27799,9 +27763,7 @@
     "ambiance": "Enchaînement alpin de tours rocheuses : fissures, gradins, rappels et sacs à transporter de brèche en brèche. Pas d'eau en route ; neige possible entre les tours en août (retour 2022).",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "bientot",
-    "raison_suggestion": "Bien au-dessus de l'expérience actuelle : Grade V, 26 longueurs, 5.9+ obligatoire en trad et nombreux rappels à enchaîner.",
+    "statut": "bientot",
     "projet": "Road trip USA",
     "approche": "Même approche que la Beckey Route : sentier du Blue Lake, puis sentier des grimpeurs signalé par un panneau. Tout en haut, presque contre Concord, prendre la bifurcation de gauche jusqu'à la brèche Liberty Bell – Concord (MP).",
     "descente": "De SEWS : 20 à 30 min de désescalade par l'arête SO (3e/4e classe), puis 3 rappels sur chaînes, visibles à gauche en descendant sur un bloc, quand le terrain passe en 5e facile. Env. 10 min à pied au pied de SEWS pour reprendre les sacs (MP). Les autres descentes sont dans le tableau.",
@@ -27862,7 +27824,8 @@
       "Commentaires Mountain Project (jusqu'au 29/07/2024)",
       "Pas d'itinéraire correspondant sur Camptocamp (recherche du 22/12/2026)",
       "Première ascension : inconnue (MP)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "liberty-bell-beckey-route",
@@ -27889,9 +27852,7 @@
     "ambiance": "Cheminées à blocs coincés, courte traversée en fissure à doigts sous un toit, gradins faciles. Quelques pas physiques à l'ancienne au milieu de terrain facile (retour 2025).",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "Voie courte, bien protégeable et dans le niveau, à condition d'attendre que le couloir d'accès soit déneigé (ni crampons ni piolet).",
+    "statut": "faisable",
     "projet": "Road trip USA",
     "approche": "Env. 4 km (2,5 mi). Sentier du Blue Lake, puis à gauche le sentier des grimpeurs (2019). Env. 800 m plus loin, presque sous la face O de Concord, prendre la bifurcation de gauche jusqu'au Beckey Gully, entre Concord et Liberty Bell. Couloir instable : côté gauche jusqu'aux 2/3, puis côté droit. La voie part env. 9 m sous la brèche, par une petite vire à gauche menant à une cheminée à blocs (MP).",
     "descente": "3 rappels avec une corde de 60 m (MP). Désescalader l'arête et le pas de bloc en 5.6, puis suivre à l'E un couloir boisé jusqu'aux premiers spits ; après le 1er rappel, descendre à droite (sens de la descente) vers une grande vire et ses spits. Un relais sur arbre juste sous le sommet évite le pas de bloc. Bien repérer les derniers relais.",
@@ -27946,7 +27907,8 @@
       "Commentaires Mountain Project (jusqu'au 09/06/2025)",
       "Pas d'itinéraire correspondant sur Camptocamp (recherche du 22/12/2026)",
       "Première ascension : Fred Beckey, Jerry O'Neil, Charles Welsh, 1946 (MP)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "grand-teton-lower-exum-ridge",
@@ -27978,9 +27940,7 @@
     "ambiance": "Quartzite proche du granite, fracturé, cheminées, fissures à mains et mur noir raide ; escalade aérienne de style alpin (C2C).",
     "equipement": "trad",
     "cote_equipement": "P4",
-    "statut": "a_etudier",
-    "statut_suggere": "bientot",
-    "raison_suggestion": "Cotation à la limite haute du niveau en trad, mais surtout course alpine sérieuse en altitude, longue et avec une descente compliquée.",
+    "statut": "bientot",
     "projet": "Road trip USA",
     "approche": "Du parking Lupine Meadows, Garnet Canyon (branche N) jusqu'au Lower Saddle (env. 3500 m), env. 4 h, puis env. 30 min (C2C). Du col, vers le N puis traverser à l'E sous une bande de rocher noir (Black Dike). Passer un petit col bicolore ; un peu après le point bas de la bande, prendre une rampe de 4e classe qui revient à gauche (S) jusqu'au pied (MP). Rampe plus facile à repérer de loin.",
     "descente": "Du sommet : voie normale Owen-Spalding jusqu'à l'Upper Saddle, avec un rappel d'env. 35 m. De là, ne pas prendre le premier couloir SE : aller plus à l'O vers les sentes du Lower Saddle (MP). Sans aller au sommet, échappatoire à gauche par Wall Street en haut de la partie basse (C2C).",
@@ -28054,7 +28014,8 @@
       "Commentaires Mountain Project (jusqu'au 15/08/2026)",
       "Camptocamp, itinéraire 56508 (Exum complète), consulté le 22/12/2026 ; sorties C2C 92686 (28/08/2006), 186329 (03/07/2002)",
       "Première ascension : Jack Durrance, Kenneth Henderson, 01/09/1936 (MP, C2C)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "grand-teton-exum-ridge",
@@ -28086,9 +28047,7 @@
     "ambiance": "Quartzite généralement excellent, prises en boules, dièdres et ressauts aériens. Quelques pitons seulement. Au soleil dès le début, donc vite sèche.",
     "equipement": "trad",
     "cote_equipement": "P4",
-    "statut": "a_etudier",
-    "statut_suggere": "bientot",
-    "raison_suggestion": "Escalade dans le niveau, mais grande course alpine à 4197 m : longue, exposée aux orages, difficile à quitter et avec une descente à trouver.",
+    "statut": "bientot",
     "projet": "Road trip USA",
     "approche": "Du parking Lupine Meadows, Garnet Canyon jusqu'au Lower Saddle (env. 3500 m ; corde fixe à un verrou rocheux). Du col, passer à gauche de l'aiguille The Needle, couloir à droite tout près d'elle, puis traverser à droite un large couloir facile jusqu'à Wall Street. 2 h à 4 h 30 depuis les bivouacs (MP, C2C).",
     "descente": "Voie normale Owen-Spalding : rappel d'env. 21 m (Sergeant's Chimney), puis rappel d'env. 37 m, ou deux de 23 m avec une seule corde en remontant un peu au S (MP). De l'Upper Saddle, ne PAS descendre le couloir tout droit : il finit sur des barres et a causé des accidents. Rejoindre The Needle par l'itinéraire de montée. Parfois enneigée ou verglacée (C2C).",
@@ -28157,6 +28116,7 @@
       "Commentaires Mountain Project (jusqu'au 08/10/2025)",
       "Camptocamp, itinéraires 55423 (Upper Exum) et 56508 (Exum complète), consultés le 22/12/2026 ; sorties C2C 1683588 (20/08/2024), 76335 (28/09/2004)",
       "Première ascension : Glenn Exum en solo, 15/07/1931 (MP, C2C)"
-    ]
+    ],
+    "envie": 2
   }
 ]
