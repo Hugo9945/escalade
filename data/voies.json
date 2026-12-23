@@ -31396,9 +31396,7 @@
     "ambiance": "Quartzite raide et exposé, à bonnes prises. Avis partagés sur le rocher : bon, avec de très belles sections, selon un retour de 2025 ; selon C2C, seules les parties roses sont saines, avec énormément de blocs douteux et des strates pourries. MP demande aussi de se méfier des blocs instables.",
     "equipement": "trad",
     "cote_equipement": "P3",
-    "statut": "a_etudier",
-    "statut_suggere": "bientot",
-    "raison_suggestion": "5.8 raide et exposé sur coinceurs, avec un toit que certains trouvent plus dur, des blocs instables et une approche sous les chutes de pierres.",
+    "statut": "bientot",
     "projet": "Canada",
     "approche": "De Moraine Lake (navette), sentier de Larch Valley jusqu'à Sentinel Pass. DANGER, chutes de pierres et éboulis qui glissent : ne pas traverser à flanc depuis le col. Descendre le sentier côté Paradise Valley, dépasser en bas la traînée verticale de rochers gris et friables, et seulement ensuite monter vers la flèche (retour 2025). MP compte env. 10 min de plus par le sentier. Départ au petit col à gauche de la tour (C2C). Temps total : à vérifier.",
     "descente": "En rappel dans la ligne, sur relais à spits, avec précaution à cause des blocs. MP indique une corde de 60 m : notre simple de 70 m suffit. Avec la double 2 × 60 m, on touche le sol depuis R3 (C2C). Retour par Sentinel Pass ; une cordée est redescendue par Paradise Valley pour éviter le col sous l'orage (C2C, 2013).",
@@ -31463,7 +31461,8 @@
       "Parcs Canada, Lake Louise et Moraine Lake (https://parks.canada.ca/pn-np/ab/banff/visit/les10-top10/louise), consulté le 23/12/2026",
       "Première ascension : inconnue (MP)",
       "Parcs Canada, guide du Mount Temple (https://pc.gc.ca/en/pn-np/ab/banff/activ/escalade-scrambling/temple), via une recherche web du 23/12/2026 : groupes de 4 minimum"
-    ]
+    ],
+    "envie": 1
   },
   {
     "id": "tower-of-babel-mutch-mckay-route",
@@ -31502,9 +31501,7 @@
     "ambiance": "Quartzite à bonnes prises, globalement de bonne qualité, mais assez mauvais dans certaines longueurs : ne rien faire tomber. Face froide et ventée, sauf les jours les plus chauds. Voie fréquentée, surtout le week-end (MP). Un retour C2C de 2014 y trouvait « un petit parfum d'aventure ».",
     "equipement": "semi",
     "cote_equipement": "P2+",
-    "statut": "a_etudier",
-    "statut_suggere": "bientot",
-    "raison_suggestion": "5.8 sur coinceurs dès le bas et encore dans la dernière longueur, 368 m en ambiance alpine, rocher parfois instable et descente raide.",
+    "statut": "bientot",
     "projet": "Canada",
     "approche": "De Moraine Lake (navette), env. 30 min selon C2C. Suivre le sentier de Consolation Lakes, puis les cairns sous l'éboulis, jusque sous un petit ravin peu marqué, à l'aplomb du point le plus bas du mur ; monter alors presque droit (retour 2022). Monter plus tôt, à droite, est plus instable. Sur la vire horizontale, suivre la sente env. 40 m vers la gauche : départ au dernier arbre important. Selon Hamish Mutch, la voie part du point le plus bas de la face, sans remonter le grand couloir.",
     "descente": "À pied, sans rappel décrit. Du sommet, suivre les énormes cairns vers le sud-est et franchir le mur raide à l'endroit le plus court (5.2, ≈ 3b). Continuer dans la même direction, puis une sente vers le sud-sud-ouest mène à un petit col. Descendre le couloir raide et instable, sur une sente qui s'améliore, jusqu'au début de la vire horizontale (MP). C2C signale beaucoup de rochers instables.",
@@ -31579,7 +31576,8 @@
       "Camptocamp, itinéraire 671494, sortie 671499 et point d'accès 239726, consultés le 23/12/2026",
       "Parcs Canada, Lake Louise et Moraine Lake (https://parks.canada.ca/pn-np/ab/banff/visit/les10-top10/louise), consulté le 23/12/2026",
       "Première ascension : Hamish Mutch et Lloyd McKay, date non donnée (MP)"
-    ]
+    ],
+    "envie": 3
   },
   {
     "id": "wiwaxy-peak-grassi-ridge",
@@ -31606,9 +31604,7 @@
     "ambiance": "Départ en cheminée et dièdre sur deux longueurs, puis arête : ressauts raides séparés par des vires. Quartzite plutôt bon pour les Rocheuses, avec des bandes de schiste instables entre les ressauts. Crux aux deux tiers : mur raide sur un pilier exposé, protégé par des pitons et un spit.",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "bientot",
-    "raison_suggestion": "Cotation dans le niveau, mais PG13, 12 longueurs en ambiance alpine et rocher instable par endroits ; une cordée a renoncé en 08/2025.",
+    "statut": "bientot",
     "projet": "Canada",
     "approche": "Navette jusqu'à Lake O'Hara. Le petit pont de Cataract Brook, près du camping, n'existe plus (retour 07/2025) : passer par le grand pont côté lodge, tourner aussitôt à gauche et longer le ruisseau vers l'aval, env. 400 m depuis la sortie du lac, jusqu'au couloir d'avalanche à droite. Sente cairnée peu marquée, puis barre rocheuse à franchir avec des pas exposés sans corde. Départ : un spit brillant au pied d'une grande cheminée. Env. 1 h (retour 08/2025).",
     "descente": "Du sommet, suivre les cairns jusqu'aux rappels : 4 ou 5 selon la page MP, 3 plus un court ressaut selon un retour de 08/2025. Ensuite, sentier de grimpeurs cairné, dans les arbres entre les deux ravins, puis sentier du lac jusqu'au bus. Env. 2 h. Longueur des rappels non donnée : MP conseille une corde de 60 m, donc notre simple de 70 m devrait suffire. Une retraite depuis le bas a demandé 3 rappels sur corde double.",
@@ -31635,7 +31631,8 @@
       "Parcs Canada, Lake O'Hara (https://parks.canada.ca/pn-np/bc/yoho/activ/randonnee-hike/ohara/visit), consulté le 23/12/2026",
       "Camptocamp : aucune fiche trouvée (recherches « Grassi Ridge » et « Wiwaxy » le 23/12/2026)",
       "Première ascension : B. Greenwood, P. Johnson et D. Vockeroth, 1962 (MP)"
-    ]
+    ],
+    "envie": 1
   },
   {
     "id": "guides-rock-cheese-grater",
@@ -31662,9 +31659,7 @@
     "ambiance": "Belle dalle de calcaire très adhérente, avec des réglettes. Au Mt. Cory, le rocher peut être très tranchant par endroits (MP).",
     "equipement": "equipee",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "5.8 entièrement équipé et court, avec des spits bien placés selon un retour ; mais trois longueurs sur quatre sont en 5.8, au maximum de notre niveau.",
+    "statut": "faisable",
     "projet": "Canada",
     "approche": "Se garer sur l'aire (point de vue) côté sud de la Bow Valley Parkway, à env. 3 km de la bifurcation, avant la séparation de la route en venant de Canmore. Une sente peu marquée monte au secteur Take it for Granite (MP). La voie part env. 10 m à gauche d'Aftonroe et un peu plus bas ; relais sur un seul spit au pied. Temps de marche non donné.",
     "descente": "En rappel dans la voie (MP). Longueur des rappels non précisée ; les longueurs font 30 m au plus, donc notre corde simple de 70 m suffit relais par relais. Nœuds en bout de corde. Autre option donnée par MP : après L4, continuer en haut à droite pour rejoindre Aftonroe.",
@@ -31718,7 +31713,8 @@
       "Commentaires Mountain Project (jusqu'au 23/07/2026)",
       "Camptocamp : aucune fiche trouvée (recherches « Cheese Grater » et « Guides Rock » le 23/12/2026)",
       "Première ascension : Fagan et Garbert, 1995 (MP)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "nanny-goat-deception",
@@ -31745,9 +31741,7 @@
     "ambiance": "Calcaire, bon rocher « pour les Rocheuses » (MP). Dalles, grande rampe à gauche avec une traversée exposée, puis dièdre et mur raide pour finir. Soleil tôt le matin, ombre dès le début d'après-midi : il y fait vite froid, veste conseillée sauf en août.",
     "equipement": "semi",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "bientot",
-    "raison_suggestion": "La dernière longueur en 5.8 est bien équipée (6 spits), mais la voie compte 10 longueurs, avec des rampes soutenues où les points sont espacés.",
+    "statut": "bientot",
     "projet": "Canada",
     "approche": "Peu décrite sur MP : le départ est dans un renfoncement avec beaucoup de gros arbres morts ; chercher deux spits sur une dalle, sous la base du Nanny Goat Buttress. Itinéraire depuis la route, parking et temps de marche : non décrits, à vérifier (Nanny Goat est le contrefort voisin de Kid Goat).",
     "descente": "À pied, pas de rappel prévu. Après L10, env. 20 m de marche-escalade facile tout droit jusqu'au sentier de descente : une trace peu marquée qui rejoint la descente habituelle de Kid Goat (MP). Rappels dans la voie non décrits : une retraite est à étudier avant de partir.",
@@ -31828,7 +31822,8 @@
       "Camptocamp : aucune fiche trouvée (recherches « Nanny Goat » et « Deception » le 23/12/2026)",
       "Première ascension : T. Jones et C. Perry, 1975, sans les deux longueurs de la sortie moderne (MP)",
       "Type « semi-équipée » : déduit de la description MP (coinceurs nécessaires seulement en L1 et L2) ; MP classe la voie « Trad »"
-    ]
+    ],
+    "envie": 3
   },
   {
     "id": "kid-goat-buttress-twilight-zone",
@@ -31855,9 +31850,7 @@
     "ambiance": "Calcaire : de bonne qualité dans la voie selon MP, moyen à médiocre ailleurs sur la paroi. Dalles faciles coupées de petits toits, fissure et dièdre en L2. Soleil le matin ; sèche plus lentement que Yamnuska, à tenter à partir d'avril. Décharge et engins bruyants en semaine.",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "4 longueurs en 5.7 maximum, relais spités et protection complétable avec notre rack ; mais cotations jugées sévères et approche raide avec des pierres instables.",
+    "statut": "faisable",
     "projet": "Canada",
     "approche": "Éviter l'accès court par l'ouest de la décharge (engins en semaine) et l'ancien accès sur terrain privé : passer par l'est, plus long mais plus sûr (MP). Fin raide. Avis opposés : 25 min en restant à droite au premier Y (2025), ou 1 h 30 avec pierriers instables et arbres couchés (2025). Départ sous une petite grotte, « TWZ » marqué sur le rocher, juste à droite de l'îlot d'arbres (Tree Island).",
     "descente": "En rappel : une corde de 60 m suffit selon MP, donc notre simple de 70 m aussi. À vérifier sur place : L3 fait 40 m, plus que les 35 m d'un rappel sur 70 m ; repérer les relais intermédiaires en montant, faire des nœuds en bout de corde, ou prendre la double 2 × 60 m pour la marge. Descente à pied possible, mais raide, glissante et pleine de pierres instables selon un retour de 2025.",
@@ -31919,7 +31912,8 @@
         "titre": "Kid Goat – Tree Island (TABVAR, PDF)",
         "url": "https://topos.tabvar.org/sites/default/files/kid_goat_topo%5B1%5D.pdf"
       }
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "koch-creek-ambrosia",
@@ -31946,9 +31940,7 @@
     "ambiance": "Granite, grande dalle qui domine la vallée ; escalade en adhérence, avec une courte fissure (L3) et une longue écaille fine (L4). Secteur en général très calme.",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "bientot",
-    "raison_suggestion": "L1 en dalle 5.8 (sur spits), puis de longs passages faciles sans protection ; le reste est en 5.7 ou moins, avec une descente en rappel simple.",
+    "statut": "bientot",
     "projet": "Canada",
     "approche": "Non décrite sur MP (route, parking, temps de marche) : à vérifier, d'autant que les points GPS de la voie et du secteur sont éloignés. Un sentier d'approche existe, d'où l'on voit la voie. Départ haut : contourner et monter sur une vire herbeuse. Départ bas : descendre à gauche du départ d'origine jusqu'à une petite dalle.",
     "descente": "En rappel dans la voie, relais spités ; MP indique une corde simple de 60 m. Notre simple de 70 m suffit donc, avec des nœuds en bout de corde : longueurs de 30 m au plus par le départ haut. Par le départ bas (45 m jusqu'au premier relais), le rappel se fait sur un arbre avec de vieilles sangles, à gauche : à contrôler, prévoir de la cordelette.",
@@ -32016,7 +32008,8 @@
       "Commentaires Mountain Project (jusqu'au 03/07/2020)",
       "Camptocamp : aucune fiche trouvée (recherches « Koch Creek » et « Ambrosia » le 23/12/2026)",
       "Première ascension : P. et D. Corbett, J. Addison, J. Stamp, T. Ehlers, date non donnée (MP)"
-    ]
+    ],
+    "envie": 1
   },
   {
     "id": "drinnan-slabs-slabadabadoo",
@@ -32043,9 +32036,7 @@
     "ambiance": "Gneiss très compact, proche du granite mais avec plus de reliefs. Dalle de 50 à 70°, fissures fines et peu profondes, petits surplombs à contourner, dièdres dans le haut. Voie classée « alpine » par MP.",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "engagee",
-    "raison_suggestion": "Dans le niveau (5.7), mais longues distances sans protection en terrain facile, itinéraire à lire et retraite qui demande deux cordes.",
+    "statut": "engagee",
     "projet": "Canada",
     "approche": "30 à 35 min. Suivre le sentier de Drinnan Pass env. 1,5 km jusqu'à un grand pierrier, le traverser sous la dalle. Au bout, le sentier coupe un ruisseau saisonnier sous le point le plus bas de la dalle : grimper facilement à gauche sur 20 m jusqu'à une large vire inclinée, 10 m au-dessus du bas de la dalle (MP). Route d'accès et position du parking non décrites, à vérifier.",
     "descente": "Non décrite sur MP. Un commentaire dit seulement qu'elle est « facile à trouver » et passe par le lac au retour, ce qui fait penser à une descente à pied : à vérifier avant de partir. En cas de retraite en rappel, les longueurs de 50 à 55 m demandent la corde double 2 × 60 m ; la simple de 70 m (rappels de 35 m) ne suffit pas.",
@@ -32125,7 +32116,8 @@
       "BC Geographical Names, fiches Drinnan Lake (39107, nom adopté) et Drinnon Lake (49334, nom retiré), consultées le 23/12/2026",
       "Camptocamp : aucune fiche trouvée (recherches « Slabadabadoo », « Drinnon » et « Drinnan » le 23/12/2026)",
       "Première ascension : D. Lussier et Dave Tracz, 08/2016 (MP)"
-    ]
+    ],
+    "envie": 3
   },
   {
     "id": "mount-slesse-crack-of-noon-club",
@@ -32152,9 +32144,7 @@
     "ambiance": "Terrain alpin : dalles, petites arêtes, dièdres, passages d'herbe, de terre et de conifères. Un retour décrit surtout du terrain facile, avec quelques pas plus durs en dalle. Plusieurs retours signalent du rocher instable.",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "bientot",
-    "raison_suggestion": "La cotation (5.7) et les relais spités sont dans le niveau, mais c'est une vraie journée en montagne : 3 h 30 de montée, éboulement actif à traverser, rocher parfois instable.",
+    "statut": "bientot",
     "projet": "Canada",
     "approche": "3 h 30, 6,6 km, +1100 m (MP). Parking du Slesse Memorial Trail, au bout de la piste Nesakwatch FSR. Suivre ce sentier ; 100 m avant la plaque du mémorial (1070 m), prendre à droite le sentier de Crossover Pass (petit panneau blanc, facile à rater). Passer le torrent sur un pont en rondins, monter raide jusqu'à 1610 m : à un énorme bloc, prendre à gauche (cairns, balises). Traverser vite l'éboulement récent (env. 150 m). Départ à droite du pilier : spit à env. 4,5 m.",
     "descente": "En rappel dans la voie, relais équipés de maillons ou d'anneaux : une corde simple de 60 m suffit (MP), donc notre 70 m convient. Nombre de rappels non précisé. Un retour de 2023 trouve des sangles au dernier relais, en bon état. Puis retour par le sentier d'approche, en retraversant l'éboulement. Le sentier de descente de Crossover Pass s'est effondré sous « Stumpy » (MP).",
@@ -32247,7 +32237,8 @@
       "Commentaires Mountain Project (jusqu'au 07/09/2023)",
       "Camptocamp : aucune fiche trouvée (recherches « slesse » et « crack of noon » le 23/12/2026)",
       "Première ascension : Lisa Newhook, Kate Naus, Sean Draper, Brent Nixon, août 2020 (MP)"
-    ]
+    ],
+    "envie": 1
   },
   {
     "id": "papoose-welcome-to-squamish",
@@ -32274,9 +32265,7 @@
     "ambiance": "Granite : fissures à doigts et à mains, petite cheminée, puis dalles peu raides et poli glaciaire blanc. Plein sud : soleil et vent, la plupart des relais sont à l'ombre. Le haut sèche vite ; les longueurs du bas et la traversée de L4 peuvent rester humides (topo).",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "5.7 maximum par la variante, longueurs courtes et relais spités, descente à pied ; seul point à surveiller, le départ de la variante, jugé mal protégé par un retour.",
+    "statut": "faisable",
     "projet": "Canada",
     "approche": "10 min depuis le parking de Shannon Falls. Prendre le sentier principal du Papoose, à l'angle de la route 99 et de Shannon Falls Rd, puis la première à droite, sous la face O. Après les bancs, légèrement à droite au panneau, en descente douce. Dépasser Laid Back (5.9) et monter à la vire, près du poteau électrique. La voie démarre juste à côté du poteau (MP, topo).",
     "descente": "À pied, conseillé par l'ouvreur : suivre le sentier au-dessus des derniers relais, repérer le cairn après une courte dalle, puis descendre du sommet par le sentier habituel du Papoose. Sinon 2 rappels avec une corde de 60 m (notre simple de 70 m suffit) : relais en face O, après le très gros bloc au-dessus du dernier relais de If You Lived Here You'd Be Home Now ; dépasser la première vire boisée et s'arrêter à la suivante, plus petite.",
@@ -32349,7 +32338,8 @@
         "titre": "Welcome to Squamish (topo de l'ouvreur)",
         "url": "https://ryanblock.com/topos/wts"
       }
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "papoose-if-you-lived-here-youd-be-home-now",
@@ -32376,9 +32366,7 @@
     "ambiance": "Granite : fissures à mains et à doigts, petite cheminée, dièdre avec un filon, dalle facile pour finir. Plein sud : soleil et vent, la plupart des relais sont à l'ombre. Le haut sèche vite ; les longueurs du bas peuvent rester humides (topo).",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "5.7 maximum par le départ de droite, relais spités et descente à pied ; mais un retour d'octobre 2026 juge le départ de L3 plus dur que 5.7 et mal protégé.",
+    "statut": "faisable",
     "projet": "Canada",
     "approche": "10 min depuis le parking de Shannon Falls. Prendre le sentier principal du Papoose, à l'angle de la route 99 et de Shannon Falls Rd, puis la première à droite, sous la face O. Après les bancs, légèrement à droite au panneau, en descente douce. Dépasser Laid Back (5.9) et monter à la vire, près du poteau électrique. Continuer à descendre le long de la vire, au-delà du départ de Welcome to Squamish (MP, topo).",
     "descente": "À pied, conseillé par l'ouvreur : suivre le sentier au-dessus des derniers relais, repérer le cairn après une courte dalle, puis descendre du sommet par le sentier habituel du Papoose. Sinon 2 rappels avec une corde de 60 m (notre simple de 70 m suffit) : relais en face O, après le très gros bloc au-dessus du dernier relais de If You Lived Here You'd Be Home Now ; dépasser la première vire boisée et s'arrêter à la suivante, plus petite.",
@@ -32453,6 +32441,7 @@
         "titre": "Welcome to Squamish (topo de l'ouvreur)",
         "url": "https://ryanblock.com/topos/wts"
       }
-    ]
+    ],
+    "envie": 2
   }
 ]
