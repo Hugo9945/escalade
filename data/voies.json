@@ -32443,5 +32443,1217 @@
       }
     ],
     "envie": 2
+  },
+  {
+    "id": "dome-linitiation",
+    "nom": "Le Dôme – L'Initiation",
+    "sous_titre": "Première voie ouverte aux Grands-Jardins (1970)",
+    "massif": "Québec (Canada)",
+    "secteur": "Parc national des Grands-Jardins (Charlevoix) – Le Dôme",
+    "coordonnees": {
+      "lat": 47.6854,
+      "lon": -70.64055,
+      "repere": "Point GPS du secteur Le Dôme, repris sur la page de la voie Mountain Project (pied de voie à vérifier)"
+    },
+    "parkings": [
+      {
+        "nom": "Parking du Dôme",
+        "lat": 47.68174,
+        "lon": -70.64183,
+        "altitude": 500
+      }
+    ],
+    "camptocamp": [
+      {
+        "titre": "Le Dôme : L'initiation",
+        "url": "https://www.camptocamp.org/routes/1911718"
+      }
+    ],
+    "objectif": "Longue voie facile en terrain d'aventure : 212 m en 10 longueurs courtes, 5.4 presque partout après un premier passage en 5.6. Sortie au sommet de la paroi avec une belle vue, puis descente à pied.",
+    "cotation_globale": "",
+    "cotation_libre_max": "≈ 4c (5.6 US au premier passage ; 5.5 affiché sur MP, ≈ 4b)",
+    "cotation_obligatoire": "",
+    "engagement": "Protection généralement très bonne (MP) ; retraite possible en rappel presque partout, relais équipés tout du long",
+    "hauteur": "env. 212 m (700 ft) ; 250 m selon C2C",
+    "nb_longueurs": "10 (longueurs courtes, enchaînables)",
+    "orientation": "S",
+    "duree": "1 jour",
+    "ambiance": "Granite à trous (« pockets »), nombreuses fissures horizontales, dalles coupées de petits ressauts et de deux murs plus raides. Bon rocher selon MP. On se voit et on s'entend mal d'un relais à l'autre.",
+    "equipement": "trad",
+    "cote_equipement": "",
+    "statut": "a_etudier",
+    "statut_suggere": "faisable",
+    "raison_suggestion": "Dans le niveau (5.6 au départ, puis 5.4), bien protégeable, retraite en rappel possible ; il faut savoir construire des relais sur coinceurs.",
+    "projet": "Canada",
+    "approche": "5 à 10 min. Du parking principal du Dôme, marcher env. 300 m vers le nord le long de la route jusqu'au panneau en bois « L'Initiation » : le sentier monte au pied de la voie. Départ juste à gauche : un surplomb à franchir, rocher propre et un spit haut (MP).",
+    "descente": "À pied, env. 1 h jusqu'au parking (un retour). Au sommet, partir à gauche jusqu'à un grand cairn, puis sentier toujours à gauche jusqu'à un large couloir raide, au sol parfois traître. Il finit dans un ruisseau et rejoint la route env. 100 m au nord du sentier d'approche. Ne pas chercher à rejoindre le vrai sommet : broussailles longues et pénibles (MP). Retraite en rappel : MP pense qu'une corde de 60 m « peut » suffire, sans garantie.",
+    "materiel": "Friends (0.4 et 0.5 utiles ; gros friends pour le relais de L8), câblés, tricams appréciés (MP) ; un retour C2C : double jeu de friends, gros jeu de câblés, tricams pas obligatoires. Notre rack convient, sans tricams (Aliens et offsets à la place). Taille des « gros » friends non précisée. Corde simple de 70 m suffisante pour la montée ; double 2 × 60 m plus sûre en cas de retraite. Quelques sangles longues.",
+    "horaires": "Approche 5-10 min ; montée env. 3 h (C2C, 01/06/2026) à 4 h (MP, 29/09/2025) ; descente env. 1 h.",
+    "notes": "",
+    "longueurs": [
+      {
+        "titre": "L'Initiation (découpage MP, longueurs courtes)",
+        "lignes": [
+          {
+            "n": "L1",
+            "cotation": "≈ 4c (5.6)",
+            "longueur": null,
+            "cheminement": "Franchir le surplomb de départ, aller vers le spit, puis à droite vers un dièdre aux mouvements peu évidents. Relais équipé."
+          },
+          {
+            "n": "L2",
+            "cotation": "≈ 4a (5.4)",
+            "longueur": null,
+            "cheminement": "À gauche ; ignorer le spit le plus à gauche, monter vers le 2e puis suivre la rampe-fissure à droite et des fissures horizontales. Relais équipé."
+          },
+          {
+            "n": "L3",
+            "cotation": "≈ 4a (5.4)",
+            "longueur": null,
+            "cheminement": "Terrain à trous, passage entre les buissons, vire avec un arbre, puis à gauche jusqu'au relais équipé."
+          },
+          {
+            "n": "L4",
+            "cotation": "≈ 4a (5.4)",
+            "longueur": null,
+            "cheminement": "Dalle entre les buissons ; passer un relais équipé, s'arrêter au suivant, peu au-dessus."
+          },
+          {
+            "n": "L5",
+            "cotation": "≈ 4a (5.4)",
+            "longueur": null,
+            "cheminement": "Tout droit jusqu'au premier mur raide. Relais équipé."
+          },
+          {
+            "n": "L6",
+            "cotation": "≈ 4a (5.4)",
+            "longueur": 30,
+            "cheminement": "Traversée à gauche jusqu'à une rampe-fissure qui part en diagonale à droite."
+          },
+          {
+            "n": "L7",
+            "cotation": "≈ 4a (5.4)",
+            "longueur": null,
+            "cheminement": "Rampe-fissure à droite, passer le mur, continuer jusque sous un petit surplomb. Relais à construire."
+          },
+          {
+            "n": "L8",
+            "cotation": "≈ 4a (5.4)",
+            "longueur": null,
+            "cheminement": "Surplomb avec une très bonne prise main gauche, passer un relais équipé, aller au mur suivant. Relais à construire (gros friends)."
+          },
+          {
+            "n": "L9",
+            "cotation": "≈ 4a (5.4)",
+            "longueur": null,
+            "cheminement": "Large rampe de droite, bonne fissure à gauche, jusqu'à une petite vire. Relais à construire."
+          },
+          {
+            "n": "L10",
+            "cotation": "≈ 4a (5.4)",
+            "longueur": null,
+            "cheminement": "Mur très troué et petit surplomb jusqu'en haut de la paroi. Relais équipé."
+          }
+        ]
+      }
+    ],
+    "strategie": [
+      "Cotation : MP affiche 5.5, mais son texte donne 5.6 au départ puis 5.4 ; C2C note 5a maximum.",
+      "Les relais équipés sont souvent décalés de la ligne : prévoir plusieurs relais sur coinceurs dans le haut (L7 à L9).",
+      "Longueurs courtes conseillées pour se voir et s'entendre ; repérer l'itinéraire entre les deux murs, peu clair selon un retour.",
+      "Accès : enregistrement obligatoire des grimpeurs à l'accueil du Mont du Lac-des-Cygnes (FQME, page du parc). Droits à payer : MP situe Le Dôme juste hors du parc, avec un droit journalier à la ZEC des Martres, 2 km au nord (C2C : boîte au parking). À confirmer à l'accueil."
+    ],
+    "retex": [
+      "01/06/2026 (C2C) : « idéale pour débuter en trad » ; la moitié environ des relais équipés utilisés ; env. 3 h de montée ; quelques passages mouillés après une journée de pluie, sans gêne ; bonne descente par la gauche et le couloir.",
+      "29/09/2025 (MP) : premier mur atteint en 2 longueurs de 70 m, sommet en 2 de plus, tirage à gérer ensuite ; env. 4 h de montée et 1 h de retour ; attention aux chevilles à la descente.",
+      "09/08/2022 (MP) : variante directe dans le mur raide, aux traces noires verticales, en 5.8 (≈ 5b), bonnes prises."
+    ],
+    "images": [],
+    "sources": [
+      "Mountain Project, voie 117327523 (https://www.mountainproject.com/route/117327523/linitiation), consultée le 23/12/2026",
+      "Mountain Project, secteurs Parc National des Grands-Jardins (https://www.mountainproject.com/area/106142028/parc-national-des-grands-jardins) et Le Dôme (https://www.mountainproject.com/area/106142037/le-dome), consultés le 23/12/2026",
+      "Commentaires Mountain Project (jusqu'au 24/08/2026)",
+      "Camptocamp, itinéraire 1911718, sortie 1911727 et parking 235880, consultés le 23/12/2026",
+      "FQME, parc national des Grands-Jardins (https://fqme.qc.ca/site_escalade/parc-national-des-grands-jardins/), consulté le 23/12/2026",
+      "Première ascension : François-Xavier-Garneau, 1970 (MP)"
+    ]
+  },
+  {
+    "id": "dome-granuleuse",
+    "nom": "Le Dôme – Granuleuse",
+    "sous_titre": "« La Granuleuse » sur C2C ; à ne pas confondre avec la voie La Granuleuse des Palissades de Charlevoix",
+    "massif": "Québec (Canada)",
+    "secteur": "Parc national des Grands-Jardins (Charlevoix) – Le Dôme",
+    "coordonnees": {
+      "lat": 47.6854,
+      "lon": -70.64055,
+      "repere": "Point GPS du secteur Le Dôme, repris sur la page de la voie Mountain Project (pied de voie à vérifier)"
+    },
+    "parkings": [
+      {
+        "nom": "Parking du Dôme",
+        "lat": 47.68174,
+        "lon": -70.64183,
+        "altitude": 500
+      }
+    ],
+    "camptocamp": [
+      {
+        "titre": "Le Dôme : La Granuleuse",
+        "url": "https://www.camptocamp.org/routes/294671"
+      }
+    ],
+    "objectif": "Grande classique facile du Dôme, en dalle sur rocher à trous : 4 longueurs, 5.6 maximum, relais équipés et descente en rappel dans la voie.",
+    "cotation_globale": "AD+",
+    "cotation_libre_max": "≈ 4c (5.6 US)",
+    "cotation_obligatoire": "5a",
+    "engagement": "Grade II (échelle US : durée/engagement) ; II sur C2C. Quelques pas en dalle un peu exposés au-dessus des relais (un retour) et risque pour les chevilles au mur de L3 (MP)",
+    "hauteur": "env. 182 m (600 ft) ; 150 m selon C2C",
+    "nb_longueurs": "4 (+ 1 facultative, un peu sale)",
+    "orientation": "S",
+    "duree": "1 jour",
+    "ambiance": "Granite en dalle, criblé de trous et de petites prises en relief, fissures souvent trouées. Un court mur plus raide dans L3 (le crux).",
+    "equipement": "trad",
+    "cote_equipement": "P3",
+    "statut": "a_etudier",
+    "statut_suggere": "faisable",
+    "raison_suggestion": "5.6 maximum, relais sur chaînes et bonnes possibilités de protection ; rester attentif aux pas de dalle un peu exposés et à l'itinéraire de L3.",
+    "projet": "Canada",
+    "approche": "Env. 20 min (C2C). Du parking du Dôme, prendre le sentier du chalet du Dôme, branche de droite ; derrière le second chalet, une sente part à gauche. La voie est à l'extrémité gauche de la paroi, à gauche de L'Onglée, après une petite descente, en bordure d'arbres. Départ par une toute petite dalle menant à une grande vire végétalisée (un retour MP).",
+    "descente": "En rappel dans la ligne, relais équipés. Corde double 2 × 60 m obligatoire (« un must » selon MP) : la simple de 70 m ne suffit pas pour des longueurs de 40 m. Attention aux autres cordées ; laisser les anneaux de rappel libres et s'attacher aux maillons des chaînes.",
+    "materiel": "Câblés, tricams et friends jusqu'au #1 (C2C) ; quelques spits et relais équipés. Notre rack convient, sans tricams (Aliens et offsets à la place). Prendre la corde double 2 × 60 m.",
+    "horaires": "Approche env. 20 min ; horaire de la voie non donné.",
+    "notes": "",
+    "longueurs": [
+      {
+        "titre": "Granuleuse (longueurs en mètres : C2C)",
+        "lignes": [
+          {
+            "n": "L1",
+            "cotation": "≈ 4b (5.5) ; 5.6 sur C2C",
+            "longueur": 35,
+            "cheminement": "Dalle raide et polie à petites fissures (plus facile près de la végétation à gauche), passer la ligne d'arbres, relais sur la vire boisée suivante."
+          },
+          {
+            "n": "L2",
+            "cotation": "≈ 4b (5.5) ; 5.6 sur C2C",
+            "longueur": 35,
+            "cheminement": "Suivre une dépression en diagonale à gauche, puis monter au plus facile ; traverser à droite à l'approche du relais."
+          },
+          {
+            "n": "L3",
+            "cotation": "≈ 4c (5.6)",
+            "longueur": 40,
+            "cheminement": "Contourner la zone blanche et lisse par la droite, aller à une vire inclinée sous un petit mur, fissure de gauche (crux, un point), relais à droite."
+          },
+          {
+            "n": "L4",
+            "cotation": "≈ 4b (5.5) ; 5.6 sur C2C",
+            "longueur": 40,
+            "cheminement": "Dièdre au-dessus du relais puis dalle avec quelques bombés. Variante : traversée à droite peu protégée vers une bande noire très texturée, un spit."
+          },
+          {
+            "n": "L5",
+            "cotation": "≈ 4a (5.4)",
+            "longueur": 40,
+            "cheminement": "Facultative et un peu sale, relais sur arbre (C2C)."
+          }
+        ]
+      }
+    ],
+    "strategie": [
+      "L3 : longue, relais visible seulement à la fin. Rester dans l'axe du relais du bas ; l'arbre plein de sangles à gauche signale une erreur fréquente (retour MP).",
+      "Mur de L3 : chute sur la vire possible (chevilles) ; prévoir un câblé moyen derrière une petite écaille avant le mur (retour MP).",
+      "Accès : enregistrement obligatoire des grimpeurs à l'accueil du Mont du Lac-des-Cygnes (FQME, page du parc). Droits à payer : MP situe Le Dôme juste hors du parc, avec un droit journalier à la ZEC des Martres, 2 km au nord (C2C : boîte au parking). À confirmer à l'accueil."
+    ],
+    "retex": [
+      "05/08/2025 (MP) : un scellement remplace le point de L3 qui avait été coupé ; un câblé moyen protège le passage qui précède.",
+      "13/07/2024 (MP) : point de L3 absent ce jour-là, itinéraire difficile à trouver.",
+      "16/05/2023 (MP) : facile de se croire perdu dans L3, très longue.",
+      "01/09/2012 (C2C) : très jolie classique facile, mais certains pas de dalle un peu exposés pour un leader juste au niveau."
+    ],
+    "images": [
+      {
+        "fichier": "images/dome-granuleuse-topo.jpg",
+        "legende": "Le Dôme : Granuleuse est le tracé n° 2 (rouge) ; photo Rémi Maupetit, Camptocamp (image 294493, licence collaborative)"
+      }
+    ],
+    "sources": [
+      "Mountain Project, voie 108402738 (https://www.mountainproject.com/route/108402738/granuleuse), consultée le 23/12/2026",
+      "Mountain Project, secteurs Parc National des Grands-Jardins (https://www.mountainproject.com/area/106142028/parc-national-des-grands-jardins) et Le Dôme (https://www.mountainproject.com/area/106142037/le-dome), consultés le 23/12/2026",
+      "Commentaires Mountain Project (jusqu'au 05/08/2025)",
+      "Camptocamp, itinéraire 294671, sortie 372350 et parking 235880, consultés le 23/12/2026",
+      "FQME, parc national des Grands-Jardins (https://fqme.qc.ca/site_escalade/parc-national-des-grands-jardins/), consulté le 23/12/2026",
+      "Première ascension : Martin Goudreau, 15/05/1977 (MP, C2C)"
+    ]
+  },
+  {
+    "id": "dome-voie-de-rappel",
+    "nom": "Le Dôme – Voie de Rappel",
+    "sous_titre": "Trois grandes longueurs de fissures et de dalle à trous",
+    "massif": "Québec (Canada)",
+    "secteur": "Parc national des Grands-Jardins (Charlevoix) – Le Dôme",
+    "coordonnees": {
+      "lat": 47.6854,
+      "lon": -70.64055,
+      "repere": "Point GPS du secteur Le Dôme, repris sur la page de la voie Mountain Project (pied de voie à vérifier)"
+    },
+    "parkings": [
+      {
+        "nom": "Parking du Dôme",
+        "lat": 47.68174,
+        "lon": -70.64183,
+        "altitude": 500
+      }
+    ],
+    "camptocamp": [
+      {
+        "titre": "Le Dôme : Voie de rappel",
+        "url": "https://www.camptocamp.org/routes/1910874"
+      }
+    ],
+    "objectif": "Belle voie en trois longueurs de 45 à 55 m, 5.7 maximum : longue fissure à doigts et à mains, dalles à trous et fissure en diagonale. Relais équipés, descente en rappel.",
+    "cotation_globale": "",
+    "cotation_libre_max": "≈ 5a (5.7 US)",
+    "cotation_obligatoire": "",
+    "engagement": "Protection bonne dans L1 et L2 (cotées G sur MP), non précisée pour L3 ; longueurs de 45 à 55 m",
+    "hauteur": "env. 152 m (500 ft)",
+    "nb_longueurs": "3",
+    "orientation": "S",
+    "duree": "",
+    "ambiance": "Granite criblé de petits trous : longue fissure verticale à doigts et à mains, dalles à trous, petit toit à fissure large, puis fissure en diagonale à gauche.",
+    "equipement": "trad",
+    "cote_equipement": "",
+    "statut": "a_etudier",
+    "statut_suggere": "faisable",
+    "raison_suggestion": "5.7 bien protégeable avec relais équipés ; dans le niveau, mais plus soutenue que les deux autres voies du Dôme (5.7+ selon un retour, 5c sur C2C).",
+    "projet": "Canada",
+    "approche": "Du parking du Dôme, suivre le sentier principal jusqu'au chalet du Dôme, puis le sentier derrière. À la paroi, partir à droite. Juste avant un creux marqué du sentier, repérer une belle fissure verticale qui finit sur une vire boisée (MP). Temps : env. 20 min pour Granuleuse, même paroi (C2C).",
+    "descente": "3 rappels équipés, corde double 2 × 60 m obligatoire (jusqu'à 55 m ; la simple de 70 m ne suffit pas). R1, 35 m : jusqu'au bouquet d'arbres en dessous, à passer à droite ou à gauche ; le relais est env. 10 m plus bas. R2 et R3 : dans la voie (MP).",
+    "materiel": "Câblés, friends de 1 à 2 pouces plus un de 4 pouces, beaucoup de tricams (MP). Le friend de 4 pouces sert au petit toit de L2 : MP juge celui de 3 pouces acceptable, et un retour C2C y a mis un #3. Notre rack convient (double jusqu'au #3), sans tricams ni gros friend. Prendre la corde double 2 × 60 m et des sangles longues (tirage dans L3).",
+    "horaires": "",
+    "notes": "",
+    "longueurs": [
+      {
+        "titre": "Voie de Rappel",
+        "lignes": [
+          {
+            "n": "L1",
+            "cotation": "≈ 4c (5.6)",
+            "longueur": 45,
+            "cheminement": "Départ facile, puis belle fissure verticale à doigts et à mains jusqu'à une trouée dans les arbres. Relais 2 points sur la vire boisée."
+          },
+          {
+            "n": "L2",
+            "cotation": "≈ 5a (5.7)",
+            "longueur": 55,
+            "cheminement": "Petit toit à fissure large (gros friend), deux murs à trous séparés par une vire, vieux spit rouillé, puis fissure en diagonale à gauche. Relais équipé sur une vire propre."
+          },
+          {
+            "n": "L3",
+            "cotation": "≈ 4c (5.6)",
+            "longueur": 50,
+            "cheminement": "Suivre la fissure à gauche jusqu'au toit, le passer à gauche, revenir en ligne montante à droite vers l'extrémité droite des arbres. Relais équipé sur la vire."
+          }
+        ]
+      }
+    ],
+    "strategie": [
+      "Garder un #3 pour le petit toit au départ de L2.",
+      "L2 et L3 font 50 à 55 m, avec du tirage dans L3 : rallonger les points et convenir de signaux de corde.",
+      "Cotation : 5.7 sur MP, 5.7+ pour L2 selon un retour C2C, 5c maximum sur la fiche C2C.",
+      "Accès : enregistrement obligatoire des grimpeurs à l'accueil du Mont du Lac-des-Cygnes (FQME, page du parc). Droits à payer : MP situe Le Dôme juste hors du parc, avec un droit journalier à la ZEC des Martres, 2 km au nord (C2C : boîte au parking). À confirmer à l'accueil."
+    ],
+    "retex": [
+      "30/05/2026 (C2C) : très belle voie ; L1 50 m, L2 55 m (5.7+), L3 55 m avec tirage à gérer ; #3 placé sous le toit de L2 ; haut de L2 « plus impressionnant que vraiment difficile » ; double jeu jusqu'au #3 et bon jeu de câblés utilisés."
+    ],
+    "images": [],
+    "sources": [
+      "Mountain Project, voie 110962200 (https://www.mountainproject.com/route/110962200/voie-de-rappel), consultée le 23/12/2026 (aucun commentaire)",
+      "Mountain Project, secteurs Parc National des Grands-Jardins (https://www.mountainproject.com/area/106142028/parc-national-des-grands-jardins) et Le Dôme (https://www.mountainproject.com/area/106142037/le-dome), consultés le 23/12/2026",
+      "Camptocamp, itinéraires 1910874 et 294671, sortie 1910875 et parking 235880, consultés le 23/12/2026",
+      "FQME, parc national des Grands-Jardins (https://fqme.qc.ca/site_escalade/parc-national-des-grands-jardins/), consulté le 23/12/2026",
+      "Première ascension : Regis Richard, Jacques LaMontange et F.X. Garneau, 1975 (noms tels qu'écrits sur MP)"
+    ]
+  },
+  {
+    "id": "mont-de-l-ours-la-directe",
+    "nom": "Mont de l'Ours – La Directe",
+    "sous_titre": "« Directe de l'Ours » sur C2C ; plusieurs variantes de fissures",
+    "massif": "Québec (Canada)",
+    "secteur": "Parc national des Grands-Jardins (Charlevoix) – Mont de l'Ours",
+    "coordonnees": {
+      "lat": 47.67224,
+      "lon": -70.62599,
+      "repere": "Point GPS du secteur Mont de l'Ours, repris sur la page de la voie Mountain Project ; C2C place la voie env. 400 m plus au sud (47.66883, -70.62444) : pied de voie à vérifier"
+    },
+    "parkings": [
+      {
+        "nom": "Chalet d'accueil du Mont du Lac des Cygnes",
+        "lat": 47.66507,
+        "lon": -70.62615,
+        "altitude": 650
+      }
+    ],
+    "camptocamp": [
+      {
+        "titre": "Mont de l'Ours : Directe de l'Ours",
+        "url": "https://www.camptocamp.org/routes/234989"
+      }
+    ],
+    "objectif": "Trois longueurs de fissures au centre du grand bouclier de dalles claires. Plusieurs variantes dans L1 et L2 : viser les plus faciles (5.6 à 5.7), les autres montent à 5.8 et 5.8+.",
+    "cotation_globale": "D+",
+    "cotation_libre_max": "≈ 5a (5.7 US ; 5.8 à 5.8+ selon les variantes)",
+    "cotation_obligatoire": "5b (ligne décrite sur C2C ; moins par les variantes faciles)",
+    "engagement": "II sur C2C ; protection excellente, sur petits câblés et micro-friends (C2C) ; section exposée si l'on attaque L2 tout droit",
+    "hauteur": "env. 152 m (500 ft)",
+    "nb_longueurs": "3",
+    "orientation": "SO (O selon MP)",
+    "duree": "1 jour",
+    "ambiance": "Granite superbe et très propre, qui sèche en quelques minutes selon C2C. Fissures fines ou à poings, dièdres et dalles. Un retour signale la paroi la plus exposée au vent du parc.",
+    "equipement": "trad",
+    "cote_equipement": "P3",
+    "statut": "a_etudier",
+    "statut_suggere": "faisable",
+    "raison_suggestion": "Faisable en 5.6-5.7 par les variantes de droite, bien protégeables, relais sur broches ; la ligne décrite sur C2C passe en 5.8 (L2), au-dessus de notre marge en trad.",
+    "projet": "Canada",
+    "approche": "Env. 20 min (C2C). De l'accueil du Mont du Lac-des-Cygnes, prendre le sentier du Pioui, à plat à gauche ; après 10 min, sentier « grimpeurs » fléché à droite. Attaquer là où le sentier rejoint la paroi : dièdre bien marqué à 10 m du sol.",
+    "descente": "En rappel dans la voie, relais sur broches. Deux cordes obligatoires (double 2 × 60 m) : pas de relais intermédiaire, rappels de 50 m environ ; la simple de 70 m ne suffit pas. Au dernier rappel, la corde se coince facilement dans les fissures, écailles et trous (MP) ; un retour signale aussi la rampe de droite et le vent.",
+    "materiel": "Rack standard (MP) ; petits câblés et micro-friends utiles, surtout dans L2 (C2C). Notre rack convient : câblés, offsets et Aliens. Taille de friend non précisée pour la fissure à poings de L2. Prendre la corde double 2 × 60 m.",
+    "horaires": "Approche env. 20 min. Une cordée C2C annonce 1 h pour la voie (15/08/2010).",
+    "notes": "",
+    "longueurs": [
+      {
+        "titre": "La Directe (variantes MP, de gauche à droite)",
+        "lignes": [
+          {
+            "n": "L1 a",
+            "cotation": "≈ 4c (5.6)",
+            "longueur": 35,
+            "cheminement": "Par l'éperon."
+          },
+          {
+            "n": "L1 b",
+            "cotation": "≈ 5a (5.7)",
+            "longueur": 35,
+            "cheminement": "Fissures à droite de l'éperon ; en 5.7+ si l'on continue dans le beau dièdre."
+          },
+          {
+            "n": "L2 a",
+            "cotation": "≈ 5b+ (5.8+)",
+            "longueur": 40,
+            "cheminement": "Fissure de gauche, fine et soutenue."
+          },
+          {
+            "n": "L2 b",
+            "cotation": "≈ 5b (5.8)",
+            "longueur": 40,
+            "cheminement": "Fissure centrale, 2 scellements."
+          },
+          {
+            "n": "L2 c",
+            "cotation": "≈ 5a (5.7)",
+            "longueur": 45,
+            "cheminement": "Fissure à poings."
+          },
+          {
+            "n": "L2 d",
+            "cotation": "≈ 4c (5.6)",
+            "longueur": 60,
+            "cheminement": "Fissure en diagonale à droite ; relais possible sur pitons."
+          },
+          {
+            "n": "L3",
+            "cotation": "≈ 4b (5.5, C2C)",
+            "longueur": 40,
+            "cheminement": "Tout droit dans la fissure évidente."
+          }
+        ]
+      }
+    ],
+    "strategie": [
+      "Rester dans le niveau : L1 par l'éperon (5.6), puis L2 par la fissure à poings (5.7) ou la diagonale de droite (5.6).",
+      "Variantes de droite de L2 : un retour conseille un relais sur coinceurs quelques mètres après le premier relais, pour éviter une traversée précaire.",
+      "Rappels : éviter les jours de vent, tirer la corde avec soin et laisser de la place aux autres cordées (ligne de rappel principale de la paroi).",
+      "Accès : enregistrement obligatoire des grimpeurs à l'accueil du Mont du Lac-des-Cygnes (FQME) et droits d'accès du parc à payer (MP, C2C)."
+    ],
+    "retex": [
+      "31/08/2026 (MP) : très beau ; relais supplémentaire conseillé pour les variantes de droite de L2.",
+      "12/07/2026 (MP) : deux cordes nécessaires, souvent du vent, corde facilement coincée dans la rampe de droite ; variantes de gauche de L2 superbes.",
+      "30/05/2026 (C2C) : se protège bien, câblés utiles ; quelques passages mouillés après une semaine de pluie, sans trop gêner.",
+      "12/05/2017 (C2C) : quelques bancs de neige et approche humide ; mouvements de L2 ressentis en 5.9 (≈ 5c)."
+    ],
+    "images": [
+      {
+        "fichier": "images/mont-de-l-ours-la-directe-topo.jpg",
+        "legende": "Tracé de La Directe (rouge), entre la Voie de Gauche (vert) et la Voie de Droite (bleu) ; photo Rémi Maupetit, Camptocamp (image 234993, licence collaborative)"
+      }
+    ],
+    "sources": [
+      "Mountain Project, voie 109053516 (https://www.mountainproject.com/route/109053516/la-directe), consultée le 23/12/2026",
+      "Mountain Project, secteur Mont de l'Ours (https://www.mountainproject.com/area/108335047/mont-de-lours), consulté le 23/12/2026",
+      "Commentaires Mountain Project (jusqu'au 31/08/2026)",
+      "Camptocamp, itinéraire 234989, sorties 1910863, 884986 et 234995, parking 234990, consultés le 23/12/2026",
+      "FQME, parc national des Grands-Jardins (https://fqme.qc.ca/site_escalade/parc-national-des-grands-jardins/), consulté le 23/12/2026",
+      "Première ascension inconnue (MP)"
+    ]
+  },
+  {
+    "id": "palissades-de-charlevoix-sport-400",
+    "nom": "Palissades de Charlevoix – Sport 400",
+    "sous_titre": "Longue voie équipée sur Les Grandes Dalles, près de Saint-Siméon",
+    "massif": "Québec (Canada)",
+    "secteur": "Charlevoix – Palissades de Charlevoix (Les Grandes Dalles)",
+    "coordonnees": {
+      "lat": 47.89869,
+      "lon": -69.96097,
+      "repere": "Point GPS du secteur Les Grandes Dalles, repris sur la page de la voie Mountain Project (à vérifier)"
+    },
+    "parkings": [
+      {
+        "nom": "Accueil des Palissades (inscription obligatoire)",
+        "lat": 47.8952,
+        "lon": -69.99054,
+        "altitude": null
+      },
+      {
+        "nom": "Chalet des grimpeurs (stationnement à confirmer à l'accueil)",
+        "lat": 47.89402,
+        "lon": -69.96671,
+        "altitude": null
+      }
+    ],
+    "camptocamp": [],
+    "objectif": "Longue voie entièrement équipée sur une grande dalle puis un mur : env. 373 m en 7 longueurs. Présentée sur MP comme la voie sportive la plus longue du Québec. Première ascension : Patrick Brouillard et Charles Lacroix, 2018 (MP).",
+    "cotation_globale": "",
+    "cotation_libre_max": "≈ 5a (5.7 US dans L6 et L7 ; 5.6 affiché sur MP)",
+    "cotation_obligatoire": "",
+    "engagement": "Grade III (échelle US : durée/engagement) ; entièrement équipée, relais compris ; longue descente (7 rappels ou sentier)",
+    "hauteur": "env. 373 m (1230 ft)",
+    "nb_longueurs": "7",
+    "orientation": "",
+    "duree": "1 jour",
+    "ambiance": "Granite. Grande dalle facile, puis terrain plus raide ; traversée dans les arbres en L5, pas délicats et exposés le long d'un bombement en L6, petit toit en L7. Quelques blocs instables au relais de L4 ; L7 parfois mouillée à mi-hauteur, près du toit (MP).",
+    "equipement": "equipee",
+    "cote_equipement": "",
+    "statut": "a_etudier",
+    "statut_suggere": "faisable",
+    "raison_suggestion": "Entièrement équipée et dans votre niveau (5.6, quelques pas en 5.7) ; c'est la longueur de la journée et la descente qu'il faut prévoir.",
+    "projet": "Canada",
+    "approche": "S'inscrire à l'accueil avant de grimper. Le sentier arrive sur la dalle : laisser un repère visible à l'arbre pour retrouver le sentier au retour. De là, descendre au pied de la dalle pour faire toute la L1 (66 m), ou traverser la dalle jusqu'à la ligne de spits, qui croise une ligne de buissons, et faire relais sur une plaquette au milieu de L1 (MP). Départ et durée du sentier non décrits sur MP, à demander à l'accueil.",
+    "descente": "7 rappels avec 2 cordes de 60 m (6 avec 2 × 70 m), nœuds en bout de corde. Du sommet, aller à droite jusqu'aux anneaux, sur une vire plus basse. R1 : env. 35 m, un peu à gauche (flèche rouge après 10-15 m), relais sur un pan vertical orienté O. R2 : jusqu'au 5e relais de la voie, puis tout droit dans la ligne de rappel, pas dans la voie. À pied : 1 h 30 à 2 h ; du sommet, marcher vers le S jusqu'à l'entrée du sentier, qui part vers l'E (rubans, peinture rouge).",
+    "materiel": "16 dégaines dont 2 longues, de quoi équiper 2 relais, 2 cordes d'au moins 60 m (MP). Notre rack convient : 33 dégaines et corde double 2 × 60 m. La corde simple de 70 m seule ne suffit pas pour les rappels : MP demande deux cordes même en s'arrêtant à chaque relais. Frontale chacun, veste, eau, en-cas ; casque.",
+    "horaires": "Au moins 6 h aller-retour depuis le stationnement (MP). Un retour de 2026 donne 4 h de montée et 3 h de rappels.",
+    "notes": "",
+    "longueurs": [
+      {
+        "titre": "Sport 400",
+        "lignes": [
+          {
+            "n": "L1",
+            "cotation": "≈ 3c (5.3)",
+            "longueur": 66,
+            "cheminement": "Dalle depuis la base. Avec une corde de 60 m, MP prévoit de grimper en simultané ; sinon partir de la plaquette au milieu de la longueur."
+          },
+          {
+            "n": "L2",
+            "cotation": "≈ 4a (5.4)",
+            "longueur": null,
+            "cheminement": "Le terrain se redresse."
+          },
+          {
+            "n": "L3",
+            "cotation": "≈ 4c (5.6)",
+            "longueur": null,
+            "cheminement": "Genévriers à contourner par la droite ou à traverser. Après le dernier spit, continuer quelques mètres à gauche : relais sur une vire horizontale, visible au dernier moment."
+          },
+          {
+            "n": "L4",
+            "cotation": "≈ 4c (5.6)",
+            "longueur": null,
+            "cheminement": "Prendre le premier spit à gauche du relais, pas celui du dessus, qui ne mène nulle part. Blocs instables au relais du haut."
+          },
+          {
+            "n": "L5",
+            "cotation": "≈ 4a (5.4)",
+            "longueur": null,
+            "cheminement": "Traversée facile à gauche à travers les arbres."
+          },
+          {
+            "n": "L6",
+            "cotation": "≈ 5a (5.7)",
+            "longueur": null,
+            "cheminement": "Pas délicats et exposés le long d'un bombement, puis toujours vers la gauche jusqu'à une grande vire confortable."
+          },
+          {
+            "n": "L7",
+            "cotation": "≈ 5a (5.7)",
+            "longueur": null,
+            "cheminement": "Au petit toit, prendre à droite le dièdre cassé (5.7) ; la ligne de gauche est en 5.9 (≈ 5c). Passage parfois mouillé."
+          }
+        ]
+      }
+    ],
+    "strategie": [
+      "Accès : passer d'abord s'inscrire à l'accueil, obligatoire (MP). Site affilié FQME : être membre ou prendre une adhésion journalière (10 $ ou 15 $, deux pages FQME se contredisent), plus un droit d'accès payé à l'accueil. Tarifs à vérifier avant de partir.",
+      "La voie est affichée 5.6, mais le détail MP donne 5.7 (≈ 5a) dans L6 et L7, et la page du secteur l'annonce en 5.7.",
+      "L1 fait 66 m : avec nos brins de 60 m, faire relais à la plaquette du milieu évite de grimper en simultané.",
+      "Descente : les trois retours préfèrent le sentier aux rappels (corde coincée, premier relais difficile à trouver). Partir tôt."
+    ],
+    "retex": [
+      "19/07/2026 (MP) : très bien équipée et très facile, mais longue : 4 h de montée, 3 h de rappels ; premier relais de rappel difficile à trouver en partant trop à droite ; le sentier est conseillé.",
+      "26/10/2022 (MP) : rappels « pas aussi mauvais qu'on le dit », mais descente à pied conseillée, env. 1 h 30, en suivant rubans roses et orange et peinture rouge.",
+      "15/08/2022 (MP) : sentier pas très beau, mais préférable aux cordes coincées ; prévoir 1 h 30 à 2 h."
+    ],
+    "images": [],
+    "sources": [
+      "Mountain Project, voie 115191156 (https://www.mountainproject.com/route/115191156/sport-400), consultée le 23/12/2026",
+      "Mountain Project, secteur Palissades de Charlevoix (https://www.mountainproject.com/area/114953991/palissades-de-charlevoix), consulté le 23/12/2026",
+      "Mountain Project, secteur Les Grandes Dalles (https://www.mountainproject.com/area/117099458/les-grandes-dalles), consulté le 23/12/2026",
+      "Commentaires Mountain Project (jusqu'au 19/07/2026)",
+      "FQME, page Palissades de Charlevoix (https://fqme.qc.ca/site_escalade_glace/palissades-de-charlevoix/), consultée le 23/12/2026 : accès, accueil, chalet des grimpeurs",
+      "FQME, tarifs des adhésions (https://fqme.qc.ca/2025/03/24/mise-a-jour-des-tarifs-de-nos-adhesions/), consultée le 23/12/2026",
+      "Camptocamp : aucune fiche trouvée (recherches « Sport 400 » et « palissades charlevoix » le 23/12/2026)",
+      "Première ascension : Patrick Brouillard et Charles Lacroix, 2018 (MP)"
+    ]
+  },
+  {
+    "id": "palissades-de-charlevoix-la-granuleuse",
+    "nom": "Palissades de Charlevoix – La Granuleuse",
+    "sous_titre": "Voie d'origine de la grande dalle « Autoroute », juste à droite de Sport 400",
+    "massif": "Québec (Canada)",
+    "secteur": "Charlevoix – Palissades de Charlevoix (Les Grandes Dalles)",
+    "coordonnees": {
+      "lat": 47.89869,
+      "lon": -69.96097,
+      "repere": "Point GPS du secteur Les Grandes Dalles, repris sur la page de la voie Mountain Project (à vérifier)"
+    },
+    "parkings": [
+      {
+        "nom": "Accueil des Palissades (inscription obligatoire)",
+        "lat": 47.8952,
+        "lon": -69.99054,
+        "altitude": null
+      },
+      {
+        "nom": "Chalet des grimpeurs (stationnement à confirmer à l'accueil)",
+        "lat": 47.89402,
+        "lon": -69.96671,
+        "altitude": null
+      }
+    ],
+    "camptocamp": [],
+    "objectif": "Voie historique en terrain d'aventure sur une très longue dalle propre : env. 364 m en 7 ou 8 longueurs, sans aucun scellement, en cherchant soi-même le passage le plus facile. Première ascension : Jean Sylvain et Jacques Demers, 1961 (MP).",
+    "cotation_globale": "",
+    "cotation_libre_max": "≈ 5a (5.7 PG13 US)",
+    "cotation_obligatoire": "",
+    "engagement": "Grade III (échelle US : durée/engagement) ; PG13 = protection espacée, chute potentiellement méchante ; un retour de 2025 estime que la voie mériterait plutôt R (protection très espacée, chute dangereuse)",
+    "hauteur": "env. 364 m (1200 ft)",
+    "nb_longueurs": "7 (ou 8 selon les relais choisis)",
+    "orientation": "",
+    "duree": "1 jour",
+    "ambiance": "Granite, longue dalle propre. Itinéraire peu marqué, relais à construire sur des vires à arbustes. Exposition et ambiance soulignées par les retours.",
+    "equipement": "trad",
+    "cote_equipement": "",
+    "statut": "a_etudier",
+    "statut_suggere": "engagee",
+    "raison_suggestion": "La cotation est dans votre niveau, mais la dalle est peu protégée (PG13, voire R selon un retour), sans aucun point en place, avec un itinéraire à trouver.",
+    "projet": "Canada",
+    "approche": "S'inscrire à l'accueil avant de grimper. Même accès que Sport 400 : le sentier arrive sur la dalle, d'où l'on descend au pied. Départ env. 10 m à droite de Sport 400 (MP). Départ et durée du sentier non décrits sur MP, à demander à l'accueil.",
+    "descente": "Non décrite sur la page de la voie. Un retour de 2022 : rappels dans la ligne d'arbres à gauche de Sport 400, ancienne descente habituelle, sangles sur les arbres tous les 30 m (état à vérifier) ; à ces distances, la corde simple de 70 m suffirait. Rappels de Sport 400 : deux cordes de 60 m obligatoires (7 rappels). À pied : sentier de Sport 400, 1 h 30 à 2 h, entrée au S du sommet, rubans et peinture rouge.",
+    "materiel": "Coinceurs, sans liste précise sur MP ; un retour de 2025 juge un seul jeu suffisant, même avec des longueurs de 70 m. Notre rack convient (taille maximale utile non précisée). Prévoir des sangles pour les relais sur arbustes. Corde double 2 × 60 m conseillée pour garder l'option des rappels de Sport 400. Casque, frontale.",
+    "horaires": "Non donnés sur MP ; pour Sport 400, juste à côté : au moins 6 h aller-retour.",
+    "notes": "",
+    "longueurs": [],
+    "strategie": [
+      "Accès : passer d'abord s'inscrire à l'accueil, obligatoire (MP). Site affilié FQME : être membre ou prendre une adhésion journalière (10 $ ou 15 $, deux pages FQME se contredisent), plus un droit d'accès payé à l'accueil. Tarifs à vérifier avant de partir.",
+      "Itinéraire : rester env. 10 m à gauche de la grande ligne d'arbres qui coupe la face, en cherchant le plus facile ; relais sur les vires à arbustes (MP). Une cordée partie trop à droite après L4 a fini dans la végétation.",
+      "Protection : MP la dit « généralement bonne, pour une dalle », mais les avis divergent (PG13 ou R). Aller voir la dalle depuis Sport 400 d'abord serait prudent.",
+      "Ne pas confondre avec La Granuleuse du Dôme (Grands-Jardins, C2C 294671), une autre voie."
+    ],
+    "retex": [
+      "29/09/2025 (MP) : 4 premières longueurs belles, engagées et aériennes ; bonne ligne perdue ensuite, trop à droite, dans la végétation ; un seul jeu de coinceurs suffit ; rien de bien difficile, mais « R » plutôt que « PG13 ».",
+      "08/08/2022 (MP) : faite en grimpant en simultané ; escalade facile, protection jugée bonne, relais très confortables sur les vires ; descente en rappel dans la ligne d'arbres à gauche de Sport 400."
+    ],
+    "images": [],
+    "sources": [
+      "Mountain Project, voie 122578357 (https://www.mountainproject.com/route/122578357/la-granuleuse), consultée le 23/12/2026",
+      "Mountain Project, voie 115191156 Sport 400 (approche et descente), consultée le 23/12/2026",
+      "Mountain Project, secteur Palissades de Charlevoix (https://www.mountainproject.com/area/114953991/palissades-de-charlevoix), consulté le 23/12/2026",
+      "Mountain Project, secteur Les Grandes Dalles (https://www.mountainproject.com/area/117099458/les-grandes-dalles), consulté le 23/12/2026",
+      "Commentaires Mountain Project (jusqu'au 29/09/2025)",
+      "FQME, page Palissades de Charlevoix (https://fqme.qc.ca/site_escalade_glace/palissades-de-charlevoix/), consultée le 23/12/2026 : accès, accueil, chalet des grimpeurs",
+      "FQME, tarifs des adhésions (https://fqme.qc.ca/2025/03/24/mise-a-jour-des-tarifs-de-nos-adhesions/), consultée le 23/12/2026",
+      "Camptocamp : aucune fiche de cette voie (recherche « granuleuse » le 23/12/2026 ; la fiche 294671 est au Dôme)",
+      "Première ascension : Jean Sylvain et Jacques Demers, 1961 (MP)"
+    ]
+  },
+  {
+    "id": "palissades-de-charlevoix-larete",
+    "nom": "Palissades de Charlevoix – L'Arête",
+    "sous_titre": "Arête équipée à 5 minutes de l'accueil",
+    "massif": "Québec (Canada)",
+    "secteur": "Charlevoix – Palissades de Charlevoix (L'Arête)",
+    "coordonnees": {
+      "lat": 47.89601,
+      "lon": -69.993,
+      "repere": "Point GPS du secteur L'Arête, repris sur la page de la voie Mountain Project (à vérifier)"
+    },
+    "parkings": [
+      {
+        "nom": "Accueil des Palissades (inscription obligatoire)",
+        "lat": 47.8952,
+        "lon": -69.99054,
+        "altitude": null
+      }
+    ],
+    "camptocamp": [],
+    "objectif": "Courte grande voie équipée qui suit une arête évidente : env. 100 m en 4 longueurs, conseillée sur MP pour s'initier aux manœuvres de grande voie. Première ascension : Dick Wilmoth et Brian Rothary, 1960 ; équipée au début des années 2000 (MP).",
+    "cotation_globale": "",
+    "cotation_libre_max": "≈ 5a+ (5.7+ US)",
+    "cotation_obligatoire": "",
+    "engagement": "Entièrement équipée, spits rapprochés selon un retour ; retour par la via ferrata ou en rappel, pas évident dans les deux cas",
+    "hauteur": "env. 100 m (330 ft)",
+    "nb_longueurs": "4 (L2 et L3 enchaînables avec une corde de 70 m)",
+    "orientation": "",
+    "duree": "",
+    "ambiance": "Granite, rocher et paysage qualifiés d'excellents sur MP. Escalade d'arête. Bruit de la route : on s'entend mal dans L1 (retour de 2024).",
+    "equipement": "equipee",
+    "cote_equipement": "",
+    "statut": "a_etudier",
+    "statut_suggere": "faisable",
+    "raison_suggestion": "Courte, bien équipée, dans votre niveau et à 5 minutes de l'accueil ; seule la descente demande de l'attention.",
+    "projet": "Canada",
+    "approche": "Env. 5 min à pied depuis l'accueil, où l'on peut obtenir la carte des sentiers et photographier le topo. Sentiers bien balisés. Au tournant vers la voie, gros tas de blocs et d'éboulis : le remonter prudemment jusqu'à la base de l'arête (MP).",
+    "descente": "À pied par la via ferrata : au bout de L4, suivre la corde noire à nœuds env. 50 m jusqu'au câble (Lynx), suivre le câble à gauche jusqu'au sommet, puis redescendre par le sentier de L'Aigle. Un bloc un peu surplombant à franchir avant le câble (retour de 2022). En rappel : l'arête décale par rapport aux relais et le dernier rappel se fait sur un arbre (état à vérifier). Longueur des rappels non décrite : 70 m simple probablement suffisante, sans certitude ; la double 2 × 60 m est le choix sûr.",
+    "materiel": "10 à 12 dégaines ; relais équipés avec anneaux de rappel (MP). Notre rack convient : 33 dégaines. Corde simple de 70 m pour la montée ; double 2 × 60 m si on prévoit les rappels. Par la via ferrata, MP demande une longe dynamique ; de vraies longes de via ferrata avec absorbeur seraient plus sûres. Manque : longes de via ferrata (absentes de notre inventaire), seulement pour cette descente. Casque.",
+    "horaires": "Approche env. 5 min (MP). Horaire de la voie non donné ; le retour par la via ferrata peut être long.",
+    "notes": "",
+    "longueurs": [
+      {
+        "titre": "L'Arête",
+        "lignes": [
+          {
+            "n": "L1",
+            "cotation": "≈ 4c (5.6)",
+            "longueur": null,
+            "cheminement": "Départ à la base de l'arête, puis suivre l'arête (seules les cotations sont détaillées sur MP)."
+          },
+          {
+            "n": "L2",
+            "cotation": "≈ 5a (5.7)",
+            "longueur": null,
+            "cheminement": "Suite de l'arête ; enchaînable avec L3 avec une corde de 70 m."
+          },
+          {
+            "n": "L3",
+            "cotation": "≈ 5a+ (5.7+)",
+            "longueur": null,
+            "cheminement": "Longueur la plus dure."
+          },
+          {
+            "n": "L4",
+            "cotation": "≈ 5a (5.7)",
+            "longueur": null,
+            "cheminement": "Jusqu'à la fin logique de l'arête ; corde noire à nœuds vers la via ferrata."
+          }
+        ]
+      }
+    ],
+    "strategie": [
+      "Accès : passer d'abord s'inscrire à l'accueil, obligatoire (MP). Site affilié FQME : être membre ou prendre une adhésion journalière (10 $ ou 15 $, deux pages FQME se contredisent), plus un droit d'accès payé à l'accueil. Tarifs à vérifier avant de partir.",
+      "Choisir la descente avant de partir et demander à l'accueil les conditions pour emprunter la via ferrata sans l'avoir louée, et l'état du dernier rappel.",
+      "Pour la via ferrata : garder les chaussons pour le bloc à franchir, ou emporter des chaussures d'approche (retour de 2022).",
+      "Convenir de signaux de corde pour L1, à cause du bruit de la route."
+    ],
+    "retex": [
+      "22/07/2024 (MP) : prise instable marquée d'une croix à la craie entre L2 et L4 ; on s'entend mal dans L1 à cause de la route ; spits rapprochés.",
+      "30/06/2022 (MP) : retour par la via ferrata long et délicat à rejoindre ; un bloc légèrement surplombant à grimper malgré la corde fixe ; longes à déplacer tous les quelques mètres, fatigant."
+    ],
+    "images": [],
+    "sources": [
+      "Mountain Project, voie 114954150 (https://www.mountainproject.com/route/114954150/larete), consultée le 23/12/2026",
+      "Mountain Project, secteur Palissades de Charlevoix (https://www.mountainproject.com/area/114953991/palissades-de-charlevoix), consulté le 23/12/2026",
+      "Mountain Project, secteur L'Arête (https://www.mountainproject.com/area/117099513/larete), consulté le 23/12/2026",
+      "Commentaires Mountain Project (jusqu'au 22/07/2024)",
+      "FQME, page Palissades de Charlevoix (https://fqme.qc.ca/site_escalade_glace/palissades-de-charlevoix/), consultée le 23/12/2026 : accès, accueil, chalet des grimpeurs",
+      "FQME, tarifs des adhésions (https://fqme.qc.ca/2025/03/24/mise-a-jour-des-tarifs-de-nos-adhesions/), consultée le 23/12/2026",
+      "Camptocamp : aucune fiche trouvée (recherches « arete palissades » et « palissades charlevoix » le 23/12/2026)",
+      "Première ascension : Dick Wilmoth et Brian Rothary, 1960 (MP)"
+    ]
+  },
+  {
+    "id": "shanahan-tite-etoile",
+    "nom": "Shanahan – Tite Étoile",
+    "sous_titre": "Voie en fissures et dièdres, relais équipés, Vallée du Bras-du-Nord",
+    "massif": "Québec (Canada)",
+    "secteur": "Portneuf – Vallée du Bras-du-Nord (Shanahan)",
+    "coordonnees": {
+      "lat": 47.07182,
+      "lon": -71.88741,
+      "repere": "Point GPS du secteur Shanahan, repris sur la page de la voie Mountain Project (à vérifier)"
+    },
+    "parkings": [],
+    "camptocamp": [],
+    "objectif": "Voie sur coinceurs avec tous les relais sur scellements : env. 179 m annoncés en 4 longueurs, dont une L2 qui est surtout de la marche. « Tunnel magique » et carnet à signer. Première ascension : Arian Manchego, 2003 (MP).",
+    "cotation_globale": "",
+    "cotation_libre_max": "≈ 5a (5.7 US)",
+    "cotation_obligatoire": "",
+    "engagement": "Relais sur scellements et quelques points en place aux endroits difficiles à protéger ; un retour signale une sortie très exposée (PG13/R) avec du rocher instable si on se trompe dans L1",
+    "hauteur": "env. 179 m (590 ft)",
+    "nb_longueurs": "4 (4 à 6 selon le découpage)",
+    "orientation": "S",
+    "duree": "",
+    "ambiance": "Dièdres, petite cheminée et fissures, coupés par une zone boisée. Rocher un peu sale par endroits ; la voie peut rester mouillée plusieurs jours après une bonne pluie (retours MP).",
+    "equipement": "trad",
+    "cote_equipement": "",
+    "statut": "a_etudier",
+    "statut_suggere": "faisable",
+    "raison_suggestion": "5.7 qui se protège avec votre rack, relais équipés et bonnes vires ; bien repérer le passage de L1 avant de partir.",
+    "projet": "Canada",
+    "approche": "Falaise proche du centre d'accueil Shanahan. Un sentier peu marqué mène au pied ; la voie démarre directement au bout du sentier, dans le dièdre évident (MP). Stationnement, départ du sentier et durée non décrits sur MP, à demander à l'accueil Shanahan.",
+    "descente": "En rappel dans la voie, sur les relais à scellements : deux cordes nécessaires (MP), donc notre double 2 × 60 m. Un retour de 2026 : L3 et L4 descendues avec une simple de 70 m, mais tout juste jusqu'au sol pour L4, et deux cordes indispensables pour L1 et L2. La simple de 70 m seule ne suffit pas. Nœuds en bout de corde.",
+    "materiel": "Friends BD 0.2 à 3, quelques câblés, sangles longues, deux cordes (MP). Notre rack convient : friends du 0.4 au 3, Aliens pour les petites tailles, nuts, 12 dégaines alpines, corde double 2 × 60 m. Un retour a apprécié ses tricams dans les fissures sales et mouillées ; nous n'en avons pas, non indispensable. Casque.",
+    "horaires": "Non donnés sur MP.",
+    "notes": "",
+    "longueurs": [
+      {
+        "titre": "Tite Étoile (cotation par longueur non donnée)",
+        "lignes": [
+          {
+            "n": "L1",
+            "cotation": "",
+            "longueur": 50,
+            "cheminement": "Dièdre, petite cheminée, puis sortie en zone boisée. Beaucoup de zigzags et de tirage : relais intermédiaire possible sur coinceurs. Voir Stratégie pour l'itinéraire."
+          },
+          {
+            "n": "L2",
+            "cotation": "marche",
+            "longueur": 50,
+            "cheminement": "Plus de la marche que de l'escalade : suivre trois cordes fixes jusqu'au pied de la falaise suivante."
+          },
+          {
+            "n": "L3",
+            "cotation": "",
+            "longueur": null,
+            "cheminement": "Jolie fissure juste à droite des scellements. Après env. 15 m, la cheminée de droite est une variante en 5.9+ (≈ 5c+)."
+          },
+          {
+            "n": "L4",
+            "cotation": "",
+            "longueur": null,
+            "cheminement": "Deux scellements, puis à droite vers le dièdre à large fissure, pas la rampe de gauche. À la sortie, 2 scellements à gauche près d'un cèdre : relais facultatif ou 15 m de plus."
+          }
+        ]
+      }
+    ],
+    "strategie": [
+      "Accès : terrain privé, les propriétaires tolèrent les grimpeurs ; rester discret et respectueux (MP). La page de la vallée signale des frais de ZEC Batiscan pour la plupart des sites : demander à l'accueil si Shanahan est concerné.",
+      "L1, selon un retour de 2026 : prendre le dièdre penché à gauche, à gauche du grand arbre ; à la fissure avec un petit friend coincé, ne pas monter tout droit (PG13/R, rocher instable) mais traverser 3 à 5 m à droite vers une très belle fissure.",
+      "L4 : MP dit à droite vers le dièdre ; un retour de 2023 dit à gauche après l'arbre, pas dans la cheminée de droite. À vérifier sur place.",
+      "Attendre plusieurs jours secs après une bonne pluie."
+    ],
+    "retex": [
+      "26/07/2026 (MP) : plusieurs dièdres au départ, itinéraire de L1 pas évident ; deux cordes nécessaires pour les rappels de L1 et L2 ; simple de 70 m très juste pour L4.",
+      "27/07/2023 (MP) : belle voie facile, grandes vires pour assurer ; passer sous l'arbre dans L1 pour rejoindre le relais ; L2 en marchant ; voie un peu sale par endroits.",
+      "03/08/2020 (MP) : peut rester mouillée plusieurs jours après la pluie, mais grimpable, seules quelques sections étant mouillées."
+    ],
+    "images": [],
+    "sources": [
+      "Mountain Project, voie 117773946 (https://www.mountainproject.com/route/117773946/tite-etoile), consultée le 23/12/2026",
+      "Mountain Project, secteur Shanahan (https://www.mountainproject.com/area/117773766/shanahan), consulté le 23/12/2026",
+      "Mountain Project, secteur Vallée du Bras-du-Nord (https://www.mountainproject.com/area/120619194/vallee-du-bras-du-nord), consulté le 23/12/2026",
+      "Commentaires Mountain Project (jusqu'au 26/07/2026)",
+      "Camptocamp : aucune fiche trouvée (recherches « tite etoile » et « shanahan » le 23/12/2026)",
+      "Première ascension : Arian Manchego, 2003 (MP)"
+    ]
+  },
+  {
+    "id": "gros-bonnet-la-legende-personnelle",
+    "nom": "Gros Bonnet – La Légende Personnelle",
+    "sous_titre": "Système de fissures à mains sur gneiss, dans la vallée du Bras-du-Nord",
+    "massif": "Québec (Canada)",
+    "secteur": "Portneuf – Vallée du Bras-du-Nord – Gros Bonnet (section de gauche)",
+    "coordonnees": {
+      "lat": 47.12673,
+      "lon": -71.88285,
+      "repere": "Point GPS de la voie sur Mountain Project, identique à celui du secteur « Gauche » (à vérifier)"
+    },
+    "parkings": [],
+    "camptocamp": [],
+    "objectif": "Ligne de fissures récente de 125 m en 4 longueurs, 5.9 (≈ 5c), avec une dernière longueur en fissure à mains très aérienne. Première ascension : Alexandre Labbé, Pierre-Luc Carignan et Geneviève Galarneau (MP).",
+    "cotation_globale": "",
+    "cotation_libre_max": "≈ 5c (5.9 US)",
+    "cotation_obligatoire": "",
+    "engagement": "Très bonnes protections tout du long selon MP, relais sur scellements. Secours éloignés et pas de réseau téléphonique au pied (topo FQME)",
+    "hauteur": "125 m (412 ft)",
+    "nb_longueurs": "4",
+    "orientation": "",
+    "duree": "",
+    "ambiance": "Gneiss solide et adhérent, qui sèche très vite. Il faut maîtriser les coincements de mains : sans cette technique, certains passages paraîtront infranchissables (MP). Un pas de dalle dans L1, une grande traversée dans L2.",
+    "equipement": "trad",
+    "cote_equipement": "",
+    "statut": "a_etudier",
+    "statut_suggere": "bientot",
+    "raison_suggestion": "5.9 en fissure à protéger soi-même : au-dessus du 5b actuel en grande voie, même si la voie se protège très bien.",
+    "projet": "Canada",
+    "approche": "15 à 20 min (600 m). Suivre le sentier principal, monter une corde fixe, puis continuer jusqu'à une planche dorsale (civière) attachée à un arbre : prendre à gauche à cette hauteur. Traverser une petite coulée de pierres ; un amas de roches marque le sentier qui longe la paroi du Tablier jusqu'au pied (MP). Route : accueil Saguenay de la ZEC Batiscan-Neilson, puis stationnement en haut d'une grande côte, à env. 3,5 km (topo FQME).",
+    "descente": "En rappel : 60 m du sommet au relais de L2 (vire boisée), puis 50 m jusqu'au sol (MP) ; prévoir la corde double 2 × 60 m, nœuds en bout de corde. Avec une simple de 70 m, un retour de 2025 décrit des rappels de relais en relais, très justes : 34 m de R4 à R3 et 36 m de R1 au sol ; ne pas partir de la chaîne sur l'arbre.",
+    "materiel": "MP (français) : friends en double du 0.2 au #4, en triple pour 0.75, #1 et #2 ; MP (anglais) : un jeu jusqu'au #3, doublé du 0.75 au #2. 12 dégaines alpines, une sangle de 120 cm, 2 cordes, gants de fissure. Un retour s'est contenté du double 0.4 à #2 + un #3. Notre rack convient sur cette base. Manque : #4 (cité seulement dans la version française) ; gants de fissure à vérifier.",
+    "horaires": "Approche 15 à 20 min (MP). Horaire de montée non donné. Accueil de la ZEC ouvert dès 7 h selon le topo FQME de 2016 (à vérifier).",
+    "notes": "",
+    "longueurs": [
+      {
+        "titre": "La Légende Personnelle (MP ne donne pas de cotation par longueur)",
+        "lignes": [
+          {
+            "n": "L1",
+            "cotation": "",
+            "longueur": 35,
+            "cheminement": "Départ à deux fissures horizontales coupées par une oblique. Suivre les fissures, sortir par deux pas de dalle vers la fissure large, jusqu'à l'îlot végétal. Relais sur scellements."
+          },
+          {
+            "n": "L2",
+            "cotation": "",
+            "longueur": 20,
+            "cheminement": "Fissure oblique à gauche, puis longue fissure horizontale : grande traversée jusqu'à une vire équipée d'un relais. Bien protéger pour le second."
+          },
+          {
+            "n": "L3",
+            "cotation": "",
+            "longueur": 30,
+            "cheminement": "Courte fissure jusqu'à un replat, sangle de 120 cm avant le premier scellement, traverser vers de grands feuillets. Relais en haut du gendarme. Beaucoup de zigzags."
+          },
+          {
+            "n": "L4",
+            "cotation": "",
+            "longueur": 40,
+            "cheminement": "Dièdre, puis première fissure évidente qui part à gauche : fissure à mains aérienne. Les 15 derniers mètres font un grand Z (tirage). Relais sur scellements."
+          }
+        ]
+      }
+    ],
+    "strategie": [
+      "Fermeture pour la chasse à l'automne : du 11 au 26 octobre en 2025, dates variables. Terrain privé : y passer pendant la chasse menacerait l'accès. Vérifier les dates avant de partir.",
+      "Adhésion FQME obligatoire (topo FQME) et droit d'entrée de la ZEC : 12,50 $ selon MP, paiement en ligne conseillé. Tarifs à vérifier.",
+      "Tirage important : rallonger les dégaines, surtout dans L3 et L4 ; un retour conseille la corde à double."
+    ],
+    "retex": [
+      "23/09/2025 (MP) : voie très propre et facile à suivre ; pas le plus dur = la dalle de L1, la traversée est plutôt facile ; triples inutiles si l'on est à l'aise en fissure.",
+      "27/07/2025 (MP) : double du 0.4 au #2 + un #3 largement suffisant pour un grimpeur qui dit protéger peu à ce niveau.",
+      "22/07/2025 (MP) : faite avec une simple de 70 m, beaucoup de tirage ; nœuds en bout de corde indispensables, rappels au ras."
+    ],
+    "images": [],
+    "sources": [
+      "Mountain Project, voie 201282264 (https://www.mountainproject.com/route/201282264/la-legende-personelle), consultée le 23/12/2026 ; commentaires jusqu'au 23/09/2025",
+      "Mountain Project, secteurs Gros Bonnet (https://www.mountainproject.com/area/108977700/gros-bonnet) et Gauche (https://www.mountainproject.com/area/122773763/gauche), consultés le 23/12/2026",
+      "Topo FQME du Gros Bonnet, 2016 (PDF), consulté le 23/12/2026 : accès et règles du site ; la voie n'y figure pas",
+      "Camptocamp : aucune fiche trouvée (recherches du 23/12/2026)",
+      "Première ascension : A. Labbé, P.-L. Carignan, G. Galarneau (MP)",
+      "Topo de l'ouvreur Alexandre Labbé (https://www.escaladequebec.com/topos/Legende_personnelle.pdf), consulté le 23/12/2026 ; nom écrit « La Légende Personnelle » (MP : « La légende personelle »)"
+    ],
+    "topos": [
+      {
+        "titre": "Topo de la voie, par l'ouvreur (PDF)",
+        "url": "https://www.escaladequebec.com/topos/Legende_personnelle.pdf"
+      },
+      {
+        "titre": "Gros Bonnet 2016 (FQME, PDF) : accès et voies voisines, sans cette voie",
+        "url": "https://fqme.qc.ca/wp-content/uploads/2021/05/topo_escalade_Gros-Bonnet_2016.pdf"
+      }
+    ]
+  },
+  {
+    "id": "mont-jonathan-retour-vers-le-futur",
+    "nom": "Mont Jonathan – Retour vers le futur",
+    "sous_titre": "Grande dalle équipée de scellements, de plus en plus dure vers le haut",
+    "massif": "Québec (Canada)",
+    "secteur": "Laurentides – Mont Jonathan (Les Dalles)",
+    "coordonnees": {
+      "lat": 46.06086,
+      "lon": -74.50503,
+      "repere": "Point GPS de la voie sur Mountain Project, identique à celui du secteur Les Dalles (à vérifier)"
+    },
+    "parkings": [],
+    "camptocamp": [],
+    "objectif": "Voie de dalle de 110 m en 4 longueurs, entièrement équipée : 5.4, 5.7, 5.6 puis 5.8+ (≈ 5b+). Ancienne voie mixte exposée, rééquipée ; la dernière longueur a été déplacée à droite pour la rendre un peu plus abordable. Ouverture : Team Jo-Slab, 2020-2022 (MP).",
+    "cotation_globale": "",
+    "cotation_libre_max": "≈ 5b+ (5.8+ US)",
+    "cotation_obligatoire": "",
+    "engagement": "Équipement récent : 6 à 13 scellements par longueur, le plus grand nombre dans la plus dure (MP). Points plus espacés dans les longueurs faciles",
+    "hauteur": "110 m (364 ft)",
+    "nb_longueurs": "4",
+    "orientation": "SO",
+    "duree": "1/2 journée",
+    "ambiance": "Dalle peu raide, à grimper en adhérence : plus on monte, plus c'est difficile. Très chaud au soleil dès qu'il fait plus de 20 °C (MP).",
+    "equipement": "equipee",
+    "cote_equipement": "",
+    "statut": "a_etudier",
+    "statut_suggere": "faisable",
+    "raison_suggestion": "Courte, bien équipée et facile à redescendre en rappel ; seule la dernière longueur (5.8+, 13 scellements) est un peu au-dessus du 5b actuel.",
+    "projet": "Canada",
+    "approche": "Env. 35 min depuis le petit parking du lac Sauvage (4 voitures maximum). Prendre le sentier du barrage de castors (pieds mouillés possibles ; variante au sec par le sentier du sommet, 20 min de plus). Après le barrage, rester sur le sentier principal et le quitter à gauche, avant le grand virage à droite, pour rejoindre les dalles. Départ : trouée dans les arbres juste avant un rocher plat, ligne de scellements un peu plus haut sur la rampe à droite. GPS conseillé (MP).",
+    "descente": "En rappel dans la voie, longueur par longueur : une seule corde de 60 m suffit (MP). Notre corde simple de 70 m convient, la double n'est pas nécessaire. Nœuds en bout de corde.",
+    "materiel": "Dégaines seulement : 13 pour la longueur la plus équipée, plus les relais. Corde de 60 m minimum. Notre rack convient : 33 dégaines, corde simple de 70 m. Aucun coinceur nécessaire. Prévoir des bottes ou de vieilles chaussures pour l'approche humide.",
+    "horaires": "Approche env. 35 min, 55 min par la variante au sec (MP). Horaire de montée non donné.",
+    "notes": "",
+    "longueurs": [
+      {
+        "titre": "Retour vers le futur",
+        "lignes": [
+          {
+            "n": "L1",
+            "cotation": "≈ 4a (5.4)",
+            "longueur": 29,
+            "cheminement": "Dalle, 6 scellements."
+          },
+          {
+            "n": "L2",
+            "cotation": "≈ 5a (5.7)",
+            "longueur": 29,
+            "cheminement": "Dalle, 7 scellements."
+          },
+          {
+            "n": "L3",
+            "cotation": "≈ 4c (5.6)",
+            "longueur": 28,
+            "cheminement": "Dalle, 8 scellements."
+          },
+          {
+            "n": "L4",
+            "cotation": "≈ 5b+ (5.8+)",
+            "longueur": 29,
+            "cheminement": "Longueur la plus dure, déplacée à droite de l'ancienne voie ; 13 scellements."
+          }
+        ]
+      }
+    ],
+    "strategie": [
+      "Éviter les journées chaudes et ensoleillées : la dalle est exposée au sud-ouest.",
+      "Repérer la falaise depuis le début du barrage de castors : ensuite, les arbres la cachent quand ils ont leurs feuilles (MP).",
+      "On peut s'arrêter sous L4 et redescendre en rappel si la dernière longueur impressionne. Longueurs enchaînables, mais avec du tirage (MP).",
+      "Règles d'accès (adhésion FQME, saison) : non décrites sur les pages MP consultées, à vérifier."
+    ],
+    "retex": [
+      "24/11/2024 (MP) : approche marécageuse s'il a plu les jours précédents ; prévoir des sabots en plastique ou des bottes de pluie."
+    ],
+    "images": [],
+    "sources": [
+      "Mountain Project, voie 122599358 (https://www.mountainproject.com/route/122599358/retour-vers-le-futur), consultée le 23/12/2026 ; commentaire du 24/11/2024",
+      "Mountain Project, secteurs Mont Jonathan (https://www.mountainproject.com/area/122598949/mont-jonathan) et Les Dalles (https://www.mountainproject.com/area/122599002/les-dalles), consultés le 23/12/2026",
+      "Camptocamp : aucune fiche trouvée (recherches du 23/12/2026 ; l'itinéraire 1727832 du même nom est au Roc Saint-Sauveur, en France)",
+      "Ouverture : Team Jo-Slab, 2020-2022 (MP)"
+    ]
+  },
+  {
+    "id": "weir-le-paturage",
+    "nom": "Weir – Le pâturage",
+    "sous_titre": "Classique historique de 1969, première voie à gauche du mur",
+    "massif": "Québec (Canada)",
+    "secteur": "Laurentides – Weir (Ligne jaune - 10'000 Zoulous)",
+    "coordonnees": {
+      "lat": 45.9447,
+      "lon": -74.52882,
+      "repere": "Point GPS de la voie sur Mountain Project, identique à celui du secteur (à vérifier ; Camptocamp place la voie voisine La Ligne Jaune env. 250 m plus au nord-ouest)"
+    },
+    "parkings": [
+      {
+        "nom": "Weir - Chemin Larose",
+        "lat": 45.94656,
+        "lon": -74.53369,
+        "altitude": 200
+      }
+    ],
+    "camptocamp": [],
+    "objectif": "Voie facile et historique : 5 longueurs, env. 122 m, 5.7 (≈ 5a) dans la première seulement, puis 5.3 à 5.6. Première ascension : Bernard et Jacqueline Poisson, 1969 (MP).",
+    "cotation_globale": "",
+    "cotation_libre_max": "≈ 5a (5.7 US)",
+    "cotation_obligatoire": "",
+    "engagement": "Tous les relais refaits en 2020 (MP). Itinéraire peu évident dans L3 ; rochers potentiellement instables dans le secteur",
+    "hauteur": "122 m (404 ft)",
+    "nb_longueurs": "5",
+    "orientation": "SO à O (voies voisines)",
+    "duree": "1/2 journée",
+    "ambiance": "Dièdres et dalles coupés de passages dans les broussailles et les arbres. Exposition chaude en été, agréable en automne d'après les fiches Camptocamp du site.",
+    "equipement": "trad",
+    "cote_equipement": "",
+    "statut": "a_etudier",
+    "statut_suggere": "faisable",
+    "raison_suggestion": "5.7 maximum, relais neufs et rack simple suffisant ; le seul vrai piège est l'itinéraire de la troisième longueur.",
+    "projet": "Canada",
+    "approche": "Temps non décrit. Du parking du chemin Larose (après la station Téléglobe), prendre le sentier de randonnée à l'opposé de la clôture (balisage bleu), puis le fléchage « Capitaine & Ligne Jaune » (C2C, voie voisine). C'est le premier mur visible en quittant le parking ; départ dans l'angle entre Le mur du capitaine et Ligne jaune (MP). Attention à l'herbe à puce (urticante).",
+    "descente": "À pied : du dernier relais, marcher facilement jusqu'au belvédère pour rejoindre le sentier de descente (MP). Env. 15 min en partant vers le haut, légèrement à gauche ; chaussures d'approche conseillées (retour de 2024). Aucun rappel prévu : la corde simple de 70 m suffit. Longueur des rappels en cas de but : non décrite.",
+    "materiel": "Un jeu simple de friends et des nuts suffisent selon un retour ; un autre a apprécié deux #3 dans L1, puis surtout des petites tailles, des nuts et des tricams. Le #4 peut servir mais n'est pas nécessaire. Notre rack convient (friends en double jusqu'au #3, nuts ; pas de tricams).",
+    "horaires": "Descente à pied env. 15 min (retour MP). Approche et montée non données.",
+    "notes": "",
+    "longueurs": [
+      {
+        "titre": "Le pâturage",
+        "lignes": [
+          {
+            "n": "L1",
+            "cotation": "≈ 5a (5.7)",
+            "longueur": 25,
+            "cheminement": "Départ dans l'angle entre Le mur du capitaine et Ligne jaune, puis suivre le dièdre jusqu'au relais sur la vire."
+          },
+          {
+            "n": "L2",
+            "cotation": "≈ 3c (5.3)",
+            "longueur": 20,
+            "cheminement": "Traverser à droite vers le dièdre, le suivre à travers quelques broussailles jusqu'au relais."
+          },
+          {
+            "n": "L3",
+            "cotation": "≈ 4c (5.6)",
+            "longueur": 25,
+            "cheminement": "Dalle de droite (deux spits), contourner l'arbre par la gauche ; le relais est juste au-dessus, un peu à droite. Ne pas le dépasser."
+          },
+          {
+            "n": "L4",
+            "cotation": "≈ 4b (5.5)",
+            "longueur": 20,
+            "cheminement": "En diagonale à droite, entre la forêt à gauche et la face à droite, jusqu'au relais sur une dalle."
+          },
+          {
+            "n": "L5",
+            "cotation": "≈ 4c (5.6)",
+            "longueur": 40,
+            "cheminement": "Tout droit, traverser des broussailles, suivre le dièdre jusqu'à un arbre, passer à sa droite ; relais un peu plus haut."
+          }
+        ]
+      }
+    ],
+    "strategie": [
+      "Faucon pèlerin : MP signale la fermeture du secteur Black and White pendant la nidification. Le pâturage n'est pas dans la liste des voies fermées, mais c'est à revérifier auprès de la FQME avant de partir.",
+      "Accès par adhésion FQME, annuelle ou journalière : 10 $ la journée selon la page MP, 15 $ depuis avril 2025 selon la FQME.",
+      "L3 : deux cordées se sont trompées. Partir à droite sur la dalle aux deux spits et chercher le relais juste après l'arbre.",
+      "L1 : la sangle qui entourait des blocs à mi-longueur a été retirée ; ne pas compter dessus."
+    ],
+    "retex": [
+      "21/10/2024 (MP) : égarés dans L3 en passant à gauche, sortie en forêt sans relais ; un jeu simple et des nuts suffisent ; descente à pied en 15 min.",
+      "02/10/2022 (MP) : relais de L3 dépassé, on finit dans les branches ; deux #3 utiles dans L1, #4 pas nécessaire.",
+      "19/06/2022 (MP) : sangle de L1 retirée, car en mauvais état et dangereuse."
+    ],
+    "images": [],
+    "sources": [
+      "Mountain Project, voie 119709342 (https://www.mountainproject.com/route/119709342/le-paturage), consultée le 23/12/2026 ; commentaires jusqu'au 21/10/2024",
+      "Mountain Project, secteurs Weir (https://www.mountainproject.com/area/108344215/weir) et Ligne jaune - 10'000 Zoulous (https://www.mountainproject.com/area/108910766/ligne-jaune-10000-zoulous), consultés le 23/12/2026",
+      "Camptocamp : pas de fiche pour cette voie ; accès et exposition tirés des voies voisines 56145 et 413333 et du site 102910, consultés le 23/12/2026",
+      "FQME, tarifs des adhésions (https://fqme.qc.ca/2025/03/24/mise-a-jour-des-tarifs-de-nos-adhesions/), consulté le 23/12/2026",
+      "Première ascension : Bernard et Jacqueline Poisson, 1969 (MP)"
+    ]
+  },
+  {
+    "id": "lac-en-coeur-lintroduction",
+    "nom": "Lac en Coeur – L'Introduction",
+    "sous_titre": "Longue voie facile en terrain d'aventure, qui évite les passages durs des voies voisines",
+    "massif": "Québec (Canada)",
+    "secteur": "Outaouais – Lac en Coeur (La Cours des Grands)",
+    "coordonnees": {
+      "lat": 45.76047,
+      "lon": -75.19812,
+      "repere": "Point GPS de la voie sur Mountain Project, identique à celui du secteur La Cours des Grands (à vérifier)"
+    },
+    "parkings": [],
+    "camptocamp": [],
+    "objectif": "9 courtes longueurs, env. 182 m, 5.7 (≈ 5a) dans la première puis 5.6 maximum, sur un rocher décrit comme d'excellente qualité. Un retour la juge idéale pour débuter en grande voie sur coinceurs. Première ascension : S. Dery (MP).",
+    "cotation_globale": "",
+    "cotation_libre_max": "≈ 5a (5.7 US)",
+    "cotation_obligatoire": "",
+    "engagement": "Relais équipé à chaque longueur (MP) ; des passages délicats seraient équipés de points fixes, début de L6 un peu exposé (retour de 2025)",
+    "hauteur": "182 m (600 ft) selon MP ; le total des longueurs fait 200 m",
+    "nb_longueurs": "9 (courtes, enchaînables)",
+    "orientation": "",
+    "duree": "1 jour",
+    "ambiance": "Dièdres, arête, fissures et une dalle délicate en L8. Une traversée sur vire herbeuse en L7, avec de la terre meuble. Dernière longueur discontinue.",
+    "equipement": "trad",
+    "cote_equipement": "",
+    "statut": "a_etudier",
+    "statut_suggere": "faisable",
+    "raison_suggestion": "5.7 maximum, longueurs courtes et relais équipés partout, avec une échappatoire en rappel au quatrième relais.",
+    "projet": "Canada",
+    "approche": "Temps et itinéraire non décrits sur MP (la page renvoie au topo papier). Un retour indique d'aller à droite vers les blocs dès la fin du sentier, avant le secteur Accueil. Parking payant, à régler sur le site d'Origine Aventure ; informations affichées sur place (MP).",
+    "descente": "À pied, conseillée : suivre le sentier vers le nord-est jusqu'au bout du secteur Gallerie, puis descendre par le secteur Pentecôte (MP) ; à droite en arrivant au sommet, fanions orange, env. 45 min jusqu'au parking (retour de 2025). Corde simple de 70 m suffisante. Échappatoire à R4 : deux rappels de 35 m par Bailando, tout juste avec la simple de 70 m ; la double 2 × 60 m donne de la marge.",
+    "materiel": "Liste non donnée sur MP. Un retour conseille un jeu simple de friends jusqu'au #4. Notre rack convient jusqu'au #3 ; manque : #4 (indispensable ou non : à vérifier). Rallonges utiles pour enchaîner des longueurs.",
+    "horaires": "Descente à pied env. 45 min jusqu'au parking (retour MP). Approche et montée non données.",
+    "notes": "",
+    "longueurs": [
+      {
+        "titre": "L'Introduction",
+        "lignes": [
+          {
+            "n": "L1",
+            "cotation": "≈ 5a (5.7)",
+            "longueur": 23,
+            "cheminement": "Large dièdre jusqu'à une vire."
+          },
+          {
+            "n": "L2",
+            "cotation": "≈ 3c (5.3)",
+            "longueur": 14,
+            "cheminement": "Courte longueur sur l'arête à droite de la rampe. Relais sur une vire."
+          },
+          {
+            "n": "L3",
+            "cotation": "facile (« Grade 4 » MP)",
+            "longueur": 25,
+            "cheminement": "Sous le surplomb jusqu'à un large dièdre. Relais au pied du mur. Variantes plus dures possibles (nos 22 et 23 du topo)."
+          },
+          {
+            "n": "L4",
+            "cotation": "≈ 4b (5.5)",
+            "longueur": 20,
+            "cheminement": "Dièdre de gauche jusqu'à un pin, puis la face (rester à gauche) jusqu'à une vire. Échappatoire : 2 rappels de 35 m."
+          },
+          {
+            "n": "L5",
+            "cotation": "≈ 4b (5.5)",
+            "longueur": 23,
+            "cheminement": "Au-dessus du relais, légèrement à droite vers un système de fissures. Relais sur une vire."
+          },
+          {
+            "n": "L6",
+            "cotation": "≈ 4b (5.5)",
+            "longueur": 25,
+            "cheminement": "Deux pas à droite du relais, puis le haut facile de Ginger Crack. Départ un peu exposé, fissure peu visible du relais."
+          },
+          {
+            "n": "L7",
+            "cotation": "≈ 3a (5.0)",
+            "longueur": 15,
+            "cheminement": "Traversée à droite sur une vire herbeuse jusqu'au pied d'une dalle. Terre meuble."
+          },
+          {
+            "n": "L8",
+            "cotation": "≈ 4c (5.6)",
+            "longueur": 20,
+            "cheminement": "Dalle délicate : essuyer ses chaussons."
+          },
+          {
+            "n": "L9",
+            "cotation": "≈ 4b (5.5)",
+            "longueur": 35,
+            "cheminement": "Longueur discontinue jusqu'au sommet."
+          }
+        ]
+      }
+    ],
+    "strategie": [
+      "Se procurer le topo du site : MP y renvoie pour l'accès au départ.",
+      "Payer le parking à l'avance : il finance les sentiers, qui traversent un terrain privé (MP). Autres règles d'accès non décrites, à vérifier.",
+      "Repérer la suite après L8 : un retour n'a pas trouvé la neuvième longueur.",
+      "Descente raide sur terre meuble : prendre de bonnes chaussures, surtout en automne avec les feuilles mortes."
+    ],
+    "retex": [
+      "20/09/2026 (MP) : voie agréable, mais découpage artificiel ; faite en 3 longueurs sans tirage gênant.",
+      "15/10/2025 (MP) : facile et bien indiquée, sauf L9, non trouvée ; L6 la plus exposée au départ, mais la première protection se place au calme ; descente à pied glissante en automne."
+    ],
+    "images": [],
+    "sources": [
+      "Mountain Project, voie 201132642 (https://www.mountainproject.com/route/201132642/lintroduction), consultée le 23/12/2026 ; commentaires jusqu'au 20/09/2026",
+      "Mountain Project, secteurs Lac en Coeur (https://www.mountainproject.com/area/201132499/lac-en-coeur) et La Cours des Grands (https://www.mountainproject.com/area/201132557/la-cours-des-grands), consultés le 23/12/2026",
+      "Camptocamp : aucune fiche trouvée (recherches du 23/12/2026)",
+      "Première ascension : S. Dery (MP)"
+    ]
   }
 ]
