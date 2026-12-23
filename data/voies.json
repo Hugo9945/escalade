@@ -33663,7 +33663,7 @@
     "duree": "1/2 journée",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
+    "statut": "faisable",
     "projet": "Canada",
     "notes": "",
     "images": [],
@@ -33684,8 +33684,6 @@
     "hauteur": "env. 73 m (240 ft)",
     "nb_longueurs": "3",
     "ambiance": "Dièdres, traversées et fissure sous des toits impressionnants, à gauche d'un dièdre souvent mouillé (MP). Rocher volcanique (FQME), coupant ; voies parfois sales faute de passage et quelques blocs instables : casque, et ne pas rester au pied quand une cordée grimpe au-dessus (MP).",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "5.7 (≈ 5a) sur coinceurs, court, dans votre niveau et sans mention de protection espacée ; attention au tirage de corde dans L2.",
     "approche": "5 à 20 min selon le secteur (FQME). Se garer le long de la route, chemin de terre de la Grande Ligne, au sud de Broughton Station. Pied de la voie : en venant de la droite, le premier dièdre sous le premier toit, commun avec La Panthère Rose (MP).",
     "descente": "En 2 rappels (MP) : du sommet au relais de L2 (15 à 25 m), puis du relais de L2 au sol. La corde simple de 70 m suffit selon MP (60 m « probablement assez », à confirmer). La double 2 × 60 m convient aussi.",
     "materiel": "Un jeu simple ou double de friends BD du 0.2 au 2, selon l'aisance (MP) ; cordes à double conseillées contre le tirage de L2. Notre rack convient : friends du 0.4 au 3, petites tailles couvertes par nos Aliens (correspondance avec le 0.2 et le 0.3 à vérifier) ; prendre la double 2 × 60 m et des dégaines alpines. Casque.",
@@ -33727,7 +33725,8 @@
       "Camptocamp : voie non trouvée ; stationnement tiré du point d'accès 317810, consulté le 23/12/2026",
       "Aucun commentaire sur Mountain Project",
       "Première ascension : Boisette, Maillot (MP, date non donnée)"
-    ]
+    ],
+    "envie": 1
   },
   {
     "massif": "Québec (Canada)",
@@ -33746,7 +33745,7 @@
     "duree": "1/2 journée",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
+    "statut": "bientot",
     "projet": "Canada",
     "notes": "",
     "images": [],
@@ -33767,8 +33766,6 @@
     "hauteur": "env. 61 m (200 ft)",
     "nb_longueurs": "2",
     "ambiance": "Fissure courte, longue traversée sur vire, puis mur tacheté de noir et de blanc formant une sorte d'arête (MP). Rocher volcanique (FQME), coupant ; voies parfois sales faute de passage et quelques blocs instables : casque, et ne pas rester au pied quand une cordée grimpe au-dessus (MP).",
-    "statut_suggere": "bientot",
-    "raison_suggestion": "5.8 (≈ 5b) sur coinceurs, à la limite de votre niveau en grande voie, avec très peu de retours sur la protection.",
     "approche": "5 à 20 min selon le secteur (FQME). Se garer le long de la route, chemin de terre de la Grande Ligne, au sud de Broughton Station. À gauche du Grand Dièdre, là où le sentier commence à descendre, une grande vire horizontale part vers la gauche : la voie démarre au début de cette vire, dans la courte fissure-dièdre (MP).",
     "descente": "Non décrite pour cette voie sur MP, à vérifier. Au Grand Morne, le rappel est conseillé et la plupart des voies ont des relais de rappel sur spits (MP). Longueur des rappels inconnue : L2 faisant 35 m, la corde simple de 70 m serait tout juste ; prendre la double 2 × 60 m.",
     "materiel": "« Rack standard », sans détail (MP). Notre rack devrait convenir (friends du 0.4 au 3, Aliens, nuts), à vérifier dans le topo. Dégaines alpines pour la traversée de L1, corde double 2 × 60 m, casque.",
@@ -33805,7 +33802,8 @@
       "Camptocamp : voie non trouvée ; stationnement tiré du point d'accès 317810, consulté le 23/12/2026",
       "Aucun commentaire sur Mountain Project",
       "Première ascension : Nicolas Rodrigue, Jacques Mathieu, Michel Guérette, 1994 (MP)"
-    ]
+    ],
+    "envie": 1
   },
   {
     "massif": "Québec (Canada)",
@@ -33824,7 +33822,7 @@
     "duree": "1/2 journée",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
+    "statut": "bientot",
     "projet": "Canada",
     "notes": "",
     "images": [],
@@ -33848,8 +33846,6 @@
     "hauteur": "env. 118 m (390 ft)",
     "nb_longueurs": "4",
     "ambiance": "Dièdre, fissure horizontale en traversée, puis terrain plus facile, avec des relais décrits sur des cèdres (MP). Rocher volcanique (FQME), coupant ; voies parfois sales faute de passage et quelques blocs instables : casque, et ne pas rester au pied quand une cordée grimpe au-dessus (MP).",
-    "statut_suggere": "bientot",
-    "raison_suggestion": "Affichée 5.6, mais le départ en dévers serait 5.8+ (≈ 5b) et sans protection selon un retour ; la suite est décrite comme facile.",
     "approche": "5 à 20 min selon le secteur (FQME). Se garer le long de la route, chemin de terre de la Grande Ligne, au sud de Broughton Station. Départ juste à droite d'un gros toit (MP).",
     "descente": "Un retour de 2023 décrit un seul rappel bien droit depuis le haut de L3, avec deux cordes de 60 m : prendre la double 2 × 60 m, la simple de 70 m ne suffit pas pour ce rappel. Descente depuis le haut de L4 non décrite sur MP, à vérifier.",
     "materiel": "MP indique seulement « trad », sans tailles. Notre rack devrait convenir (friends du 0.4 au 3, Aliens, nuts), à vérifier dans le topo. Dégaines alpines pour les traversées, sangles pour les relais sur arbre, corde double 2 × 60 m, casque.",
@@ -33898,7 +33894,8 @@
       "Camptocamp : voie non trouvée ; stationnement tiré du point d'accès 317810, consulté le 23/12/2026",
       "Commentaires Mountain Project du 09/11/2021 et du 27/07/2023",
       "Première ascension : P.A. Proulx (MP, date non donnée)"
-    ]
+    ],
+    "envie": 1
   },
   {
     "massif": "Québec (Canada)",
@@ -33910,7 +33907,7 @@
     "duree": "",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
+    "statut": "engagee",
     "projet": "Canada",
     "notes": "",
     "images": [],
@@ -33931,8 +33928,6 @@
     "hauteur": "env. 148 m (490 ft)",
     "nb_longueurs": "4 (3 possibles)",
     "ambiance": "Granite, mur d'environ 150 m qui sort directement de la baie. Dalles peu raides, passage dans les arbres et la végétation, puis cheminée, « la plus belle section » (MP).",
-    "statut_suggere": "engagee",
-    "raison_suggestion": "Cotation dans votre niveau, mais bloc instable au-dessus de la cheminée, relais sur arbres, accès compliqué et soumis à des restrictions.",
     "approche": "Zone soumise à des restrictions d'accès, sans détail sur MP : se renseigner avant de partir. Les parois de La Baie s'atteignent par le sentier Eucher ou par bateau, plus simple (MP). MP évoque aussi une arrivée en rappel, le moins compliqué aboutissant à la fin de L1 : on peut commencer là ou descendre L1 pour la grimper. Stationnement, temps de marche et point de rappel non décrits. Selon le topo Rakkup, départ à droite du grand dièdre, sur une large plate-forme.",
     "descente": "Descente après la voie non décrite sur MP, à vérifier. Longueur du rappel d'accès non donnée : impossible de dire si la simple de 70 m suffit ; prévoir la double 2 × 60 m par prudence.",
     "materiel": "Rack simple et sangles de 120 cm, utiles pour se protéger et faire relais sur les arbres (MP). Notre rack convient ; prendre assez de sangles longues. Corde double 2 × 60 m, casque indispensable.",
@@ -33978,7 +33973,8 @@
       "Rakkup, Parois d'escalade du Saguenay, partie gratuite (https://rakkup.com/guidebook/quebec-saguenay-rock-climbing/la-paroi-françois-xavier-garneau/s21608), consulté le 23/12/2026",
       "Camptocamp : aucune fiche trouvée (recherches « Damoclès » et « Garneau » le 23/12/2026)",
       "Première ascension : François-Xavier Garneau et Jacques Lamontagne, été 1976 (MP)"
-    ]
+    ],
+    "envie": 1
   },
   {
     "id": "gros-bras-gettapo",
@@ -34017,9 +34013,7 @@
     "ambiance": "Rocher solide du début à la fin selon MP : grand dièdre peu raide, face à trous, puis dièdre au fond herbeux. L4 est végétale et facile, en partie de la marche dans l'herbe.",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "bientot",
-    "raison_suggestion": "Le 5.7 bien protégé est dans le niveau, mais C2C cote le même départ 5.8 et la fin de voie (suite ou descente) n'est décrite nulle part : à préparer avec le topo du parc.",
+    "statut": "bientot",
     "projet": "Canada",
     "approche": "Env. 20 min (C2C, Andante). Se garer à l'accueil du Mont du Lac-des-Cygnes ; de l'autre côté de la route, sentier à gauche du terre-plein circulaire. Traverser la rivière (plus ou moins délicat selon le niveau d'eau), puis prendre à droite à l'embranchement. La voie part là où le sentier touche la paroi, dans l'immense dièdre à droite du gros toit blanc horizontal.",
     "descente": "Non décrite sur Mountain Project, à vérifier : la voie s'arrête à la base du mur de Rencontre. Du sommet du Gros Bras, C2C décrit un sentier de 30 min (rubans, départ vers le nord près d'un emplacement de bivouac, bas raide dans un ravin d'éboulis, tirer en rive droite), mais aller au sommet demande de grimper encore : 5.9 par Andante. Aucune ligne de rappel décrite.",
@@ -34070,7 +34064,8 @@
       "Camptocamp : pas de fiche Gettapo ; itinéraire 235884 (Andante, départ par Gettapo) et parking 234990, consultés le 23/12/2026",
       "FQME, parc national des Grands-Jardins (https://fqme.qc.ca/site_escalade/parc-national-des-grands-jardins/), consulté le 23/12/2026",
       "Première ascension : Gaétan Martineau et Jacques Lamontagne, 1977 (MP)"
-    ]
+    ],
+    "envie": 1
   },
   {
     "id": "gros-bras-sinus",
@@ -34109,9 +34104,7 @@
     "ambiance": "Rocher excellent dans le bas : petit dièdre, fissures, dalle à strates et bombement à trous (L3, une des plus belles longueurs du parc selon C2C). Haut plus sale, rocher moyen par endroits, avec une vire de gazon et d'arbustes.",
     "equipement": "trad",
     "cote_equipement": "P4",
-    "statut": "a_etudier",
-    "statut_suggere": "bientot",
-    "raison_suggestion": "Au-dessus du niveau actuel si l'on suit C2C (5b obligatoire, 5.8+ dans L3), avec un relais suspendu sur vieux pitons et des points espacés.",
+    "statut": "bientot",
     "projet": "Canada",
     "approche": "Env. 30 min (C2C). Se garer à l'accueil du Mont du Lac-des-Cygnes ; de l'autre côté de la route, sentier à gauche du terre-plein circulaire. Traverser la rivière (plus ou moins délicat selon l'eau), puis branche de droite. Longer la face, passer le bloc-écaille de Hals und Bein bruch et les énormes toits ; départ env. 50 m à droite de cette voie (MP) : dalle à strates, petit dièdre et écaille en faucille.",
     "descente": "À pied, env. 30 min, terrain assez raide (C2C). Du sommet, revenir vers la face jusqu'à un petit emplacement de bivouac dépierré ; le sentier part vers le nord, balisé de rubans. Le bas devient un ravin d'éboulis : tirer en rive droite pour longer la face et retrouver le sentier. Retraite en rappel délicate : C2C conseille un marteau pour retaper les pitons et du cordon pour les relier.",
@@ -34184,7 +34177,8 @@
       "Camptocamp, itinéraire 372174, sortie 372353 et parking 234990, consultés le 23/12/2026",
       "FQME, parc national des Grands-Jardins (https://fqme.qc.ca/site_escalade/parc-national-des-grands-jardins/), consulté le 23/12/2026",
       "Première ascension : Jacques Lamontagne et Régis Richard, 1977 (MP, C2C)"
-    ]
+    ],
+    "envie": 1
   },
   {
     "id": "dome-dome-deluxe",
@@ -34218,9 +34212,7 @@
     "ambiance": "Rocher excellent et propre tout du long selon MP. Départ en petite dalle et ressaut vertical, puis traversées dont une en inversée sous du rocher surplombant. « Il faut aimer les traverses » (un retour).",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "engagee",
-    "raison_suggestion": "5.6 bien dans le niveau, mais le passage le plus dur est dans la première longueur, là où deux retours jugent la protection espacée ou très moyenne.",
+    "statut": "engagee",
     "projet": "Canada",
     "approche": "Du parking du Dôme, suivre le sentier et prendre à gauche à toutes les bifurcations. Au pied de la paroi, la longer vers la gauche ; quand le sentier se termine, continuer dans les broussailles contre la falaise (un retour). Départ : dalle d'env. 5 m suivie d'un mur vertical d'env. 1,50 m (MP). Temps non donné.",
     "descente": "À pied (MP). Le plus rapide selon un retour : continuer à grimper en traversant à gauche, le long de la forêt, jusqu'en haut de L'Initiation, puis prendre le sentier des grimpeurs qui redescend à la route ; son début est marqué par un tas de pierres. Même descente que L'Initiation : env. 1 h, avec un large couloir raide au sol parfois traître. Pas de rappel prévu.",
@@ -34246,7 +34238,8 @@
       "Camptocamp : aucune fiche trouvée (recherche « Dôme Deluxe » le 23/12/2026) ; parking 235880",
       "FQME, parc national des Grands-Jardins (https://fqme.qc.ca/site_escalade/parc-national-des-grands-jardins/), consulté le 23/12/2026",
       "Première ascension inconnue (MP)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "mont-pinacle-lenchainement-des-fissures",
@@ -34280,9 +34273,7 @@
     "ambiance": "Granite : fissures et dièdres courts reliés par des vires. Le dièdre de Frigovolant est surplombant. La face nord-ouest de Jardinage est plus fraîche en été, mais reste mouillée plus longtemps (topo FQME).",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "bientot",
-    "raison_suggestion": "Quatre longueurs en 5.9 (≈ 5c) sur coinceurs, au-dessus du niveau actuel en grande voie.",
+    "statut": "bientot",
     "projet": "Canada",
     "approche": "Stationnement derrière l'église, puis sentier #2 jusqu'au pied des parois (FQME). Le Mur de Boston s'atteint en passant près d'un gros cèdre, puis en marchant avec précaution vers la droite sur une petite vire (piton) jusqu'à un relais sur chaînes caché par les cèdres (topo FQME).",
     "descente": "À pied : tous les sentiers se rejoignent au sommet, le #1 est le plus évident (FQME). Après L5, on sort au bout du « trottoir des graffitis », relié au belvédère par de grosses marches rocheuses. Rappel seulement pour aller à la base de Jardinage, sur scellements ; longueur annoncée 25 m (FQME) à 35 m (MP) : la simple de 70 m serait tout juste, nœuds en bout de corde.",
@@ -34362,7 +34353,8 @@
         "titre": "Topo Mont Pinacle (FQME, PDF de 2012 ; l'enchaînement n'y figure pas, seulement 4 de ses voies)",
         "url": "https://api.mobile.fqme.qc.ca/wp-content/uploads/2024/10/Pinacle-rocher-TOPO.pdf"
       }
-    ]
+    ],
+    "envie": 3
   },
   {
     "id": "mont-pinacle-la-classique",
@@ -34401,9 +34393,7 @@
     "ambiance": "Excellent rocher et ambiance aérienne selon C2C ; dièdre, fissure large, rampe oblique, vires avec arbres. Le topo FQME signale un rocher fragile dans la grande face voisine, sous la vire du bouleau. Section très populaire.",
     "equipement": "trad",
     "cote_equipement": "P3",
-    "statut": "a_etudier",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "Dans le niveau avec de la marge (4a obligatoire sur C2C), longueurs courtes, relais faciles à faire et descente à pied.",
+    "statut": "faisable",
     "projet": "Canada",
     "approche": "Se garer derrière l'église de Baldwin Mills. Sentier #1, puis à droite le #2 (panneau FQME), enfin à droite le sentier des grimpeurs (rubans). Au Planétarium, prendre le sentier de gauche qui monte au fond du grand dièdre (MP). Un retour C2C conseille de bien longer le rocher du troisième secteur, sans s'engager dans le pierrier à flanc.",
     "descente": "À pied par le sentier #1 jusqu'au parking : recommandé par MP, C2C et la FQME. Rappel possible (2 rappels de 60 m, double 2 × 60 m obligatoire ; la simple de 70 m ne suffit pas), mais il gêne les cordées de Directissime : la FQME conseille plutôt la Cour supérieure ou le coin de Gringalet.",
@@ -34482,7 +34472,8 @@
         "titre": "Topo Mont Pinacle (FQME, PDF)",
         "url": "https://api.mobile.fqme.qc.ca/wp-content/uploads/2024/10/Pinacle-rocher-TOPO.pdf"
       }
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "lac-gervais-pur-plaisir",
@@ -34509,9 +34500,7 @@
     "ambiance": "Granite (C2C). Falaise surtout en dalles techniques, coupée de fissures, avec vue sur le lac et les monts autour. Soleil le matin, ombre à partir de 14 h environ (MP).",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "5.7 court, relais sur plaquettes et fissures protégeables ; seul le départ de L2 est annoncé un peu plus dur pour qui a peu d'expérience à ce niveau.",
+    "statut": "faisable",
     "projet": "Canada",
     "approche": "Labelle, puis chemin du Lac-Baptiste (piste, 5,2 km) jusqu'au chemin du Lac-Gervais. Seul stationnement autorisé : le parking près du départ du sentier de la Montagne Verte, à 2,2 km. De là, rejoindre le demi-tour au bout de la route : 13 min en voiture ou à vélo (navette), 30 min à pied. Sentier au fond du demi-tour à gauche ; après 30 m, prendre la fourche à droite (rubans orange), puis 6 à 8 min jusqu'à la falaise. Le secteur est tout à gauche, après le mur des 5.10 (MP).",
     "descente": "Non décrite sur Mountain Project, à vérifier sur place (rappel ou sentier). Longueurs connues de 19 et 25 m et voie de 64 m : la corde simple de 70 m devrait suffire pour des rappels relais par relais, si les relais sont prévus pour (déduction, à vérifier).",
@@ -34556,7 +34545,8 @@
       "Mountain Project, secteurs Lac Gervais (https://www.mountainproject.com/area/108162746/lac-gervais-mont-la-tuque) et Secteur multi-pitch (https://www.mountainproject.com/area/109386318/secteur-multi-pitch), consultés le 23/12/2026",
       "Camptocamp : pas de fiche pour cette voie ; site Lac Gervais (waypoint 397109) pour le rocher et l'orientation, consulté le 23/12/2026",
       "Première ascension inconnue (MP)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "weir-club-sandwich",
@@ -34595,9 +34585,7 @@
     "ambiance": "Gneiss, « très bon dans l'ensemble » selon une sortie de 2005. Chaud en été, bien en automne ou au début de l'hiver. En hiver et au début du printemps : voie parfois mouillée, grosses stalactites de glace suspendues au-dessus et chutes de glace (C2C, MP).",
     "equipement": "trad",
     "cote_equipement": "P3",
-    "statut": "a_etudier",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "5.7 seulement dans L1, puis 5.4 à 5.6, descente à pied et échappatoires depuis la vire ; à condition que le secteur soit ouvert et d'accepter une L2 facile mais peu protégée sans #4.",
+    "statut": "faisable",
     "projet": "Canada",
     "approche": "Du parking du chemin Larose (juste après la station Téléglobe), longer les clôtures et dépasser la bifurcation qui monte à la Ligne jaune. Au bout de 5 min, on arrive au bas du pierrier, face au secteur Black & White : le remonter. Départ à droite du secteur, dans une ligne de faiblesse, au niveau d'une petite grotte en forme de « A » (C2C ; MP : côté gauche de cette niche). Attention à l'herbe à puce (urticante).",
     "descente": "À pied : remonter un peu pour trouver un vague sentier à droite, qui ramène au pied du secteur (C2C). Aucun rappel prévu : la corde simple de 70 m suffit. En cas de but, relais sur plaquettes signalés sur la vire (C2C) ; longueur des rappels non décrite.",
@@ -34654,7 +34642,8 @@
       "FQME, Mont Larose-Weir (https://fqme.qc.ca/site_escalade/mont-larose/), consulté le 23/12/2026 : fermeture après éboulement",
       "FQME, tarifs des adhésions (https://fqme.qc.ca/2025/03/24/mise-a-jour-des-tarifs-de-nos-adhesions/), consulté le 23/12/2026",
       "Première ascension : avant 1964, auteurs non cités (MP, C2C)"
-    ]
+    ],
+    "envie": 1
   },
   {
     "id": "les-contreforts-sk2",
@@ -34688,9 +34677,7 @@
     "ambiance": "Grande dalle en adhérence, coupée de vires, avec un passage plus vertical au début de L2 et un autre dans L3. Falaises visibles depuis la route 347. Type de rocher et orientation non décrits sur MP, à vérifier.",
     "equipement": "equipee",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "5b entièrement équipé et bien protégé, court, premier relais confortable ; mais les trois longueurs sont à la limite haute du niveau en grande voie, la dernière un peu au-dessus.",
+    "statut": "faisable",
     "projet": "Canada",
     "approche": "Sur la route 347 vers Saint-Côme, env. 500 m après l'entrée du parc de la rivière Ouareau, prendre à gauche un petit chemin étroit jusqu'à la barrière ; se garer sur le côté sans bloquer ni le chemin ni la barrière (MP). C2C conseille de se garer le long de la 347. Sentier à droite de la barrière du terrain des scouts ; env. 20 min. Dalle d'honneur est la deuxième paroi. Départ env. 15 m à droite, sur une dalle foncée avec deux fissures verticales parallèles.",
     "descente": "Non décrite sur Mountain Project, à vérifier. Longueurs de 30 m au plus : la corde simple de 70 m suffirait pour des rappels relais par relais, si les relais sont équipés pour (déduction, à vérifier). Nœuds en bout de corde.",
@@ -34735,7 +34722,8 @@
       "Camptocamp : pas de fiche pour cette voie ; Parking des Contreforts (waypoint 397842), consulté le 23/12/2026",
       "FQME, tarifs des adhésions (https://fqme.qc.ca/2025/03/24/mise-a-jour-des-tarifs-de-nos-adhesions/), consulté le 23/12/2026",
       "Première ascension : Alexis Baudet-Roy, mai 2024 (MP)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "guidou-la-visite-guidou",
@@ -34769,9 +34757,7 @@
     "ambiance": "Basalte de très bonne qualité selon la FQME, au-dessus d'un grand champ de blocs, en forêt sauvage. Petits mouvements variés. À l'ombre lors des journées chaudes, mais peut rester mouillé une partie de la matinée après la pluie (MP).",
     "equipement": "equipee",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "4b équipé, relais sur scellements, pensé pour l'initiation à la grande voie : bien en dessous du niveau ; la vraie difficulté est l'accès routier.",
+    "statut": "faisable",
     "projet": "Canada",
     "approche": "De Rouyn-Noranda : route 101 (15 km), chemin Jason puis de l'Exploration (25 km), chemin forestier à gauche (2 km), stationnement à droite. PONT FERMÉ sur la rivière Mouilleuse : passer par Hébécourt (chemin de la Faune) ou Évain (chemin du Lac Flavrian), état inconnu (FQME). À pied : 30 m sur le chemin, sentier à gauche ; au champ de blocs, suivre les panneaux de la Caverne à gauche, 250 à 300 m, jusqu'au choix entre la voie et le contournement à pied (MP).",
     "descente": "Du sommet, un relais à droite permet un rappel d'une vingtaine de mètres jusqu'au pied des voies de la Caverne : la corde simple de 70 m suffit. Il arrive au milieu des voies : prévenir les grimpeurs avant de lancer la corde. Un sentier relie aussi le sommet au secteur Boomtown (200 à 250 m, décrit par MP dans le sens de la montée) : retour à pied sans doute possible, à vérifier.",
@@ -34801,6 +34787,7 @@
         "titre": "Topo du Guidou 2022 (FQME, PDF) – accès et secteur Boomtown, cette voie n'y est pas",
         "url": "https://fqme.qc.ca/wp-content/uploads/2022/08/GUIDOU_TOPO_NUMERIQUE2022.pdf"
       }
-    ]
+    ],
+    "envie": 1
   }
 ]
