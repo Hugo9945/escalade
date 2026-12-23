@@ -31358,5 +31358,1101 @@
       "Première ascension : Dan Tate et Barry Hagen, juillet 1965 (MP et C2C)"
     ],
     "envie": 2
+  },
+  {
+    "id": "grand-sentinel-south-face",
+    "nom": "Grand Sentinel – South Face",
+    "sous_titre": "Flèche de quartzite de Sentinel Pass, au-dessus de Paradise Valley ; « Normal Route » sur Camptocamp",
+    "massif": "Alberta (Canada)",
+    "secteur": "Parc national de Banff – Sentinel Pass (Grand Sentinel)",
+    "coordonnees": {
+      "lat": 51.34366,
+      "lon": -116.2314,
+      "repere": "Point GPS du Grand Sentinel sur Mountain Project, cohérent avec le sommet Camptocamp (à moins de 100 m)"
+    },
+    "parkings": [
+      {
+        "nom": "Moraine Parking (route fermée aux véhicules personnels : navette)",
+        "lat": 51.33019,
+        "lon": -116.18006,
+        "altitude": 1842
+      }
+    ],
+    "camptocamp": [
+      {
+        "titre": "Grand Sentinel : Normal Route",
+        "url": "https://www.camptocamp.org/routes/451688"
+      }
+    ],
+    "objectif": "Une aiguille isolée d'env. 120 m, avec une voie raide et exposée de 106 m en 4 longueurs. 5.8 maximum (≈ 5b) si on termine L4 par la variante facile de gauche (5.4) ; la sortie directe est cotée 5.9 (≈ 5c).",
+    "cotation_globale": "TD (C2C)",
+    "cotation_libre_max": "≈ 5b (5.8 US) ; 5c selon C2C",
+    "cotation_obligatoire": "5c (C2C)",
+    "engagement": "II (C2C). Pas de cotation d'engagement sur Mountain Project",
+    "hauteur": "106 m (350 ft)",
+    "nb_longueurs": "4",
+    "orientation": "S",
+    "duree": "1 jour",
+    "ambiance": "Quartzite raide et exposé, à bonnes prises. Avis partagés sur le rocher : bon, avec de très belles sections, selon un retour de 2025 ; selon C2C, seules les parties roses sont saines, avec énormément de blocs douteux et des strates pourries. MP demande aussi de se méfier des blocs instables.",
+    "equipement": "trad",
+    "cote_equipement": "P3",
+    "statut": "a_etudier",
+    "statut_suggere": "bientot",
+    "raison_suggestion": "5.8 raide et exposé sur coinceurs, avec un toit que certains trouvent plus dur, des blocs instables et une approche sous les chutes de pierres.",
+    "projet": "Canada",
+    "approche": "De Moraine Lake (navette), sentier de Larch Valley jusqu'à Sentinel Pass. DANGER, chutes de pierres et éboulis qui glissent : ne pas traverser à flanc depuis le col. Descendre le sentier côté Paradise Valley, dépasser en bas la traînée verticale de rochers gris et friables, et seulement ensuite monter vers la flèche (retour 2025). MP compte env. 10 min de plus par le sentier. Départ au petit col à gauche de la tour (C2C). Temps total : à vérifier.",
+    "descente": "En rappel dans la ligne, sur relais à spits, avec précaution à cause des blocs. MP indique une corde de 60 m : notre simple de 70 m suffit. Avec la double 2 × 60 m, on touche le sol depuis R3 (C2C). Retour par Sentinel Pass ; une cordée est redescendue par Paradise Valley pour éviter le col sous l'orage (C2C, 2013).",
+    "materiel": "MP : jeu standard du 0.3 au #4. Notre rack convient jusqu'au #3, en double (petits Aliens pour le 0.3). Manque : friend #4, jugé facultatif par un retour de 2025, mais utilisé en 2022. Dégaines alpines de 60 cm. Casque indispensable.",
+    "horaires": "Un retour de 2022 compte 3 h d'approche à cause des éboulis. Navettes à réserver : elles fixent l'heure de départ.",
+    "notes": "",
+    "longueurs": [
+      {
+        "titre": "South Face (cotations Mountain Project)",
+        "lignes": [
+          {
+            "n": "L1",
+            "cotation": "≈ 3a (5e degré facile)",
+            "longueur": 15,
+            "cheminement": "Partir derrière l'angle gauche, courte longueur jusqu'à une vire ; relais spité. C2C : 5.4, fissure-cheminée au rocher moyen."
+          },
+          {
+            "n": "L2",
+            "cotation": "≈ 5a (5.7)",
+            "longueur": 20,
+            "cheminement": "Fissures et mur jusqu'à une petite vire sous le grand dièdre orienté à droite ; relais spité. C2C : laisser un énorme bloc instable à gauche."
+          },
+          {
+            "n": "L3",
+            "cotation": "≈ 5b (5.8)",
+            "longueur": 30,
+            "cheminement": "Remonter le dièdre et passer le petit toit (crux) ; relais spité sur une vire. C2C : 5.9, gros bloc coincé et piton."
+          },
+          {
+            "n": "L4 directe",
+            "cotation": "≈ 5c (5.9)",
+            "longueur": 25,
+            "cheminement": "Fissures droit au-dessus du relais jusqu'au sommet. C2C : 5.10-, sortie à gauche par une cheminée très pourrie."
+          },
+          {
+            "n": "L4 variante",
+            "cotation": "≈ 4a (5.4)",
+            "longueur": 30,
+            "cheminement": "Version plus facile, qui part à gauche (MP)."
+          }
+        ]
+      }
+    ],
+    "strategie": [
+      "Choisir à l'avance la variante de gauche en L4 (5.4) : la directe est en 5.9 et dépasse le 5.8 affiché. C2C cote plus dur que MP : L3 en 5.9, L4 en 5.10-.",
+      "Accès : Moraine Lake Road est fermée toute l'année aux véhicules personnels. Navettes Parcs Canada ou transporteurs autorisés, de juin à mi-octobre ; réserver tôt.",
+      "Grizzlis : souvent en été, Parcs Canada impose des groupes de 4 minimum à Larch Valley et Sentinel Pass, donc sur l'approche. À deux, c'est bloquant : vérifier les dates avant de réserver.",
+      "Partir avec une météo sûre (foudre tombée à moins de 200 m en 2013). Névés en début de saison : C2C juge alors le piolet utile, nous n'en avons pas."
+    ],
+    "retex": [
+      "29/09/2025 (MP) : cotation jugée plutôt généreuse ; nombreuses chutes de pierres vues en descendant du col ; navette très difficile à obtenir, ouverture des places 48 h avant, à 8 h.",
+      "19/08/2025 (MP) : un jeu simple du 0.3 au #3 suffit si on est à l'aise, sinon doubler du 0.5 au #2 ; toit en 5.8, le reste 5.6-5.7 bien protégé.",
+      "01/08/2022 (MP) : toit ressenti « plutôt 5.10 », sur un seul mouvement ; un jeu simple jusqu'au #4 n'a pas suffi ; gros blocs tombant pendant l'approche.",
+      "01/08/2013 (C2C) : belle aiguille, grimpe très raide, mais blocs instables jugés « aux frontières du dangereux »."
+    ],
+    "images": [],
+    "sources": [
+      "Mountain Project, voie 107256605 (https://www.mountainproject.com/route/107256605/south-face), consultée le 23/12/2026",
+      "Mountain Project, secteurs Grand Sentinel (https://www.mountainproject.com/area/107256601/grand-sentinel) et Sentinel Pass, consultés le 23/12/2026",
+      "Commentaires Mountain Project (jusqu'au 29/09/2025)",
+      "Camptocamp, itinéraire 451688, sortie 451745 et point d'accès 239726, consultés le 23/12/2026",
+      "Parcs Canada, Lake Louise et Moraine Lake (https://parks.canada.ca/pn-np/ab/banff/visit/les10-top10/louise), consulté le 23/12/2026",
+      "Première ascension : inconnue (MP)",
+      "Parcs Canada, guide du Mount Temple (https://pc.gc.ca/en/pn-np/ab/banff/activ/escalade-scrambling/temple), via une recherche web du 23/12/2026 : groupes de 4 minimum"
+    ]
+  },
+  {
+    "id": "tower-of-babel-mutch-mckay-route",
+    "nom": "Tower of Babel – Mutch/McKay Route",
+    "sous_titre": "Face nord-ouest, au-dessus de Moraine Lake ; anciennement « Linear Route » ou « North Buttress »",
+    "massif": "Alberta (Canada)",
+    "secteur": "Parc national de Banff – Valley of the Ten Peaks (Tower of Babel)",
+    "coordonnees": {
+      "lat": 51.32726,
+      "lon": -116.1715,
+      "repere": "Point GPS de la Tower of Babel sur Mountain Project, à env. 280 m du sommet Camptocamp ; pied exact à vérifier"
+    },
+    "parkings": [
+      {
+        "nom": "Moraine Parking (route fermée aux véhicules personnels : navette)",
+        "lat": 51.33019,
+        "lon": -116.18006,
+        "altitude": 1842
+      }
+    ],
+    "camptocamp": [
+      {
+        "titre": "Tower of Babel : Voie McKay",
+        "url": "https://www.camptocamp.org/routes/671494"
+      }
+    ],
+    "objectif": "Gravir la tour qui domine Moraine Lake (2222 m) : 368 m en 7 longueurs, 5.8 maximum (≈ 5b), dans un cadre alpin superbe. Une longue partie facile (L6) mène au ressaut final, en 5.8.",
+    "cotation_globale": "D (C2C)",
+    "cotation_libre_max": "≈ 5b (5.8 US)",
+    "cotation_obligatoire": "",
+    "engagement": "Grade III (échelle US : durée/engagement). Retraite en rappel avec corde double seulement",
+    "hauteur": "368 m (1215 ft)",
+    "nb_longueurs": "7 (6 sur C2C)",
+    "orientation": "NO",
+    "duree": "1 jour",
+    "ambiance": "Quartzite à bonnes prises, globalement de bonne qualité, mais assez mauvais dans certaines longueurs : ne rien faire tomber. Face froide et ventée, sauf les jours les plus chauds. Voie fréquentée, surtout le week-end (MP). Un retour C2C de 2014 y trouvait « un petit parfum d'aventure ».",
+    "equipement": "semi",
+    "cote_equipement": "P2+",
+    "statut": "a_etudier",
+    "statut_suggere": "bientot",
+    "raison_suggestion": "5.8 sur coinceurs dès le bas et encore dans la dernière longueur, 368 m en ambiance alpine, rocher parfois instable et descente raide.",
+    "projet": "Canada",
+    "approche": "De Moraine Lake (navette), env. 30 min selon C2C. Suivre le sentier de Consolation Lakes, puis les cairns sous l'éboulis, jusque sous un petit ravin peu marqué, à l'aplomb du point le plus bas du mur ; monter alors presque droit (retour 2022). Monter plus tôt, à droite, est plus instable. Sur la vire horizontale, suivre la sente env. 40 m vers la gauche : départ au dernier arbre important. Selon Hamish Mutch, la voie part du point le plus bas de la face, sans remonter le grand couloir.",
+    "descente": "À pied, sans rappel décrit. Du sommet, suivre les énormes cairns vers le sud-est et franchir le mur raide à l'endroit le plus court (5.2, ≈ 3b). Continuer dans la même direction, puis une sente vers le sud-sud-ouest mène à un petit col. Descendre le couloir raide et instable, sur une sente qui s'améliore, jusqu'au début de la vire horizontale (MP). C2C signale beaucoup de rochers instables.",
+    "materiel": "Un jeu du 0.4 au #3, avec le 0.75 au #2 en double ; un retour ajoute le 0.3. 10 à 14 dégaines longues. Notre rack convient (12 alpines, 21 dégaines, petits Aliens pour le 0.3). Prendre la corde double 2 × 60 m, conseillée pour le tirage et la retraite : la simple de 70 m ne suffit pas pour descendre toutes les longueurs. Casque.",
+    "horaires": "Approche env. 30 min (C2C) ; temps de montée et de descente non donnés.",
+    "notes": "",
+    "longueurs": [
+      {
+        "titre": "Mutch/McKay Route (Mountain Project)",
+        "lignes": [
+          {
+            "n": "L1",
+            "cotation": "≈ 4c (5.6)",
+            "longueur": 34,
+            "cheminement": "Court dièdre orienté à droite, traverser à gauche vers un dièdre plus marqué, puis fissure jusqu'à une large vire ; relais spité. Hamish Mutch annonce un « solide 5.8 », C2C 5.7."
+          },
+          {
+            "n": "L2",
+            "cotation": "≈ 5a (5.7)",
+            "longueur": 43,
+            "cheminement": "À gauche sur la vire (env. 9 m, petit cairn), blocs, puis dalle à fissures verticales peu profondes ; revenir à droite au relais spité, sous un petit toit."
+          },
+          {
+            "n": "L3",
+            "cotation": "≈ 5b (5.8)",
+            "longueur": 76,
+            "cheminement": "À droite, puis droit sur bonnes prises (3 spits). Terrain facile ensuite : relais intermédiaire à construire, ou corde tendue, jusqu'au relais spité sous une cheminée noire."
+          },
+          {
+            "n": "L4",
+            "cotation": "≈ 5a (5.7)",
+            "longueur": 46,
+            "cheminement": "Rainure noire, itinéraire évident ; relais spité confortable. Le dièdre blanc à gauche mène au même point."
+          },
+          {
+            "n": "L5",
+            "cotation": "≈ 4c (5.6)",
+            "longueur": 30,
+            "cheminement": "Un peu à droite, puis les faiblesses évidentes ; à gauche sous une fissure large, petit surplomb, vire boisée et relais spité."
+          },
+          {
+            "n": "L6",
+            "cotation": "≈ 3a (5.0)",
+            "longueur": 91,
+            "cheminement": "Sente en haut à gauche, rampe évidente à droite jusqu'à une grande vire, puis quelques pas faciles à gauche jusqu'au ressaut final. Relais à construire."
+          },
+          {
+            "n": "L7",
+            "cotation": "≈ 5b (5.8)",
+            "longueur": 58,
+            "cheminement": "Du bout gauche de la vire, fissures et fente jusque sous un toit ; le contourner à droite, revenir à gauche dans un dièdre raide penché à droite. Relais à construire."
+          }
+        ]
+      }
+    ],
+    "strategie": [
+      "Grizzlis : MP signale que Parcs Canada impose des groupes de 4 ou plus sur le sentier de Consolation Lakes, donc sur l'approche. À deux, c'est bloquant : vérifier dates et règles avant de réserver.",
+      "Accès : Moraine Lake Road est fermée toute l'année aux véhicules personnels. Navettes Parcs Canada ou transporteurs autorisés, de juin à mi-octobre ; réserver tôt et noter l'heure du retour.",
+      "L1 est affichée 5.6, mais Hamish Mutch, l'un des ouvreurs, la dit en 5.8 : s'attendre à du dur dès le départ.",
+      "L3 (76 m) et L6 (91 m) dépassent la corde : prévoir un relais sur coinceurs plutôt que la corde tendue. L7 (58 m) utilise presque toute la double de 60 m."
+    ],
+    "retex": [
+      "19/09/2022 (MP) : suivre le sentier et les cairns sous l'éboulis plutôt que le chemin des topos ; beaucoup d'emplacements pour un 0.3.",
+      "21/08/2018 (MP) : bonne première grande voie des Rocheuses ; longueurs solides et longueurs instables.",
+      "24/08/2014 (C2C) : rocher bon à très bon, un peu de recherche d'itinéraire, peu de points et relais à construire (MP signale depuis des relais spités sur L1 à L5)."
+    ],
+    "images": [],
+    "sources": [
+      "Mountain Project, voie 109255227 (https://www.mountainproject.com/route/109255227/mutchmckay-route), consultée le 23/12/2026",
+      "Mountain Project, secteur Tower of Babel (https://www.mountainproject.com/area/109255216/tower-of-babel), consulté le 23/12/2026",
+      "Commentaires Mountain Project (jusqu'au 19/09/2022)",
+      "Camptocamp, itinéraire 671494, sortie 671499 et point d'accès 239726, consultés le 23/12/2026",
+      "Parcs Canada, Lake Louise et Moraine Lake (https://parks.canada.ca/pn-np/ab/banff/visit/les10-top10/louise), consulté le 23/12/2026",
+      "Première ascension : Hamish Mutch et Lloyd McKay, date non donnée (MP)"
+    ]
+  },
+  {
+    "id": "wiwaxy-peak-grassi-ridge",
+    "nom": "Wiwaxy Peak – Grassi Ridge",
+    "sous_titre": "Longue arête de quartzite au-dessus de Lake O'Hara",
+    "massif": "Colombie-Britannique (Canada)",
+    "secteur": "Parc national Yoho – Lake O'Hara (Wiwaxy Peak)",
+    "coordonnees": {
+      "lat": 51.36668,
+      "lon": -116.3284,
+      "repere": "Point GPS de Wiwaxy Peak, repris sur la page de la voie Mountain Project ; pied exact à vérifier"
+    },
+    "parkings": [],
+    "camptocamp": [],
+    "objectif": "La voie la plus parcourue de Wiwaxy Peak (MP) : env. 300 m en 12 longueurs, 5.7 maximum (≈ 5a) mais PG13, avec une vue exceptionnelle sur Lake O'Hara. Faisable dans la journée, de bus à bus.",
+    "cotation_globale": "",
+    "cotation_libre_max": "≈ 5a (5.7 PG13 US)",
+    "cotation_obligatoire": "",
+    "engagement": "Grade III (échelle US : durée/engagement) ; PG13 = protection parfois espacée, chute potentiellement méchante",
+    "hauteur": "env. 303 m (1000 ft)",
+    "nb_longueurs": "12",
+    "orientation": "",
+    "duree": "1 jour",
+    "ambiance": "Départ en cheminée et dièdre sur deux longueurs, puis arête : ressauts raides séparés par des vires. Quartzite plutôt bon pour les Rocheuses, avec des bandes de schiste instables entre les ressauts. Crux aux deux tiers : mur raide sur un pilier exposé, protégé par des pitons et un spit.",
+    "equipement": "trad",
+    "cote_equipement": "",
+    "statut": "a_etudier",
+    "statut_suggere": "bientot",
+    "raison_suggestion": "Cotation dans le niveau, mais PG13, 12 longueurs en ambiance alpine et rocher instable par endroits ; une cordée a renoncé en 08/2025.",
+    "projet": "Canada",
+    "approche": "Navette jusqu'à Lake O'Hara. Le petit pont de Cataract Brook, près du camping, n'existe plus (retour 07/2025) : passer par le grand pont côté lodge, tourner aussitôt à gauche et longer le ruisseau vers l'aval, env. 400 m depuis la sortie du lac, jusqu'au couloir d'avalanche à droite. Sente cairnée peu marquée, puis barre rocheuse à franchir avec des pas exposés sans corde. Départ : un spit brillant au pied d'une grande cheminée. Env. 1 h (retour 08/2025).",
+    "descente": "Du sommet, suivre les cairns jusqu'aux rappels : 4 ou 5 selon la page MP, 3 plus un court ressaut selon un retour de 08/2025. Ensuite, sentier de grimpeurs cairné, dans les arbres entre les deux ravins, puis sentier du lac jusqu'au bus. Env. 2 h. Longueur des rappels non donnée : MP conseille une corde de 60 m, donc notre simple de 70 m devrait suffire. Une retraite depuis le bas a demandé 3 rappels sur corde double.",
+    "materiel": "Un jeu de friends du 0.3 au #3, des nuts, une corde de 60 m (MP). Notre rack convient (petits Aliens pour le 0.3). Corde double 2 × 60 m conseillée pour pouvoir faire demi-tour ; dégaines alpines contre le tirage. Casque.",
+    "horaires": "9 h au total en 08/2025 : 1 h d'approche, 6 h de voie, 2 h de descente. À caler sur les horaires de la navette.",
+    "notes": "",
+    "longueurs": [],
+    "strategie": [
+      "Accès : navette de Lake O'Hara sur réservation à l'avance (en 2026 : du 19 juin au 4 octobre). Camping aussi sur réservation, et refuge du club alpin (MP). Dormir sur place évite de courir après le bus.",
+      "L1 et L2 sont un bon test : rocher instable et protections rares selon la cordée qui a renoncé. Si ça ne va pas, faire demi-tour là, avec la corde double.",
+      "Itinéraire : rester au plus près de l'arête. Relais presque tous sur spits ou pitons si on est dans la voie ; ne pas en trouver est un signe d'erreur.",
+      "Éviter de grimper sous une autre cordée (pierres) et choisir une météo sûre : la voie est longue. Neige fréquente dans un petit ravin de l'approche, facile à traverser en chaussures (MP)."
+    ],
+    "retex": [
+      "22/08/2025 (MP) : 9 h au total, corde de 60 m et jeu standard jusqu'au #3 ; facile à protéger, points en place là où c'est dur ou mauvais ; L3 juste à droite de l'arête, dièdre raide en 5.7.",
+      "12/08/2025 (MP) : demi-tour. L1 instable et peu protégée, gros bloc tombé vers la cordée, L2 « épicée » avec sortie sur mauvais rocher ; trop lents, 3 rappels sur corde double.",
+      "09/07/2025 (MP) : crux en L7, avec un piton décisif aux deux tiers ; L9 coupée en deux grâce à un relais récent ; fort tirage ; sangle et maillon ajoutés au 1er rappel."
+    ],
+    "images": [],
+    "sources": [
+      "Mountain Project, voie 113483717 (https://www.mountainproject.com/route/113483717/grassi-ridge), consultée le 23/12/2026",
+      "Mountain Project, secteur Wiwaxy Peak (https://www.mountainproject.com/area/113483708/wiwaxy-peak), consulté le 23/12/2026",
+      "Commentaires Mountain Project (jusqu'au 22/08/2025)",
+      "Parcs Canada, Lake O'Hara (https://parks.canada.ca/pn-np/bc/yoho/activ/randonnee-hike/ohara/visit), consulté le 23/12/2026",
+      "Camptocamp : aucune fiche trouvée (recherches « Grassi Ridge » et « Wiwaxy » le 23/12/2026)",
+      "Première ascension : B. Greenwood, P. Johnson et D. Vockeroth, 1962 (MP)"
+    ]
+  },
+  {
+    "id": "guides-rock-cheese-grater",
+    "nom": "Guides Rock – Cheese Grater",
+    "sous_titre": "Voie équipée en dalle, ligne de spits la plus à gauche du secteur (Mt. Cory)",
+    "massif": "Alberta (Canada)",
+    "secteur": "Parc national de Banff – Mt. Cory (Take it for Granite)",
+    "coordonnees": {
+      "lat": 51.17364,
+      "lon": -115.69465,
+      "repere": "Point GPS du secteur Take it for Granite, repris sur la page de la voie Mountain Project (à vérifier)"
+    },
+    "parkings": [],
+    "camptocamp": [],
+    "objectif": "Grande voie courte, entièrement équipée : 106 m en 4 longueurs, 5.8 maximum (≈ 5b), sur un calcaire très adhérent. Une cordée l'a trouvée vide un jour d'attente dans Aftonroe (MP, 2018).",
+    "cotation_globale": "",
+    "cotation_libre_max": "≈ 5b (5.8 US)",
+    "cotation_obligatoire": "",
+    "engagement": "Voie équipée, descente en rappel dans la voie. Pas de cotation d'engagement sur MP",
+    "hauteur": "106 m (350 ft)",
+    "nb_longueurs": "4 (certaines enchaînables)",
+    "orientation": "",
+    "duree": "",
+    "ambiance": "Belle dalle de calcaire très adhérente, avec des réglettes. Au Mt. Cory, le rocher peut être très tranchant par endroits (MP).",
+    "equipement": "equipee",
+    "cote_equipement": "",
+    "statut": "a_etudier",
+    "statut_suggere": "faisable",
+    "raison_suggestion": "5.8 entièrement équipé et court, avec des spits bien placés selon un retour ; mais trois longueurs sur quatre sont en 5.8, au maximum de notre niveau.",
+    "projet": "Canada",
+    "approche": "Se garer sur l'aire (point de vue) côté sud de la Bow Valley Parkway, à env. 3 km de la bifurcation, avant la séparation de la route en venant de Canmore. Une sente peu marquée monte au secteur Take it for Granite (MP). La voie part env. 10 m à gauche d'Aftonroe et un peu plus bas ; relais sur un seul spit au pied. Temps de marche non donné.",
+    "descente": "En rappel dans la voie (MP). Longueur des rappels non précisée ; les longueurs font 30 m au plus, donc notre corde simple de 70 m suffit relais par relais. Nœuds en bout de corde. Autre option donnée par MP : après L4, continuer en haut à droite pour rejoindre Aftonroe.",
+    "materiel": "Dégaines seulement ; nombre non précisé sur MP. Notre matériel convient : 33 dégaines, corde simple de 70 m. Casque.",
+    "horaires": "",
+    "notes": "",
+    "longueurs": [
+      {
+        "titre": "Cheese Grater",
+        "lignes": [
+          {
+            "n": "L1",
+            "cotation": "≈ 5b (5.8)",
+            "longueur": 25,
+            "cheminement": "Départ sur un relais à un seul spit."
+          },
+          {
+            "n": "L2",
+            "cotation": "≈ 5a (5.7)",
+            "longueur": 20,
+            "cheminement": ""
+          },
+          {
+            "n": "L3",
+            "cotation": "≈ 5b (5.8)",
+            "longueur": 30,
+            "cheminement": "Part vers la droite, jusqu'à un dièdre avec une fissure à mains ; 1er spit difficile à voir, le 2e est caché (retour 2018)."
+          },
+          {
+            "n": "L4",
+            "cotation": "≈ 5b (5.8)",
+            "longueur": 30,
+            "cheminement": ""
+          }
+        ]
+      }
+    ],
+    "strategie": [
+      "Fermeture de la Bow Valley Parkway aux véhicules à moteur du 30 avril au 25 juin et du 1er septembre au 6 octobre ; vélos interdits de 20 h à 8 h pendant ces périodes (MP, dates à vérifier). Viser juillet-août ou après le 6 octobre.",
+      "En L3, bien repérer les deux premiers spits avant de quitter le relais.",
+      "Droits d'entrée du parc national de Banff : non décrits sur MP, à vérifier."
+    ],
+    "retex": [
+      "23/07/2026 (MP) : très belle dalle, rocher superbe, vivement recommandée.",
+      "07/09/2018 (MP) : personne dans la voie alors qu'on attendait dans Aftonroe ; spits et relais en bon état, points bien placés."
+    ],
+    "images": [],
+    "sources": [
+      "Mountain Project, voie 111867128 (https://www.mountainproject.com/route/111867128/cheese-grater), consultée le 23/12/2026",
+      "Mountain Project, secteurs Mt. Cory (https://www.mountainproject.com/area/107321847/mt-cory) et Take it for Granite (https://www.mountainproject.com/area/107321851/take-it-for-granite), consultés le 23/12/2026",
+      "Commentaires Mountain Project (jusqu'au 23/07/2026)",
+      "Camptocamp : aucune fiche trouvée (recherches « Cheese Grater » et « Guides Rock » le 23/12/2026)",
+      "Première ascension : Fagan et Garbert, 1995 (MP)"
+    ]
+  },
+  {
+    "id": "nanny-goat-deception",
+    "nom": "Nanny Goat – Deception",
+    "sous_titre": "Rampe et dalles mi-spits mi-coinceurs, avec la sortie moderne (L9 et L10)",
+    "massif": "Alberta (Canada)",
+    "secteur": "Bow Valley – Nanny Goat",
+    "coordonnees": {
+      "lat": 51.09308,
+      "lon": -115.13463,
+      "repere": "Point GPS du secteur Nanny Goat, repris sur la page de la voie Mountain Project (à vérifier)"
+    },
+    "parkings": [],
+    "camptocamp": [],
+    "objectif": "Longue voie en 10 longueurs courtes (8 en les enchaînant) : 5.5-5.6 presque partout, puis une dernière longueur en 5.8 (≈ 5b) équipée. Relais spités. La fiche décrit seulement la sortie moderne par L9 et L10, pas la fin d'origine de 1975.",
+    "cotation_globale": "",
+    "cotation_libre_max": "≈ 5b (5.8 US)",
+    "cotation_obligatoire": "",
+    "engagement": "Pas de Grade ni de mention R/PG13 sur MP. Points espacés sur les rampes (2 spits par longueur dans L4 à L7), presque impossibles à compléter avec des coinceurs ; « déconseillé aux débutants » (MP).",
+    "hauteur": "env. 245 m (804 ft) : somme des longueurs, hauteur non donnée sur MP",
+    "nb_longueurs": "10 (8 en enchaînant L4+L5 et L6+L7)",
+    "orientation": "E",
+    "duree": "",
+    "ambiance": "Calcaire, bon rocher « pour les Rocheuses » (MP). Dalles, grande rampe à gauche avec une traversée exposée, puis dièdre et mur raide pour finir. Soleil tôt le matin, ombre dès le début d'après-midi : il y fait vite froid, veste conseillée sauf en août.",
+    "equipement": "semi",
+    "cote_equipement": "",
+    "statut": "a_etudier",
+    "statut_suggere": "bientot",
+    "raison_suggestion": "La dernière longueur en 5.8 est bien équipée (6 spits), mais la voie compte 10 longueurs, avec des rampes soutenues où les points sont espacés.",
+    "projet": "Canada",
+    "approche": "Peu décrite sur MP : le départ est dans un renfoncement avec beaucoup de gros arbres morts ; chercher deux spits sur une dalle, sous la base du Nanny Goat Buttress. Itinéraire depuis la route, parking et temps de marche : non décrits, à vérifier (Nanny Goat est le contrefort voisin de Kid Goat).",
+    "descente": "À pied, pas de rappel prévu. Après L10, env. 20 m de marche-escalade facile tout droit jusqu'au sentier de descente : une trace peu marquée qui rejoint la descente habituelle de Kid Goat (MP). Rappels dans la voie non décrits : une retraite est à étudier avant de partir.",
+    "materiel": "6 dégaines, 6 dégaines alpines dont au moins une sangle triple et une double, quelques nuts et friends de très petit à 3 pouces ; une corde simple suffit (MP). Notre rack convient : corde simple 70 m, sangles de 120 et 180 cm. Casque.",
+    "horaires": "",
+    "notes": "",
+    "longueurs": [
+      {
+        "titre": "Deception, sortie moderne",
+        "lignes": [
+          {
+            "n": "L1",
+            "cotation": "≈ 4c (5.6)",
+            "longueur": 30,
+            "cheminement": "Départ sur un relais 2 spits. Dalle à gauche, brèche dans l'arête, puis rampe à droite après 2 spits côte à côte. Relais sous un gros bloc. Coinceurs nécessaires."
+          },
+          {
+            "n": "L2",
+            "cotation": "≈ 4c (5.6)",
+            "longueur": 25,
+            "cheminement": "Contourner le bloc par la gauche, dièdre peu marqué avec fissures intermittentes, 2 spits, retour à droite dans le dièdre. Bonne vire. Coinceurs nécessaires."
+          },
+          {
+            "n": "L3",
+            "cotation": "≈ 4c (5.6)",
+            "longueur": 30,
+            "cheminement": "7 spits en haut à droite, puis brèche dans la nervure à gauche ; plus raide en haut, très bonnes prises. Relais juste après la brèche."
+          },
+          {
+            "n": "L4+L5",
+            "cotation": "≈ 4b à 4c (5.5-5.6)",
+            "longueur": 40,
+            "cheminement": "Rampe à gauche : 2 spits, relais, 2 spits. Très soutenu dès le premier passage raide. À enchaîner."
+          },
+          {
+            "n": "L6+L7",
+            "cotation": "≈ 4b à 4c (5.5-5.6)",
+            "longueur": 35,
+            "cheminement": "Rampe jusqu'au relais sous un mur vertical : y mettre une très longue sangle, descendre env. 3 m, traverser le couloir, spit (passer un peu à gauche), puis rampe. À enchaîner."
+          },
+          {
+            "n": "L8",
+            "cotation": "≈ 4b (5.5)",
+            "longueur": 20,
+            "cheminement": "Tout droit, facile (2 spits, 1 piton), jusqu'à une rampe d'éboulis ; relais de l'autre côté."
+          },
+          {
+            "n": "L9",
+            "cotation": "≈ 4b (5.5)",
+            "longueur": 35,
+            "cheminement": "Marcher env. 20 m sur la rampe d'éboulis, puis dalles faciles en haut à droite (2 spits)."
+          },
+          {
+            "n": "L10",
+            "cotation": "≈ 5b (5.8)",
+            "longueur": 30,
+            "cheminement": "À droite vers un dièdre ouvert à droite (pas « délicat » en haut), puis à gauche et mur raide sur petites prises (crux). 6 spits."
+          }
+        ]
+      }
+    ],
+    "strategie": [
+      "Partir tôt : face est, à l'ombre dès le début d'après-midi.",
+      "Prévoir les coinceurs pour L1 et L2 ; ailleurs, presque tout repose sur les spits (MP).",
+      "Préparer la grande sangle avant L6-L7 : le passage descend de 3 m puis traverse un couloir, le tirage et la protection du second comptent.",
+      "Accès : la page voisine de Kid Goat signale un ancien accès sur terrain privé et des engins autour de la décharge ; consulter climbalberta.ca avant de partir."
+    ],
+    "retex": [
+      "19/09/2024 (MP) : très belle position, bien exposée, excellent rocher ; L10 et la traversée (L5 ?) superbes. Cordée arrivée là par erreur en cherchant « Horn to be wild ».",
+      "28/08/2024 (MP) : traversée de L5 mémorable ; L4+L5 et L6+L7 enchaînées sans souci avec des dégaines alpines."
+    ],
+    "images": [],
+    "sources": [
+      "Mountain Project, voie 119130769 (https://www.mountainproject.com/route/119130769/deception), consultée le 23/12/2026",
+      "Mountain Project, secteur Nanny Goat (https://www.mountainproject.com/area/110913799/nanny-goat), consulté le 23/12/2026",
+      "Commentaires Mountain Project (jusqu'au 19/05/2025)",
+      "Mountain Project, voie voisine Twilight Zone, pour les accès (https://www.mountainproject.com/route/112803721/twilight-zone), consultée le 23/12/2026",
+      "Camptocamp : aucune fiche trouvée (recherches « Nanny Goat » et « Deception » le 23/12/2026)",
+      "Première ascension : T. Jones et C. Perry, 1975, sans les deux longueurs de la sortie moderne (MP)",
+      "Type « semi-équipée » : déduit de la description MP (coinceurs nécessaires seulement en L1 et L2) ; MP classe la voie « Trad »"
+    ]
+  },
+  {
+    "id": "kid-goat-buttress-twilight-zone",
+    "nom": "Kid Goat Buttress – Twilight Zone",
+    "sous_titre": "Quatre longueurs à droite de « Tree Island », départ sous une petite grotte",
+    "massif": "Alberta (Canada)",
+    "secteur": "Bow Valley – Kid Goat Buttress",
+    "coordonnees": {
+      "lat": 51.08231,
+      "lon": -115.12814,
+      "repere": "Point GPS du secteur Kid Goat Buttress, repris sur la page de la voie Mountain Project (à vérifier)"
+    },
+    "parkings": [],
+    "camptocamp": [],
+    "objectif": "Classique courte de 1975, rééquipée en partie : 4 longueurs de dalles, petits toits et une belle fissure à doigts et à mains (L2). Bonne première voie sur le calcaire des Rocheuses pour l'escalade, mais l'approche est raide et les cotations sont jugées sévères.",
+    "cotation_globale": "",
+    "cotation_libre_max": "≈ 5a (5.7 US)",
+    "cotation_obligatoire": "",
+    "engagement": "Grade II (échelle US : durée/engagement). Pas de mention R/PG13 sur MP.",
+    "hauteur": "env. 139 m (460 ft)",
+    "nb_longueurs": "4",
+    "orientation": "E",
+    "duree": "1/2 journée",
+    "ambiance": "Calcaire : de bonne qualité dans la voie selon MP, moyen à médiocre ailleurs sur la paroi. Dalles faciles coupées de petits toits, fissure et dièdre en L2. Soleil le matin ; sèche plus lentement que Yamnuska, à tenter à partir d'avril. Décharge et engins bruyants en semaine.",
+    "equipement": "trad",
+    "cote_equipement": "",
+    "statut": "a_etudier",
+    "statut_suggere": "faisable",
+    "raison_suggestion": "4 longueurs en 5.7 maximum, relais spités et protection complétable avec notre rack ; mais cotations jugées sévères et approche raide avec des pierres instables.",
+    "projet": "Canada",
+    "approche": "Éviter l'accès court par l'ouest de la décharge (engins en semaine) et l'ancien accès sur terrain privé : passer par l'est, plus long mais plus sûr (MP). Fin raide. Avis opposés : 25 min en restant à droite au premier Y (2025), ou 1 h 30 avec pierriers instables et arbres couchés (2025). Départ sous une petite grotte, « TWZ » marqué sur le rocher, juste à droite de l'îlot d'arbres (Tree Island).",
+    "descente": "En rappel : une corde de 60 m suffit selon MP, donc notre simple de 70 m aussi. À vérifier sur place : L3 fait 40 m, plus que les 35 m d'un rappel sur 70 m ; repérer les relais intermédiaires en montant, faire des nœuds en bout de corde, ou prendre la double 2 × 60 m pour la marge. Descente à pied possible, mais raide, glissante et pleine de pierres instables selon un retour de 2025.",
+    "materiel": "Petit rack : quelques petits friends jusqu'au #1 pour L2, le reste sur spits et pitons (MP). Un grimpeur conseille du 0.4 au 2 et des nuts si on n'aime pas les points espacés. Notre rack convient. Casque indispensable (pierres).",
+    "horaires": "Approche : de 25 min à 1 h 30 selon les retours MP.",
+    "notes": "",
+    "longueurs": [
+      {
+        "titre": "Twilight Zone (cotations MP)",
+        "lignes": [
+          {
+            "n": "L1",
+            "cotation": "≈ 4b (5.5)",
+            "longueur": 35,
+            "cheminement": "Escalade facile et sinueuse jusqu'au relais à chaînes ; le topo TABVAR place ce relais à côté d'une grotte."
+          },
+          {
+            "n": "L2",
+            "cotation": "≈ 4c (5.6)",
+            "longueur": 30,
+            "cheminement": "Dièdre et fissures, puis belle fissure à doigts et à mains. Coinceurs nécessaires. Variante à gauche ou à droite. Crux selon un commentaire de 2025."
+          },
+          {
+            "n": "L3",
+            "cotation": "≈ 4c (5.6)",
+            "longueur": 40,
+            "cheminement": "Dalle, toit, dalle, toit. Crux selon MP. Au 2e toit (vieux relais, piton) : redescendre un peu et passer le bombement à droite, nettement plus facile."
+          },
+          {
+            "n": "L4",
+            "cotation": "≈ 4b (5.5)",
+            "longueur": 35,
+            "cheminement": "Encore une dalle et un toit faciles, puis marche jusqu'au relais à chaînes."
+          }
+        ]
+      }
+    ],
+    "strategie": [
+      "Compter un cran de plus que les cotations par longueur : un retour de 2025 donne 5.6, 5.7, 5.7+ et 5.6. MP classe d'ailleurs la voie 5.7, alors que ses longueurs sont décrites en 5.6 maximum.",
+      "Crux annoncé en L3 par MP, en L2 par un commentaire de 2025 : garder de la marge pour les deux.",
+      "Bien suivre l'approche (à droite au premier Y) : couper trop tôt dans la pente semble expliquer les mauvais retours.",
+      "Éviter les rappels si une cordée est dessous (pierres) ; le dimanche, la décharge est fermée et c'est plus calme."
+    ],
+    "retex": [
+      "05/09/2025 (MP) : crux en L2 ; L3 est une des plus belles longueurs de ce niveau pour ce grimpeur ; approche en 25 min ; rappels sans faire tomber de pierres.",
+      "20/07/2025 (MP) : cotations « super sandbagged » (très sévères), approche « brutale » de 1 h 30, pierres instables à la montée comme à la descente à pied ; la voie elle-même a plu."
+    ],
+    "images": [],
+    "sources": [
+      "Mountain Project, voie 112803721 (https://www.mountainproject.com/route/112803721/twilight-zone), consultée le 23/12/2026",
+      "Mountain Project, secteur Kid Goat Buttress (https://www.mountainproject.com/area/105933009/kid-goat-buttress), consulté le 23/12/2026",
+      "Commentaires Mountain Project (jusqu'au 05/09/2025)",
+      "TABVAR, topo « Tree Island Routes at Kid Goat » (PDF gratuit), consulté le 23/12/2026",
+      "Camptocamp : aucune fiche trouvée (recherches « Kid Goat » et « Twilight Zone » le 23/12/2026)",
+      "Première ascension : K. Bridgens et T. Jones, 1975 (MP)"
+    ],
+    "topos": [
+      {
+        "titre": "Kid Goat – Tree Island (TABVAR, PDF)",
+        "url": "https://topos.tabvar.org/sites/default/files/kid_goat_topo%5B1%5D.pdf"
+      }
+    ]
+  },
+  {
+    "id": "koch-creek-ambrosia",
+    "nom": "Koch Creek – Ambrosia",
+    "sous_titre": "Grande dalle de granite au-dessus de la vallée, départ « haut » ou « bas »",
+    "massif": "Colombie-Britannique (Canada)",
+    "secteur": "West Kootenay – Slocan Valley, Koch Creek",
+    "coordonnees": {
+      "lat": 49.63284,
+      "lon": -117.83539,
+      "repere": "Coordonnées de la voie et du sous-secteur Ambrosia sur Mountain Project ; le point du secteur Koch Creek (49.54052, -117.64624) est à env. 17 km : position à vérifier avant de partir"
+    },
+    "parkings": [],
+    "camptocamp": [],
+    "objectif": "Voie de dalle « facile et classique » dans un coin tranquille : 5 longueurs, la première en 5.8 (≈ 5b) sur spits, puis 5.7 et moins. Relais spités et descente en rappel.",
+    "cotation_globale": "",
+    "cotation_libre_max": "≈ 5b (5.8 US ; 5.8+ par le départ bas)",
+    "cotation_obligatoire": "",
+    "engagement": "Pas de Grade ni de mention R/PG13 sur MP. Un commentaire signale de longues distances sans protection en terrain facile entre les spits.",
+    "hauteur": "env. 159 m (525 ft)",
+    "nb_longueurs": "5",
+    "orientation": "",
+    "duree": "",
+    "ambiance": "Granite, grande dalle qui domine la vallée ; escalade en adhérence, avec une courte fissure (L3) et une longue écaille fine (L4). Secteur en général très calme.",
+    "equipement": "trad",
+    "cote_equipement": "",
+    "statut": "a_etudier",
+    "statut_suggere": "bientot",
+    "raison_suggestion": "L1 en dalle 5.8 (sur spits), puis de longs passages faciles sans protection ; le reste est en 5.7 ou moins, avec une descente en rappel simple.",
+    "projet": "Canada",
+    "approche": "Non décrite sur MP (route, parking, temps de marche) : à vérifier, d'autant que les points GPS de la voie et du secteur sont éloignés. Un sentier d'approche existe, d'où l'on voit la voie. Départ haut : contourner et monter sur une vire herbeuse. Départ bas : descendre à gauche du départ d'origine jusqu'à une petite dalle.",
+    "descente": "En rappel dans la voie, relais spités ; MP indique une corde simple de 60 m. Notre simple de 70 m suffit donc, avec des nœuds en bout de corde : longueurs de 30 m au plus par le départ haut. Par le départ bas (45 m jusqu'au premier relais), le rappel se fait sur un arbre avec de vieilles sangles, à gauche : à contrôler, prévoir de la cordelette.",
+    "materiel": "Coinceurs jusqu'à 1 pouce, tailles « doigts » en double utiles, corde simple de 60 m (MP) ; sangles pour L1, qui zigzague. Notre rack convient : Aliens, friends 0.4 et 0.5, nuts, 12 dégaines alpines, simple 70 m.",
+    "horaires": "",
+    "notes": "",
+    "longueurs": [
+      {
+        "titre": "Ambrosia",
+        "lignes": [
+          {
+            "n": "L1 (haut)",
+            "cotation": "≈ 5b (5.8)",
+            "longueur": 30,
+            "cheminement": "Départ d'origine : zigzaguer sur la dalle protégée par des spits. Mettre des sangles. Relais spité."
+          },
+          {
+            "n": "L1 (bas)",
+            "cotation": "≈ 5b (5.8+)",
+            "longueur": 45,
+            "cheminement": "Variante sur coinceurs : dalle, écaille, vire, puis courte fissure à doigts raide et rétablissement ; rejoint la dalle. 45 m selon un commentaire."
+          },
+          {
+            "n": "L2",
+            "cotation": "≈ 4c (5.6)",
+            "longueur": 20,
+            "cheminement": "Large cuvette peu profonde protégée par des spits, vers le relais dans le mur raide au-dessus."
+          },
+          {
+            "n": "L3",
+            "cotation": "≈ 5a (5.7)",
+            "longueur": 25,
+            "cheminement": "Traverser à gauche vers une courte fissure, la remonter, puis dalle jusqu'au relais spité."
+          },
+          {
+            "n": "L4",
+            "cotation": "≈ 4a (5.4)",
+            "longueur": 30,
+            "cheminement": "Longue écaille fine jusqu'au relais spité."
+          },
+          {
+            "n": "L5",
+            "cotation": "≈ 4b (5.5)",
+            "longueur": 30,
+            "cheminement": "Rainure peu profonde protégée par des spits, relais spité."
+          }
+        ]
+      }
+    ],
+    "strategie": [
+      "Choisir le départ haut : L1 y est équipée et les rappels restent courts ; le départ bas ajoute un passage raide à protéger soi-même.",
+      "Ne pas enchaîner L4 et L5 avec une corde de 60 m : une cordée est arrivée tout au bout. Avec 70 m, un retour dit que L2+L3 et L4+L5 passent.",
+      "Voie rééquipée depuis la parution du livre-topo (commentaire de 2020) : les anciennes descriptions peuvent être fausses."
+    ],
+    "retex": [
+      "03/07/2020 (MP) : voie plaisante, faite par le départ haut ; descriptions justes ; L4+L5 enchaînées au bout d'une corde de 60 m.",
+      "26/08/2019 (MP) : très plaisante ; sangles utiles en L1 ; L2+L3 et L4+L5 enchaînées avec 70 m.",
+      "04/06/2017 (MP) : dalle facile classique ; les protections sont là quand il faut, mais longs passages faciles sans protection."
+    ],
+    "images": [],
+    "sources": [
+      "Mountain Project, voie 112785513 (https://www.mountainproject.com/route/112785513/ambrosia), consultée le 23/12/2026",
+      "Mountain Project, secteur Koch Creek (https://www.mountainproject.com/area/112785486/koch-creek), consulté le 23/12/2026",
+      "Mountain Project, secteur Ambrosia (https://www.mountainproject.com/area/112785503/ambrosia), consulté le 23/12/2026",
+      "Commentaires Mountain Project (jusqu'au 03/07/2020)",
+      "Camptocamp : aucune fiche trouvée (recherches « Koch Creek » et « Ambrosia » le 23/12/2026)",
+      "Première ascension : P. et D. Corbett, J. Addison, J. Stamp, T. Ehlers, date non donnée (MP)"
+    ]
+  },
+  {
+    "id": "drinnan-slabs-slabadabadoo",
+    "nom": "Drinnan Slabs – Slabadabadoo",
+    "sous_titre": "Grande dalle au-dessus du sentier de Drinnan Pass (aussi écrit « Drinnon »)",
+    "massif": "Colombie-Britannique (Canada)",
+    "secteur": "West Kootenay – Valhalla Mountains, Drinnan Pass",
+    "coordonnees": {
+      "lat": 49.78398,
+      "lon": -117.7494,
+      "repere": "Coordonnées GPS du secteur Drinnan Slabs, reprises sur la page de la voie Mountain Project (à vérifier)"
+    },
+    "parkings": [],
+    "camptocamp": [],
+    "objectif": "Longue voie de dalle ouverte en 2016 : 8 grandes longueurs de 50 à 55 m, 5.6 et 5.7 (≈ 5a), relais à 2 spits. Itinéraire direct au centre de la dalle, juste à gauche d'une grande coulée d'eau sombre. Baignade possible au lac au retour.",
+    "cotation_globale": "",
+    "cotation_libre_max": "≈ 5a (5.7 US)",
+    "cotation_obligatoire": "",
+    "engagement": "Pas de Grade ni de mention R/PG13 sur MP. Longues distances sans protection en terrain facile : 1 à 4 spits seulement pour 50 à 55 m, à compléter avec des coinceurs.",
+    "hauteur": "env. 364 m (1200 ft) ; les longueurs décrites totalisent env. 410 m",
+    "nb_longueurs": "8",
+    "orientation": "",
+    "duree": "",
+    "ambiance": "Gneiss très compact, proche du granite mais avec plus de reliefs. Dalle de 50 à 70°, fissures fines et peu profondes, petits surplombs à contourner, dièdres dans le haut. Voie classée « alpine » par MP.",
+    "equipement": "trad",
+    "cote_equipement": "",
+    "statut": "a_etudier",
+    "statut_suggere": "engagee",
+    "raison_suggestion": "Dans le niveau (5.7), mais longues distances sans protection en terrain facile, itinéraire à lire et retraite qui demande deux cordes.",
+    "projet": "Canada",
+    "approche": "30 à 35 min. Suivre le sentier de Drinnan Pass env. 1,5 km jusqu'à un grand pierrier, le traverser sous la dalle. Au bout, le sentier coupe un ruisseau saisonnier sous le point le plus bas de la dalle : grimper facilement à gauche sur 20 m jusqu'à une large vire inclinée, 10 m au-dessus du bas de la dalle (MP). Route d'accès et position du parking non décrites, à vérifier.",
+    "descente": "Non décrite sur MP. Un commentaire dit seulement qu'elle est « facile à trouver » et passe par le lac au retour, ce qui fait penser à une descente à pied : à vérifier avant de partir. En cas de retraite en rappel, les longueurs de 50 à 55 m demandent la corde double 2 × 60 m ; la simple de 70 m (rappels de 35 m) ne suffit pas.",
+    "materiel": "Friends jusqu'à 3 pouces, en double de 0.1 à 0.4, quelques petits nuts, 10 dégaines dont 5 rallongeables, 1 ou 2 cordes de 60 m, casque (MP). Notre rack convient (Aliens et nuts pour les petites tailles ; doubles les plus petits à vérifier). Prendre la double 2 × 60 m pour pouvoir redescendre.",
+    "horaires": "Approche 30 à 35 min (MP).",
+    "notes": "",
+    "longueurs": [
+      {
+        "titre": "Slabadabadoo",
+        "lignes": [
+          {
+            "n": "L1",
+            "cotation": "≈ 4b (5.5)",
+            "longueur": 55,
+            "cheminement": "De la droite de la vire, écailles en diagonale à droite vers un petit dièdre (env. 45 m), spit, puis dalle lisse à gauche. 1 spit."
+          },
+          {
+            "n": "L2",
+            "cotation": "≈ 4c (5.6)",
+            "longueur": 50,
+            "cheminement": "À gauche vers un dièdre-écaille ouvert à droite, beau double filon orange, 1er petit surplomb. 3 spits."
+          },
+          {
+            "n": "L3",
+            "cotation": "≈ 4c (5.6)",
+            "longueur": 50,
+            "cheminement": "Passer le surplomb, monter à droite, contourner le suivant par la droite, revenir à gauche. 3 spits."
+          },
+          {
+            "n": "L4",
+            "cotation": "≈ 5a (5.7)",
+            "longueur": 50,
+            "cheminement": "Contourner le surplomb par la droite, dalle plus raide à reliefs ; les 15 derniers mètres un peu plus à droite. 4 spits."
+          },
+          {
+            "n": "L5",
+            "cotation": "≈ 4c (5.6)",
+            "longueur": 50,
+            "cheminement": "Petit surplomb, dalles en haut à droite, dièdre ouvert à gauche au-dessus d'un petit arbre, bonne vire. 3 spits."
+          },
+          {
+            "n": "L6",
+            "cotation": "≈ 5a (5.7)",
+            "longueur": 55,
+            "cheminement": "Dalle vers une belle arête à gauche, fissures à droite, traversée à gauche sous le surplomb sombre, puis mur fissuré à gauche. 3 spits."
+          },
+          {
+            "n": "L7",
+            "cotation": "≈ 4c (5.6)",
+            "longueur": 50,
+            "cheminement": "À droite du grand surplomb sous les arbres, retour à gauche vers un système de dièdres avec une fissure à mains. 2 spits."
+          },
+          {
+            "n": "L8",
+            "cotation": "≈ 4c (5.6)",
+            "longueur": 50,
+            "cheminement": "Dièdre à gauche du relais, puis dalles et fissures faciles juste à droite d'un couloir au rocher instable. 1 spit."
+          }
+        ]
+      }
+    ],
+    "strategie": [
+      "Il faut être à l'aise sans protection en dalle facile et savoir chercher les spits : MP demande du sens de l'itinéraire et de l'expérience en coinceurs.",
+      "Attendre une dalle bien sèche : une grande coulée d'eau longe la voie et un ruisseau saisonnier coule au pied.",
+      "Orthographe : MP écrit « Drinnan » pour le secteur et « Drinnon » dans le texte. Le nom officiel en Colombie-Britannique est « Drinnan » (lac et pic) ; « Drinnon » est l'ancienne forme, à essayer aussi dans les recherches.",
+      "Enneigement, état de la route et règles d'accès aux Valhalla : non décrits sur MP, à vérifier."
+    ],
+    "retex": [
+      "03/09/2019 (MP) : voie appréciée, dalle facile et directe ; longues distances sans protection mais en terrain facile ; descente facile à trouver, baignade au lac. Venus avec deux cordes et un double jeu de friends, ils n'en prendraient qu'un de chaque la prochaine fois."
+    ],
+    "images": [],
+    "sources": [
+      "Mountain Project, voie 114782474 (https://www.mountainproject.com/route/114782474/slabadabadoo), consultée le 23/12/2026",
+      "Mountain Project, secteur Drinnan Pass (https://www.mountainproject.com/area/114782453/drinnan-pass), consulté le 23/12/2026",
+      "Mountain Project, secteur Drinnan Slabs (https://www.mountainproject.com/area/114782460/drinnan-slabs), consulté le 23/12/2026",
+      "Commentaires Mountain Project (03/09/2019)",
+      "BC Geographical Names, fiches Drinnan Lake (39107, nom adopté) et Drinnon Lake (49334, nom retiré), consultées le 23/12/2026",
+      "Camptocamp : aucune fiche trouvée (recherches « Slabadabadoo », « Drinnon » et « Drinnan » le 23/12/2026)",
+      "Première ascension : D. Lussier et Dave Tracz, 08/2016 (MP)"
+    ]
+  },
+  {
+    "id": "mount-slesse-crack-of-noon-club",
+    "nom": "Mount Slesse – Crack Of Noon Club",
+    "sous_titre": "Initiation alpine sous Crossover Pass, relais spités",
+    "massif": "Colombie-Britannique (Canada)",
+    "secteur": "Chilliwack – Mount Slesse (crête de Crossover Pass)",
+    "coordonnees": {
+      "lat": 49.03731,
+      "lon": -121.60345,
+      "repere": "Pied de la voie, d'après le texte de Mountain Project (le GPS affiché en tête de page est celui du mont Slesse, env. 1,4 km plus au sud)"
+    },
+    "parkings": [],
+    "camptocamp": [],
+    "objectif": "10 longueurs modérées en 5.7 maximum (≈ 5a), présentées par MP comme une bonne initiation à l'alpin, dans un décor spectaculaire. La voie ne va pas au sommet du Slesse : elle finit sous Crossover Pass. Première ascension : Lisa Newhook, Kate Naus, Sean Draper et Brent Nixon, août 2020 (MP).",
+    "cotation_globale": "",
+    "cotation_libre_max": "≈ 5a (5.7 US)",
+    "cotation_obligatoire": "",
+    "engagement": "Grade III (échelle US : durée/engagement) ; ni R ni PG13 sur MP. Retraite possible en rappel depuis les relais, mais longue approche et éboulement actif à traverser",
+    "hauteur": "env. 280 m (924 ft)",
+    "nb_longueurs": "10",
+    "orientation": "",
+    "duree": "1 jour",
+    "ambiance": "Terrain alpin : dalles, petites arêtes, dièdres, passages d'herbe, de terre et de conifères. Un retour décrit surtout du terrain facile, avec quelques pas plus durs en dalle. Plusieurs retours signalent du rocher instable.",
+    "equipement": "trad",
+    "cote_equipement": "",
+    "statut": "a_etudier",
+    "statut_suggere": "bientot",
+    "raison_suggestion": "La cotation (5.7) et les relais spités sont dans le niveau, mais c'est une vraie journée en montagne : 3 h 30 de montée, éboulement actif à traverser, rocher parfois instable.",
+    "projet": "Canada",
+    "approche": "3 h 30, 6,6 km, +1100 m (MP). Parking du Slesse Memorial Trail, au bout de la piste Nesakwatch FSR. Suivre ce sentier ; 100 m avant la plaque du mémorial (1070 m), prendre à droite le sentier de Crossover Pass (petit panneau blanc, facile à rater). Passer le torrent sur un pont en rondins, monter raide jusqu'à 1610 m : à un énorme bloc, prendre à gauche (cairns, balises). Traverser vite l'éboulement récent (env. 150 m). Départ à droite du pilier : spit à env. 4,5 m.",
+    "descente": "En rappel dans la voie, relais équipés de maillons ou d'anneaux : une corde simple de 60 m suffit (MP), donc notre 70 m convient. Nombre de rappels non précisé. Un retour de 2023 trouve des sangles au dernier relais, en bon état. Puis retour par le sentier d'approche, en retraversant l'éboulement. Le sentier de descente de Crossover Pass s'est effondré sous « Stumpy » (MP).",
+    "materiel": "Un jeu simple de coinceurs de 1/4\" à 3\", quelques spits aux endroits utiles, relais spités (MP). Notre rack convient. Prévoir 6 ou 7 dégaines alpines, un décoince-coinceurs (fissures à nettoyer) et un casque. Friend #4 : cité avec doute pour une écaille facultative de L9. MP ne parle ni de crampons ni de piolet ; névés en début de saison à vérifier.",
+    "horaires": "Env. 10 h 30 de voiture à voiture, dont env. 1 h de pauses (retour du 26/08/2023). Montée 3 h 30 (MP).",
+    "notes": "",
+    "longueurs": [
+      {
+        "titre": "Crack Of Noon Club",
+        "lignes": [
+          {
+            "n": "L1",
+            "cotation": "≈ 5a (5.7)",
+            "longueur": 29,
+            "cheminement": "Tout droit jusqu'à un spit à env. 4,5 m, puis à gauche dans un passage raide à bacs (crux, 2 spits)."
+          },
+          {
+            "n": "L2",
+            "cotation": "≈ 5a (5.7)",
+            "longueur": null,
+            "cheminement": "Petit mur, dièdre ouvert à droite, à gauche sur la face de l'arête (spit), puis à droite vers une fissure en dalle."
+          },
+          {
+            "n": "L3",
+            "cotation": "≈ 2 (4th class)",
+            "longueur": 25,
+            "cheminement": "Terre et herbe en diagonale à gauche, petit ressaut raide dans les branches. Puis marche à gauche et en montant jusqu'à un relais de rappel au-dessus de L2."
+          },
+          {
+            "n": "L4",
+            "cotation": "≈ 4c (5.6)",
+            "longueur": 28,
+            "cheminement": "À gauche vers une dalle avec un filon et un spit, puis jusqu'à une longue branche ; petite vire."
+          },
+          {
+            "n": "L5",
+            "cotation": "≈ 5a (5.7)",
+            "longueur": null,
+            "cheminement": "À droite vers une dalle inclinée (spit), la remonter vers la gauche ; relais dans une niche."
+          },
+          {
+            "n": "L6",
+            "cotation": "≈ 4c (5.6)",
+            "longueur": 28,
+            "cheminement": "Tout droit puis à gauche sur de petites arêtes ; bonne vire."
+          },
+          {
+            "n": "L7",
+            "cotation": "≈ 4c (5.6)",
+            "longueur": 28,
+            "cheminement": "À gauche d'un arbre, le long d'un couloir, puis à droite en haut ; bonne vire."
+          },
+          {
+            "n": "L8",
+            "cotation": "≈ 4a (5.4)",
+            "longueur": 28,
+            "cheminement": "Jusqu'à une grande vire ; relais sur le mur du fond."
+          },
+          {
+            "n": "L9",
+            "cotation": "≈ 4c (5.6)",
+            "longueur": 28,
+            "cheminement": "Quitter la vire à gauche et viser un bouquet de conifères."
+          },
+          {
+            "n": "L10",
+            "cotation": "≈ 5a (5.7)",
+            "longueur": 28,
+            "cheminement": "Un spit, dièdre ouvert à gauche, prairies de bruyère, puis relais sur un petit mur vertical."
+          }
+        ]
+      }
+    ],
+    "strategie": [
+      "Éboulement encore actif : traverser vite, sans pause, et écouter les chutes de pierres (MP).",
+      "Insectes en été : répulsif et filet de tête conseillés par un retour d'août 2023.",
+      "Accès : un retour de 2023 signale une grosse ravine sur la piste, env. 1 km avant le parking, tout juste franchie en Subaru Outback. État actuel à vérifier.",
+      "Bivouac possible sur des dalles plates à 30 min du pied ; eau dans un ruisseau proche jusqu'en août (MP). Pas de réseau téléphonique dans la vallée (retour 2023)."
+    ],
+    "retex": [
+      "26/08/2023 (MP) : 10 h 30 de voiture à voiture ; toutes les longueurs se relient avec une corde de 60 m et de longues sangles.",
+      "05-06/08/2023 (MP) : nuées de mouches noires puis de moustiques ; montée très raide ; des blocs tombaient dans l'éboulement pendant l'ascension. Une cordée de 4 a mis 12 h, une autre a renoncé en L3.",
+      "05-06/08/2023 (MP) : en L9, belle écaille facultative estimée 5.7 ou 5.8 ; la contourner garde le 5.6. Beaucoup de rocher pourri en montant au-dessus de la voie.",
+      "08/2021 (MP) : 3 h 30 de montée puis 30 min d'approche ; beaucoup de rocher instable."
+    ],
+    "images": [],
+    "sources": [
+      "Mountain Project, voie 119338865 (https://www.mountainproject.com/route/119338865/crack-of-noon-club), consultée le 23/12/2026",
+      "Mountain Project, secteur Mt. Slesse (https://www.mountainproject.com/area/106108442/mt-slesse), consulté le 23/12/2026",
+      "Commentaires Mountain Project (jusqu'au 07/09/2023)",
+      "Camptocamp : aucune fiche trouvée (recherches « slesse » et « crack of noon » le 23/12/2026)",
+      "Première ascension : Lisa Newhook, Kate Naus, Sean Draper, Brent Nixon, août 2020 (MP)"
+    ]
+  },
+  {
+    "id": "papoose-welcome-to-squamish",
+    "nom": "The Papoose – Welcome to Squamish",
+    "sous_titre": "Voie de 2026, courte et variée, au-dessus de la baie de Howe Sound",
+    "massif": "Colombie-Britannique (Canada)",
+    "secteur": "Squamish – The Papoose (face sud)",
+    "coordonnees": {
+      "lat": 49.66746,
+      "lon": -123.16699,
+      "repere": "Coordonnées GPS de la voie sur Mountain Project, identiques à celles du secteur (à vérifier)"
+    },
+    "parkings": [],
+    "camptocamp": [],
+    "objectif": "5 longueurs variées : fissures en bas, dalles faciles et spitées en haut, avec vue sur Howe Sound. Cotation officielle « 5.8 (5.7) » : le crux en 5.8 (L3, 15 m) se contourne par une variante en 5.7. Première ascension : Ryan Block, Veronica Belmont et Jesse Godlington, 2026 (MP).",
+    "cotation_globale": "",
+    "cotation_libre_max": "≈ 5a (5.7 US ; 5.8 par la variante directe)",
+    "cotation_obligatoire": "",
+    "engagement": "Non coté ; ni R ni PG13 sur MP. Tous les relais sont spités avec chaînes ; retraite possible en rappel depuis chaque longueur (topo)",
+    "hauteur": "env. 130 m (430 ft)",
+    "nb_longueurs": "5 (4 par les variantes Toni)",
+    "orientation": "S",
+    "duree": "1/2 journée",
+    "ambiance": "Granite : fissures à doigts et à mains, petite cheminée, puis dalles peu raides et poli glaciaire blanc. Plein sud : soleil et vent, la plupart des relais sont à l'ombre. Le haut sèche vite ; les longueurs du bas et la traversée de L4 peuvent rester humides (topo).",
+    "equipement": "trad",
+    "cote_equipement": "",
+    "statut": "a_etudier",
+    "statut_suggere": "faisable",
+    "raison_suggestion": "5.7 maximum par la variante, longueurs courtes et relais spités, descente à pied ; seul point à surveiller, le départ de la variante, jugé mal protégé par un retour.",
+    "projet": "Canada",
+    "approche": "10 min depuis le parking de Shannon Falls. Prendre le sentier principal du Papoose, à l'angle de la route 99 et de Shannon Falls Rd, puis la première à droite, sous la face O. Après les bancs, légèrement à droite au panneau, en descente douce. Dépasser Laid Back (5.9) et monter à la vire, près du poteau électrique. La voie démarre juste à côté du poteau (MP, topo).",
+    "descente": "À pied, conseillé par l'ouvreur : suivre le sentier au-dessus des derniers relais, repérer le cairn après une courte dalle, puis descendre du sommet par le sentier habituel du Papoose. Sinon 2 rappels avec une corde de 60 m (notre simple de 70 m suffit) : relais en face O, après le très gros bloc au-dessus du dernier relais de If You Lived Here You'd Be Home Now ; dépasser la première vire boisée et s'arrêter à la suivante, plus petite.",
+    "materiel": "Friends du 0.3 au 2, un ou deux #3, câblés et dégaines alpines ; jusqu'à 12 dégaines pour L4 (MP, topo). Friend #4 : conseillé par l'ouvreur pour L2 à gauche et L3 directe ; il nous manque, mais n'est pas demandé pour L2 à droite ni pour la variante de L3. Les retours divergent : pratique en L2 et L3 (07/2026), inutile (10/2026). Le reste de notre rack convient. Corde de 60 m suffisante, 70 m pour relier certaines longueurs.",
+    "horaires": "",
+    "notes": "",
+    "longueurs": [
+      {
+        "titre": "Welcome to Squamish",
+        "lignes": [
+          {
+            "n": "L1",
+            "cotation": "≈ 5a (5.7)",
+            "longueur": 20,
+            "cheminement": "« Welcome » : fissure à doigts facile, fissure à mains entre deux vires, puis fissure en dièdre et dalle à bacs ; 2 spits."
+          },
+          {
+            "n": "L2",
+            "cotation": "≈ 4b (5.5)",
+            "longueur": 25,
+            "cheminement": "« Loggers Ln » à droite : mini-cheminée, puis fissures faciles ; 1 spit. À gauche : 5.7, 30 m, fissure qui s'élargit, #4 conseillé."
+          },
+          {
+            "n": "L3",
+            "cotation": "≈ 5b (5.8)",
+            "longueur": 15,
+            "cheminement": "« Left Turn From Murrin », crux : court pas technique pour entrer dans la fissure à mains et passer le rebord ; opposition conseillée. #4 conseillé."
+          },
+          {
+            "n": "L3 bis",
+            "cotation": "≈ 5a (5.7)",
+            "longueur": 30,
+            "cheminement": "Variante depuis le relais L2 de If You Lived Here (L2 : 45-50 m) : début de Delilah's, rétablissement au-dessus du spit, dégaine en place, puis désescalader la dalle jusqu'au relais."
+          },
+          {
+            "n": "L4",
+            "cotation": "≈ 4a (5.4)",
+            "longueur": 35,
+            "cheminement": "« Highway 99 » : traversée, 7 spits ; plus facile en restant à droite. Autres choix : I Love Toni (5.6, 45 m, 12 spits) ou Toni Left (5.5, 45 m), qui mènent en haut sans L5."
+          },
+          {
+            "n": "L5",
+            "cotation": "≈ 3a (low 5th)",
+            "longueur": 35,
+            "cheminement": "« Cleveland Ave » : quelques pas faciles, puis rampe blanche de poli glaciaire ; 3 spits."
+          }
+        ]
+      }
+    ],
+    "strategie": [
+      "L3 : l'ouvreur admet que le 5.8 peut sembler bien plus dur (5.10) si on ne grimpe pas en opposition. On peut tirer sur le matériel ou prendre la variante 5.7, dont le départ est jugé mal protégé par un retour (10/2026).",
+      "Variante L3 bis : ne jamais se faire mouliner sur la dégaine en place, désescalader (topo). La ligne électrique est très proche : attention en lançant une corde du haut de L1.",
+      "Casque : la voie est sous un couloir actif, et il reste des pierres instables à la sortie. Le bruit de la route 99 gêne la communication : radios ou signaux de corde conseillés (topo).",
+      "Dormir dans son véhicule ou camper hors camping est interdit sur la commune de Squamish (amendes) ; campings du Chief ou de la Mamquam River (MP)."
+    ],
+    "retex": [
+      "21/10/2026 (MP) : voie faite en 1 h 10, puis 2 rappels en 20 min avec une corde de 70 m ; #4 pas utilisé et déconseillé. L1, L2 et L3 reliées : du tirage, mais faisable.",
+      "21/07/2026 (MP) : un #4 était pratique en L2 et L3 ; en L3, les pieds sont faciles à trouver mais on peut en glisser."
+    ],
+    "images": [],
+    "sources": [
+      "Mountain Project, voie 202622628 (https://www.mountainproject.com/route/202622628/welcome-to-squamish), consultée le 23/12/2026",
+      "Topo de l'ouvreur Ryan Block, version 1.0.6 du 19/06/2026 (https://ryanblock.com/topos/wts), consulté le 23/12/2026",
+      "Commentaires Mountain Project (jusqu'au 21/10/2026)",
+      "Camptocamp : aucune fiche trouvée (recherches « papoose » et « welcome to squamish » le 23/12/2026)",
+      "Première ascension : Ryan Block, Veronica Belmont, Jesse Godlington, 2026 (MP)"
+    ],
+    "topos": [
+      {
+        "titre": "Welcome to Squamish (topo de l'ouvreur)",
+        "url": "https://ryanblock.com/topos/wts"
+      }
+    ]
+  },
+  {
+    "id": "papoose-if-you-lived-here-youd-be-home-now",
+    "nom": "The Papoose – If You Lived Here You'd Be Home Now",
+    "sous_titre": "Voie de 2026, quatre longueurs de fissures au-dessus de Howe Sound",
+    "massif": "Colombie-Britannique (Canada)",
+    "secteur": "Squamish – The Papoose (face sud)",
+    "coordonnees": {
+      "lat": 49.66746,
+      "lon": -123.16699,
+      "repere": "Coordonnées GPS de la voie sur Mountain Project, identiques à celles du secteur (à vérifier)"
+    },
+    "parkings": [],
+    "camptocamp": [],
+    "objectif": "4 longueurs, surtout en fissure, avec vue sur Howe Sound. Cotation officielle « 5.8 (5.7) » : deux départs au choix, 5.8 à gauche ou 5.7 à droite, puis 5.7 maximum. Première ascension : Ryan Block et Jesse Godlington, 2026 (MP).",
+    "cotation_globale": "",
+    "cotation_libre_max": "≈ 5a (5.7 US ; 5.8 par le départ de gauche)",
+    "cotation_obligatoire": "",
+    "engagement": "Non coté ; ni R ni PG13 sur MP. Tous les relais sont spités avec chaînes ; retraite possible en rappel depuis chaque longueur (topo)",
+    "hauteur": "env. 126 m (415 ft)",
+    "nb_longueurs": "4",
+    "orientation": "S",
+    "duree": "1/2 journée",
+    "ambiance": "Granite : fissures à mains et à doigts, petite cheminée, dièdre avec un filon, dalle facile pour finir. Plein sud : soleil et vent, la plupart des relais sont à l'ombre. Le haut sèche vite ; les longueurs du bas peuvent rester humides (topo).",
+    "equipement": "trad",
+    "cote_equipement": "",
+    "statut": "a_etudier",
+    "statut_suggere": "faisable",
+    "raison_suggestion": "5.7 maximum par le départ de droite, relais spités et descente à pied ; mais un retour d'octobre 2026 juge le départ de L3 plus dur que 5.7 et mal protégé.",
+    "projet": "Canada",
+    "approche": "10 min depuis le parking de Shannon Falls. Prendre le sentier principal du Papoose, à l'angle de la route 99 et de Shannon Falls Rd, puis la première à droite, sous la face O. Après les bancs, légèrement à droite au panneau, en descente douce. Dépasser Laid Back (5.9) et monter à la vire, près du poteau électrique. Continuer à descendre le long de la vire, au-delà du départ de Welcome to Squamish (MP, topo).",
+    "descente": "À pied, conseillé par l'ouvreur : suivre le sentier au-dessus des derniers relais, repérer le cairn après une courte dalle, puis descendre du sommet par le sentier habituel du Papoose. Sinon 2 rappels avec une corde de 60 m (notre simple de 70 m suffit) : relais en face O, après le très gros bloc au-dessus du dernier relais de If You Lived Here You'd Be Home Now ; dépasser la première vire boisée et s'arrêter à la suivante, plus petite.",
+    "materiel": "Friends du 0.3 au 2, un ou deux #3, câblés (utiles dans Delilah's Groove) et dégaines alpines (MP, topo). Friend #4 : conseillé par l'ouvreur seulement pour L2 à gauche ; il nous manque, mais n'est pas demandé pour L2 à droite. Le reste de notre rack convient. Corde de 60 m suffisante, 70 m pour relier certaines longueurs.",
+    "horaires": "",
+    "notes": "",
+    "longueurs": [
+      {
+        "titre": "If You Lived Here You'd Be Home Now",
+        "lignes": [
+          {
+            "n": "L1",
+            "cotation": "≈ 5a (5.7)",
+            "longueur": 35,
+            "cheminement": "Départ de droite : belle fissure à mains, crux en haut où elle se redresse et s'élargit. Mousquetonner la chaîne, protéger la vire pour le second, puis fissure large à gauche et dalle ; 3 spits."
+          },
+          {
+            "n": "L1 bis",
+            "cotation": "≈ 5b (5.8)",
+            "longueur": 25,
+            "cheminement": "Départ de gauche : courte fissure en dièdre surplombant ; crux au rebord, en opposition et adhérence, puis dalle ; 2 spits."
+          },
+          {
+            "n": "L2",
+            "cotation": "≈ 4b (5.5)",
+            "longueur": 45,
+            "cheminement": "« Loggers Ln » à droite : mini-cheminée, fissures faciles, puis dalle vers la gauche jusqu'au dièdre boisé ; 1 spit. À gauche : 5.7, 50 m, fissure qui s'élargit, #4 conseillé."
+          },
+          {
+            "n": "L3",
+            "cotation": "≈ 5a (5.7)",
+            "longueur": 25,
+            "cheminement": "« Julian's Corner » : courte fissure à doigts en dièdre (départ délicat), à gauche par la dalle, rampe, puis fissure à doigts et à mains avec un filon."
+          },
+          {
+            "n": "L3 bis",
+            "cotation": "≈ 5a (5.7)",
+            "longueur": 40,
+            "cheminement": "« Delilah's Groove » : même départ, puis tout droit par la rampe et le dièdre ondulé jusqu'en haut ; 2 spits."
+          },
+          {
+            "n": "L4",
+            "cotation": "≈ 4b (5.5)",
+            "longueur": 25,
+            "cheminement": "« See You Soon! », après Julian's Corner : dièdre en dalle, puis sortie facile ; 5 spits."
+          }
+        ]
+      }
+    ],
+    "strategie": [
+      "Départ de L3 (Julian's et Delilah's) : un retour d'octobre 2026 y craint une chute au sol. Sa solution : grimper le début de la longueur spitée à gauche, mousquetonner 2 spits, puis revenir au dièdre. Cette longueur (The Swan) est cotée 5.9 en entier.",
+      "L1 à droite : bien protéger la vire après la chaîne, pour le second. En L2, l'ouvreur conseille aux cordées de cette voie de rester à gauche quand il y a du monde à côté.",
+      "Casque : la voie est sous un couloir actif, et il reste des pierres instables à la sortie. Le bruit de la route 99 gêne la communication : radios ou signaux de corde conseillés (topo).",
+      "Dormir dans son véhicule ou camper hors camping est interdit sur la commune de Squamish (amendes) ; campings du Chief ou de la Mamquam River (MP)."
+    ],
+    "retex": [
+      "07/10/2026 (MP) : le départ de Julian's Corner n'est « pas 5.7 » pour ce grimpeur et se protège mal.",
+      "21/10/2026 (MP, page Welcome to Squamish) : meilleure combinaison selon ce grimpeur : L1 de Welcome to Squamish, puis L2 et L3 de cette voie.",
+      "10/08/2026 (MP) : bon endroit pour débuter en tête en grande voie sur coinceurs.",
+      "29/07/2026 (MP) : à trois, montée et descente en moins de 2 h ; équipement solide, topo facile à suivre, un peu de bruit de la route. Conseille de relier L3 et L4."
+    ],
+    "images": [],
+    "sources": [
+      "Mountain Project, voie 202622649 (https://www.mountainproject.com/route/202622649/if-you-lived-here-youd-be-home-now), consultée le 23/12/2026",
+      "Topo de l'ouvreur Ryan Block, version 1.0.6 du 19/06/2026 (https://ryanblock.com/topos/wts), consulté le 23/12/2026",
+      "Commentaires Mountain Project (jusqu'au 21/10/2026)",
+      "Camptocamp : aucune fiche trouvée (recherches « papoose » et « if you lived here » le 23/12/2026)",
+      "Première ascension : Ryan Block, Jesse Godlington, 2026 (MP)"
+    ],
+    "topos": [
+      {
+        "titre": "Welcome to Squamish (topo de l'ouvreur)",
+        "url": "https://ryanblock.com/topos/wts"
+      }
+    ]
   }
 ]
