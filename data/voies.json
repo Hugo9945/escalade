@@ -32481,9 +32481,7 @@
     "ambiance": "Granite à trous (« pockets »), nombreuses fissures horizontales, dalles coupées de petits ressauts et de deux murs plus raides. Bon rocher selon MP. On se voit et on s'entend mal d'un relais à l'autre.",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "Dans le niveau (5.6 au départ, puis 5.4), bien protégeable, retraite en rappel possible ; il faut savoir construire des relais sur coinceurs.",
+    "statut": "faisable",
     "projet": "Canada",
     "approche": "5 à 10 min. Du parking principal du Dôme, marcher env. 300 m vers le nord le long de la route jusqu'au panneau en bois « L'Initiation » : le sentier monte au pied de la voie. Départ juste à gauche : un surplomb à franchir, rocher propre et un spit haut (MP).",
     "descente": "À pied, env. 1 h jusqu'au parking (un retour). Au sommet, partir à gauche jusqu'à un grand cairn, puis sentier toujours à gauche jusqu'à un large couloir raide, au sol parfois traître. Il finit dans un ruisseau et rejoint la route env. 100 m au nord du sentier d'approche. Ne pas chercher à rejoindre le vrai sommet : broussailles longues et pénibles (MP). Retraite en rappel : MP pense qu'une corde de 60 m « peut » suffire, sans garantie.",
@@ -32576,7 +32574,8 @@
       "Camptocamp, itinéraire 1911718, sortie 1911727 et parking 235880, consultés le 23/12/2026",
       "FQME, parc national des Grands-Jardins (https://fqme.qc.ca/site_escalade/parc-national-des-grands-jardins/), consulté le 23/12/2026",
       "Première ascension : François-Xavier-Garneau, 1970 (MP)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "dome-granuleuse",
@@ -32615,9 +32614,7 @@
     "ambiance": "Granite en dalle, criblé de trous et de petites prises en relief, fissures souvent trouées. Un court mur plus raide dans L3 (le crux).",
     "equipement": "trad",
     "cote_equipement": "P3",
-    "statut": "a_etudier",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "5.6 maximum, relais sur chaînes et bonnes possibilités de protection ; rester attentif aux pas de dalle un peu exposés et à l'itinéraire de L3.",
+    "statut": "faisable",
     "projet": "Canada",
     "approche": "Env. 20 min (C2C). Du parking du Dôme, prendre le sentier du chalet du Dôme, branche de droite ; derrière le second chalet, une sente part à gauche. La voie est à l'extrémité gauche de la paroi, à gauche de L'Onglée, après une petite descente, en bordure d'arbres. Départ par une toute petite dalle menant à une grande vire végétalisée (un retour MP).",
     "descente": "En rappel dans la ligne, relais équipés. Corde double 2 × 60 m obligatoire (« un must » selon MP) : la simple de 70 m ne suffit pas pour des longueurs de 40 m. Attention aux autres cordées ; laisser les anneaux de rappel libres et s'attacher aux maillons des chaînes.",
@@ -32685,7 +32682,8 @@
       "Camptocamp, itinéraire 294671, sortie 372350 et parking 235880, consultés le 23/12/2026",
       "FQME, parc national des Grands-Jardins (https://fqme.qc.ca/site_escalade/parc-national-des-grands-jardins/), consulté le 23/12/2026",
       "Première ascension : Martin Goudreau, 15/05/1977 (MP, C2C)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "dome-voie-de-rappel",
@@ -32724,9 +32722,7 @@
     "ambiance": "Granite criblé de petits trous : longue fissure verticale à doigts et à mains, dalles à trous, petit toit à fissure large, puis fissure en diagonale à gauche.",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "5.7 bien protégeable avec relais équipés ; dans le niveau, mais plus soutenue que les deux autres voies du Dôme (5.7+ selon un retour, 5c sur C2C).",
+    "statut": "faisable",
     "projet": "Canada",
     "approche": "Du parking du Dôme, suivre le sentier principal jusqu'au chalet du Dôme, puis le sentier derrière. À la paroi, partir à droite. Juste avant un creux marqué du sentier, repérer une belle fissure verticale qui finit sur une vire boisée (MP). Temps : env. 20 min pour Granuleuse, même paroi (C2C).",
     "descente": "3 rappels équipés, corde double 2 × 60 m obligatoire (jusqu'à 55 m ; la simple de 70 m ne suffit pas). R1, 35 m : jusqu'au bouquet d'arbres en dessous, à passer à droite ou à gauche ; le relais est env. 10 m plus bas. R2 et R3 : dans la voie (MP).",
@@ -32774,7 +32770,8 @@
       "Camptocamp, itinéraires 1910874 et 294671, sortie 1910875 et parking 235880, consultés le 23/12/2026",
       "FQME, parc national des Grands-Jardins (https://fqme.qc.ca/site_escalade/parc-national-des-grands-jardins/), consulté le 23/12/2026",
       "Première ascension : Regis Richard, Jacques LaMontange et F.X. Garneau, 1975 (noms tels qu'écrits sur MP)"
-    ]
+    ],
+    "envie": 1
   },
   {
     "id": "mont-de-l-ours-la-directe",
@@ -32813,9 +32810,7 @@
     "ambiance": "Granite superbe et très propre, qui sèche en quelques minutes selon C2C. Fissures fines ou à poings, dièdres et dalles. Un retour signale la paroi la plus exposée au vent du parc.",
     "equipement": "trad",
     "cote_equipement": "P3",
-    "statut": "a_etudier",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "Faisable en 5.6-5.7 par les variantes de droite, bien protégeables, relais sur broches ; la ligne décrite sur C2C passe en 5.8 (L2), au-dessus de notre marge en trad.",
+    "statut": "faisable",
     "projet": "Canada",
     "approche": "Env. 20 min (C2C). De l'accueil du Mont du Lac-des-Cygnes, prendre le sentier du Pioui, à plat à gauche ; après 10 min, sentier « grimpeurs » fléché à droite. Attaquer là où le sentier rejoint la paroi : dièdre bien marqué à 10 m du sol.",
     "descente": "En rappel dans la voie, relais sur broches. Deux cordes obligatoires (double 2 × 60 m) : pas de relais intermédiaire, rappels de 50 m environ ; la simple de 70 m ne suffit pas. Au dernier rappel, la corde se coince facilement dans les fissures, écailles et trous (MP) ; un retour signale aussi la rampe de droite et le vent.",
@@ -32896,7 +32891,8 @@
       "Camptocamp, itinéraire 234989, sorties 1910863, 884986 et 234995, parking 234990, consultés le 23/12/2026",
       "FQME, parc national des Grands-Jardins (https://fqme.qc.ca/site_escalade/parc-national-des-grands-jardins/), consulté le 23/12/2026",
       "Première ascension inconnue (MP)"
-    ]
+    ],
+    "envie": 1
   },
   {
     "id": "palissades-de-charlevoix-sport-400",
@@ -32936,9 +32932,7 @@
     "ambiance": "Granite. Grande dalle facile, puis terrain plus raide ; traversée dans les arbres en L5, pas délicats et exposés le long d'un bombement en L6, petit toit en L7. Quelques blocs instables au relais de L4 ; L7 parfois mouillée à mi-hauteur, près du toit (MP).",
     "equipement": "equipee",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "Entièrement équipée et dans votre niveau (5.6, quelques pas en 5.7) ; c'est la longueur de la journée et la descente qu'il faut prévoir.",
+    "statut": "faisable",
     "projet": "Canada",
     "approche": "S'inscrire à l'accueil avant de grimper. Le sentier arrive sur la dalle : laisser un repère visible à l'arbre pour retrouver le sentier au retour. De là, descendre au pied de la dalle pour faire toute la L1 (66 m), ou traverser la dalle jusqu'à la ligne de spits, qui croise une ligne de buissons, et faire relais sur une plaquette au milieu de L1 (MP). Départ et durée du sentier non décrits sur MP, à demander à l'accueil.",
     "descente": "7 rappels avec 2 cordes de 60 m (6 avec 2 × 70 m), nœuds en bout de corde. Du sommet, aller à droite jusqu'aux anneaux, sur une vire plus basse. R1 : env. 35 m, un peu à gauche (flèche rouge après 10-15 m), relais sur un pan vertical orienté O. R2 : jusqu'au 5e relais de la voie, puis tout droit dans la ligne de rappel, pas dans la voie. À pied : 1 h 30 à 2 h ; du sommet, marcher vers le S jusqu'à l'entrée du sentier, qui part vers l'E (rubans, peinture rouge).",
@@ -33015,7 +33009,8 @@
       "FQME, tarifs des adhésions (https://fqme.qc.ca/2025/03/24/mise-a-jour-des-tarifs-de-nos-adhesions/), consultée le 23/12/2026",
       "Camptocamp : aucune fiche trouvée (recherches « Sport 400 » et « palissades charlevoix » le 23/12/2026)",
       "Première ascension : Patrick Brouillard et Charles Lacroix, 2018 (MP)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "palissades-de-charlevoix-la-granuleuse",
@@ -33055,9 +33050,7 @@
     "ambiance": "Granite, longue dalle propre. Itinéraire peu marqué, relais à construire sur des vires à arbustes. Exposition et ambiance soulignées par les retours.",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "engagee",
-    "raison_suggestion": "La cotation est dans votre niveau, mais la dalle est peu protégée (PG13, voire R selon un retour), sans aucun point en place, avec un itinéraire à trouver.",
+    "statut": "engagee",
     "projet": "Canada",
     "approche": "S'inscrire à l'accueil avant de grimper. Même accès que Sport 400 : le sentier arrive sur la dalle, d'où l'on descend au pied. Départ env. 10 m à droite de Sport 400 (MP). Départ et durée du sentier non décrits sur MP, à demander à l'accueil.",
     "descente": "Non décrite sur la page de la voie. Un retour de 2022 : rappels dans la ligne d'arbres à gauche de Sport 400, ancienne descente habituelle, sangles sur les arbres tous les 30 m (état à vérifier) ; à ces distances, la corde simple de 70 m suffirait. Rappels de Sport 400 : deux cordes de 60 m obligatoires (7 rappels). À pied : sentier de Sport 400, 1 h 30 à 2 h, entrée au S du sommet, rubans et peinture rouge.",
@@ -33086,7 +33079,8 @@
       "FQME, tarifs des adhésions (https://fqme.qc.ca/2025/03/24/mise-a-jour-des-tarifs-de-nos-adhesions/), consultée le 23/12/2026",
       "Camptocamp : aucune fiche de cette voie (recherche « granuleuse » le 23/12/2026 ; la fiche 294671 est au Dôme)",
       "Première ascension : Jean Sylvain et Jacques Demers, 1961 (MP)"
-    ]
+    ],
+    "envie": 1
   },
   {
     "id": "palissades-de-charlevoix-larete",
@@ -33120,9 +33114,7 @@
     "ambiance": "Granite, rocher et paysage qualifiés d'excellents sur MP. Escalade d'arête. Bruit de la route : on s'entend mal dans L1 (retour de 2024).",
     "equipement": "equipee",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "Courte, bien équipée, dans votre niveau et à 5 minutes de l'accueil ; seule la descente demande de l'attention.",
+    "statut": "faisable",
     "projet": "Canada",
     "approche": "Env. 5 min à pied depuis l'accueil, où l'on peut obtenir la carte des sentiers et photographier le topo. Sentiers bien balisés. Au tournant vers la voie, gros tas de blocs et d'éboulis : le remonter prudemment jusqu'à la base de l'arête (MP).",
     "descente": "À pied par la via ferrata : au bout de L4, suivre la corde noire à nœuds env. 50 m jusqu'au câble (Lynx), suivre le câble à gauche jusqu'au sommet, puis redescendre par le sentier de L'Aigle. Un bloc un peu surplombant à franchir avant le câble (retour de 2022). En rappel : l'arête décale par rapport aux relais et le dernier rappel se fait sur un arbre (état à vérifier). Longueur des rappels non décrite : 70 m simple probablement suffisante, sans certitude ; la double 2 × 60 m est le choix sûr.",
@@ -33180,7 +33172,8 @@
       "FQME, tarifs des adhésions (https://fqme.qc.ca/2025/03/24/mise-a-jour-des-tarifs-de-nos-adhesions/), consultée le 23/12/2026",
       "Camptocamp : aucune fiche trouvée (recherches « arete palissades » et « palissades charlevoix » le 23/12/2026)",
       "Première ascension : Dick Wilmoth et Brian Rothary, 1960 (MP)"
-    ]
+    ],
+    "envie": 3
   },
   {
     "id": "shanahan-tite-etoile",
@@ -33207,9 +33200,7 @@
     "ambiance": "Dièdres, petite cheminée et fissures, coupés par une zone boisée. Rocher un peu sale par endroits ; la voie peut rester mouillée plusieurs jours après une bonne pluie (retours MP).",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "5.7 qui se protège avec votre rack, relais équipés et bonnes vires ; bien repérer le passage de L1 avant de partir.",
+    "statut": "faisable",
     "projet": "Canada",
     "approche": "Falaise proche du centre d'accueil Shanahan. Un sentier peu marqué mène au pied ; la voie démarre directement au bout du sentier, dans le dièdre évident (MP). Stationnement, départ du sentier et durée non décrits sur MP, à demander à l'accueil Shanahan.",
     "descente": "En rappel dans la voie, sur les relais à scellements : deux cordes nécessaires (MP), donc notre double 2 × 60 m. Un retour de 2026 : L3 et L4 descendues avec une simple de 70 m, mais tout juste jusqu'au sol pour L4, et deux cordes indispensables pour L1 et L2. La simple de 70 m seule ne suffit pas. Nœuds en bout de corde.",
@@ -33266,7 +33257,8 @@
       "Commentaires Mountain Project (jusqu'au 26/07/2026)",
       "Camptocamp : aucune fiche trouvée (recherches « tite etoile » et « shanahan » le 23/12/2026)",
       "Première ascension : Arian Manchego, 2003 (MP)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "gros-bonnet-la-legende-personnelle",
@@ -33293,9 +33285,7 @@
     "ambiance": "Gneiss solide et adhérent, qui sèche très vite. Il faut maîtriser les coincements de mains : sans cette technique, certains passages paraîtront infranchissables (MP). Un pas de dalle dans L1, une grande traversée dans L2.",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "bientot",
-    "raison_suggestion": "5.9 en fissure à protéger soi-même : au-dessus du 5b actuel en grande voie, même si la voie se protège très bien.",
+    "statut": "bientot",
     "projet": "Canada",
     "approche": "15 à 20 min (600 m). Suivre le sentier principal, monter une corde fixe, puis continuer jusqu'à une planche dorsale (civière) attachée à un arbre : prendre à gauche à cette hauteur. Traverser une petite coulée de pierres ; un amas de roches marque le sentier qui longe la paroi du Tablier jusqu'au pied (MP). Route : accueil Saguenay de la ZEC Batiscan-Neilson, puis stationnement en haut d'une grande côte, à env. 3,5 km (topo FQME).",
     "descente": "En rappel : 60 m du sommet au relais de L2 (vire boisée), puis 50 m jusqu'au sol (MP) ; prévoir la corde double 2 × 60 m, nœuds en bout de corde. Avec une simple de 70 m, un retour de 2025 décrit des rappels de relais en relais, très justes : 34 m de R4 à R3 et 36 m de R1 au sol ; ne pas partir de la chaîne sur l'arbre.",
@@ -33361,7 +33351,8 @@
         "titre": "Gros Bonnet 2016 (FQME, PDF) : accès et voies voisines, sans cette voie",
         "url": "https://fqme.qc.ca/wp-content/uploads/2021/05/topo_escalade_Gros-Bonnet_2016.pdf"
       }
-    ]
+    ],
+    "envie": 3
   },
   {
     "id": "mont-jonathan-retour-vers-le-futur",
@@ -33388,9 +33379,7 @@
     "ambiance": "Dalle peu raide, à grimper en adhérence : plus on monte, plus c'est difficile. Très chaud au soleil dès qu'il fait plus de 20 °C (MP).",
     "equipement": "equipee",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "Courte, bien équipée et facile à redescendre en rappel ; seule la dernière longueur (5.8+, 13 scellements) est un peu au-dessus du 5b actuel.",
+    "statut": "faisable",
     "projet": "Canada",
     "approche": "Env. 35 min depuis le petit parking du lac Sauvage (4 voitures maximum). Prendre le sentier du barrage de castors (pieds mouillés possibles ; variante au sec par le sentier du sommet, 20 min de plus). Après le barrage, rester sur le sentier principal et le quitter à gauche, avant le grand virage à droite, pour rejoindre les dalles. Départ : trouée dans les arbres juste avant un rocher plat, ligne de scellements un peu plus haut sur la rampe à droite. GPS conseillé (MP).",
     "descente": "En rappel dans la voie, longueur par longueur : une seule corde de 60 m suffit (MP). Notre corde simple de 70 m convient, la double n'est pas nécessaire. Nœuds en bout de corde.",
@@ -33443,7 +33432,8 @@
       "Mountain Project, secteurs Mont Jonathan (https://www.mountainproject.com/area/122598949/mont-jonathan) et Les Dalles (https://www.mountainproject.com/area/122599002/les-dalles), consultés le 23/12/2026",
       "Camptocamp : aucune fiche trouvée (recherches du 23/12/2026 ; l'itinéraire 1727832 du même nom est au Roc Saint-Sauveur, en France)",
       "Ouverture : Team Jo-Slab, 2020-2022 (MP)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "weir-le-paturage",
@@ -33477,9 +33467,7 @@
     "ambiance": "Dièdres et dalles coupés de passages dans les broussailles et les arbres. Exposition chaude en été, agréable en automne d'après les fiches Camptocamp du site.",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "5.7 maximum, relais neufs et rack simple suffisant ; le seul vrai piège est l'itinéraire de la troisième longueur.",
+    "statut": "faisable",
     "projet": "Canada",
     "approche": "Temps non décrit. Du parking du chemin Larose (après la station Téléglobe), prendre le sentier de randonnée à l'opposé de la clôture (balisage bleu), puis le fléchage « Capitaine & Ligne Jaune » (C2C, voie voisine). C'est le premier mur visible en quittant le parking ; départ dans l'angle entre Le mur du capitaine et Ligne jaune (MP). Attention à l'herbe à puce (urticante).",
     "descente": "À pied : du dernier relais, marcher facilement jusqu'au belvédère pour rejoindre le sentier de descente (MP). Env. 15 min en partant vers le haut, légèrement à gauche ; chaussures d'approche conseillées (retour de 2024). Aucun rappel prévu : la corde simple de 70 m suffit. Longueur des rappels en cas de but : non décrite.",
@@ -33541,7 +33529,8 @@
       "Camptocamp : pas de fiche pour cette voie ; accès et exposition tirés des voies voisines 56145 et 413333 et du site 102910, consultés le 23/12/2026",
       "FQME, tarifs des adhésions (https://fqme.qc.ca/2025/03/24/mise-a-jour-des-tarifs-de-nos-adhesions/), consulté le 23/12/2026",
       "Première ascension : Bernard et Jacqueline Poisson, 1969 (MP)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "lac-en-coeur-lintroduction",
@@ -33568,9 +33557,7 @@
     "ambiance": "Dièdres, arête, fissures et une dalle délicate en L8. Une traversée sur vire herbeuse en L7, avec de la terre meuble. Dernière longueur discontinue.",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "5.7 maximum, longueurs courtes et relais équipés partout, avec une échappatoire en rappel au quatrième relais.",
+    "statut": "faisable",
     "projet": "Canada",
     "approche": "Temps et itinéraire non décrits sur MP (la page renvoie au topo papier). Un retour indique d'aller à droite vers les blocs dès la fin du sentier, avant le secteur Accueil. Parking payant, à régler sur le site d'Origine Aventure ; informations affichées sur place (MP).",
     "descente": "À pied, conseillée : suivre le sentier vers le nord-est jusqu'au bout du secteur Gallerie, puis descendre par le secteur Pentecôte (MP) ; à droite en arrivant au sommet, fanions orange, env. 45 min jusqu'au parking (retour de 2025). Corde simple de 70 m suffisante. Échappatoire à R4 : deux rappels de 35 m par Bailando, tout juste avec la simple de 70 m ; la double 2 × 60 m donne de la marge.",
@@ -33654,6 +33641,7 @@
       "Mountain Project, secteurs Lac en Coeur (https://www.mountainproject.com/area/201132499/lac-en-coeur) et La Cours des Grands (https://www.mountainproject.com/area/201132557/la-cours-des-grands), consultés le 23/12/2026",
       "Camptocamp : aucune fiche trouvée (recherches du 23/12/2026)",
       "Première ascension : S. Dery (MP)"
-    ]
+    ],
+    "envie": 2
   }
 ]
