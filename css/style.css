@@ -412,6 +412,10 @@ table.longueurs tr:nth-child(even) td { background: #fbf6ee; }
 .page-carte .filtres .recherche input::placeholder { color: #9fb5a6; }
 .page-carte .nb-visibles { color: var(--ambre); }
 
+.effacer-filtres { font: inherit; font-size: 0.85rem; font-weight: 600; padding: 3px 12px; border-radius: 999px; border: 1px solid rgba(255, 255, 255, 0.25); background: none; color: #fff; cursor: pointer; }
+.effacer-filtres:hover { background: rgba(255, 255, 255, 0.1); }
+.resume-filtres { font-size: 0.85rem; margin-left: 8px; color: var(--ambre); }
+
 /* Filtre météo de la carte */
 .filtre-meteo { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; }
 .filtre-meteo select:disabled, .filtre-meteo input:disabled { opacity: 0.45; }
@@ -467,6 +471,51 @@ table.longueurs tr:nth-child(even) td { background: #fbf6ee; }
   .meteo-lien { margin-left: 0; }
   .meteo-barre select { max-width: 150px; }
 }
+
+/* Onglet Liste : même bandeau de filtres que la carte, puis un tableau triable (des cartes sur téléphone). */
+.page-liste { display: block; height: auto; min-height: 100vh; }
+.page-liste main { display: block; }
+#liste { max-width: 1240px; margin: 0 auto; padding: 16px; }
+.tableau-voies { width: 100%; border-collapse: separate; border-spacing: 0; background: var(--carte); border: 1px solid var(--trait); border-radius: var(--rayon); box-shadow: var(--ombre); font-size: 0.92rem; }
+.tableau-voies th { position: sticky; top: 0; z-index: 2; background: var(--fond); border-bottom: 2px solid var(--trait); padding: 0; text-align: left; }
+.tableau-voies th button { width: 100%; font: inherit; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--doux); background: none; border: 0; padding: 10px; text-align: left; white-space: nowrap; cursor: pointer; }
+.tableau-voies th button:hover, .tableau-voies th:not([aria-sort="none"]) button { color: var(--accent); }
+.tableau-voies .fleche { display: inline-block; width: 1em; font-size: 0.8em; }
+.tableau-voies td { padding: 8px 10px; border-bottom: 1px solid var(--trait); vertical-align: top; }
+.tableau-voies tr:last-child td { border-bottom: 0; }
+.tableau-voies tbody tr:hover td { background: #fbf6ee; }
+.tableau-voies .col-nom a { font-weight: 600; color: var(--texte); text-decoration: none; }
+.tableau-voies .col-nom a:hover { color: var(--accent); text-decoration: underline; }
+.tableau-voies td.col-lieu { color: var(--doux); font-size: 0.88em; }
+.tableau-voies .secteur { display: block; }
+.tableau-voies td.col-cotation { font-weight: 700; white-space: nowrap; }
+.tableau-voies td.col-hauteur, .tableau-voies td.col-longueurs, .tableau-voies td.col-statut { white-space: nowrap; }
+.tableau-voies .unite { display: none; }
+.tableau-voies .inconnu { color: #b9ab95; font-weight: 400; }
+.tri-mobile { display: none; }
+@media (max-width: 800px) {
+  #liste { padding: 12px; }
+  .tri-mobile { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 10px; font-size: 0.9rem; }
+  .tri-mobile select { font: inherit; padding: 6px 8px; border: 1px solid var(--trait); border-radius: 8px; background: var(--carte); color: var(--texte); }
+  .tri-mobile .bouton { padding: 5px 12px; font-size: 0.85rem; }
+  .tableau-voies, .tableau-voies tbody { display: block; background: none; border: 0; box-shadow: none; }
+  .tableau-voies thead { display: none; }
+  .tableau-voies tr { position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 2px 12px; background: var(--carte); border: 1px solid var(--trait); border-radius: var(--rayon); box-shadow: var(--ombre); padding: 10px 14px; margin-bottom: 8px; }
+  .tableau-voies td, .tableau-voies tbody tr:hover td { padding: 0; border: 0; background: none; }
+  .tableau-voies td.col-nom, .tableau-voies td.col-lieu { flex-basis: 100%; }
+  .tableau-voies .col-nom a::after { content: ""; position: absolute; inset: 0; } /* toute la carte est cliquable */
+  .tableau-voies .secteur { display: inline; }
+  .tableau-voies .secteur::before { content: " · "; }
+  .tableau-voies .unite { display: inline; }
+  .tableau-voies td:has(> .inconnu) { display: none; }
+  .tableau-voies td.col-statut { flex: 1 0 60%; } /* statut et étoiles toujours sur leur propre ligne */
+  .tableau-voies td.col-envie { margin-left: auto; }
+}
+
+/* Voies à proximité (bas de la fiche) */
+.section .proches { padding: 0; margin: 8px 0; }
+.proches .distance { color: var(--doux); font-size: 0.9rem; white-space: nowrap; }
+.proches .infos-proche { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; }
 
 @media (max-width: 600px) {
   .entete { padding: 8px 12px 22px; }

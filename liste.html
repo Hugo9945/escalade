@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <script src="js/verrou.js?v=35"></script>
+  <title>Liste des voies – Sac à topos</title>
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="apple-mobile-web-app-title" content="Sac à topos">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="theme-color" content="#2f4a3a">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232f4a3a'/%3E%3Cpath d='M4 54 L26 18 L37 34 L45 24 L60 54 Z' fill='%23e3b56a'/%3E%3Cpath d='M26 18 L32 28 L28 26.5 L24 30 L21 26.5 Z' fill='%23fffaf2'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap">
+  <link rel="stylesheet" href="css/style.css?v=35">
+</head>
+<body class="page-carte page-liste">
+  <header class="entete">
+    <a class="logo" href="index.html">Sac à topos</a>
+    <nav>
+      <a href="index.html">Carte</a>
+      <a href="liste.html" class="actif">Liste</a>
+      <a href="meteo.html">Météo</a>
+      <a href="projets.html">Projets</a>
+      <a href="materiel.html">Matériel</a>
+    </nav>
+  </header>
+  <main>
+    <details class="filtres" id="filtres" open></details>
+    <div id="liste">
+      <div class="tri-mobile">
+        <label>Trier par <select id="tri-colonne"></select></label>
+        <button type="button" class="bouton" id="tri-sens"></button>
+      </div>
+      <table class="tableau-voies">
+        <thead><tr id="entetes"></tr></thead>
+        <tbody id="corps-liste"></tbody>
+      </table>
+    </div>
+  </main>
+  <script src="js/commun.js?v=35"></script>
+  <script src="js/filtres.js?v=35"></script>
+  <script src="js/liste.js?v=35"></script>
+  <script src="js/hors-ligne.js?v=35"></script>
+</body>
+</html>

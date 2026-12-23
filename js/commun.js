@@ -95,3 +95,81 @@ function lienVoie(voie) {
 function afficherErreur(conteneur, message) {
   conteneur.innerHTML = `<p class="erreur">${echapper(message)}</p>`;
 }
+
+/* ---------- Lecture des champs texte (filtres et tris) ---------- */
+
+// Texte sans accents ni majuscules, pour la recherche.
+function simplifier(texte) {
+  return String(texte || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+}
+
+// Zone = massif sans la précision entre parenthèses, tirets harmonisés (« Écrins (Hautes-Alpes) » → « Écrins »).
+function zoneDe(voie) {
+  return String(voie.massif || "").replace(/\s*\(.*?\)\s*/g, " ").replace(/\s+[–-]\s+/g, " – ").trim();
+}
+
+// Cotation française → nombre comparable (2 = -3, 3a = 0, 4a = 3, 4b = 4, 5a = 6…). « 5 » seul compte comme 5a.
+function valeurCotation(texte) {
+  const m = String(texte || "").match(/\b([2-9])([abc])?(\+)?/);
+  if (!m) return null;
+  return (Number(m[1]) - 3) * 3 + (m[2] ? "abc".indexOf(m[2]) : 0) + (m[3] ? 0.5 : 0);
+}
+
+// Plus petite cotation citée dans un texte (« 3c à 8a », « du 4 au 6b »…), pour les sites de couenne.
+function cotationLaPlusFacile(texte) {
+  const valeurs = [...String(texte || "").matchAll(/\b([3-9])([abc])?(\+)?/g)].map((m) => valeurCotation(m[0]));
+  return valeurs.length ? Math.min(...valeurs) : null;
+}
+
+// Orientations de la voie, ramenées à N / E / S / O (une voie NE compte pour le Nord et pour l'Est).
+function orientationsDe(voie) {
+  const texte = String(voie.orientation || "").replace(/Ouest/gi, "W").replace(/\bEst\b/gi, "E").replace(/Nord/gi, "N").replace(/\bSud\b/gi, "S");
+  const lettres = new Set();
+  for (const mot of texte.match(/\b[NSEWO]{1,3}\b/g) || []) for (const l of mot) lettres.add(l === "W" ? "O" : l);
+  return lettres;
+}
+
+// Durée : « demi » (½ journée), « jour » (1 jour), « plusieurs » (2 jours et plus), ou "" si inconnue.
+function dureeDe(voie) {
+  const d = String(voie.duree || "").toLowerCase();
+  if (/^1\/2|^demi/.test(d)) return "demi";
+  if (/\b[23] jours|à [23] jours/.test(d)) return "plusieurs";
+  if (/jour/.test(d)) return "jour";
+  return "";
+}
+
+// Hauteur en mètres : { valeur, texte } d'après le début du champ (« 100-170 m » → 170), ou null.
+// Une altitude de sommet (« sommet à 4346 m ») n'est pas une hauteur : elle est ignorée.
+function hauteurDe(voie) {
+  const m = String(voie.hauteur || "").match(/^(?:env\. |environ |de |jusqu'à )?(\d+)(?: m)?(?:(?: à |-)(\d+))? m\b/);
+  if (!m) return null;
+  return { valeur: Number(m[2] || m[1]), texte: m[2] ? `${m[1]}-${m[2]} m` : `${m[1]} m` };
+}
+
+// Nombre de longueurs : { valeur, texte } (« 6 à 8 » → 8), ou null si la fiche ne le donne pas.
+function longueursDe(voie) {
+  const t = String(voie.nb_longueurs || "").replace(/^\d+ tours, /, "");
+  const m = t.match(/^(?:env\. |environ )?(\d+)(?: à (\d+))?/i);
+  if (!m) return null;
+  return { valeur: Number(m[2] || m[1]), texte: m[2] ? `${m[1]}-${m[2]}` : m[1] };
+}
+
+// Cotation courte pour les listes : { valeur, texte }, ou null. Site de couenne : la fourchette, triée par la plus facile.
+function cotationDe(voie) {
+  if (estCouenne(voie)) {
+    const valeur = cotationLaPlusFacile(voie.cotations);
+    if (valeur === null) return null;
+    const m = String(voie.cotations).match(/\b([2-9][abc]?\+?) (?:à|au) ([2-9][abc]?\+?)/);
+    return { valeur, texte: m ? `${m[1]} à ${m[2]}` : voie.cotations };
+  }
+  const valeur = valeurCotation(voie.cotation_libre_max);
+  if (valeur === null) return null;
+  return { valeur, texte: voie.cotation_libre_max.match(/\b[2-9][abc]?\+?/)[0] };
+}
+
+// Distance à vol d'oiseau entre deux points {lat, lon}, en km.
+function distanceKm(a, b) {
+  const rad = Math.PI / 180;
+  const h = Math.sin(((b.lat - a.lat) * rad) / 2) ** 2 + Math.cos(a.lat * rad) * Math.cos(b.lat * rad) * Math.sin(((b.lon - a.lon) * rad) / 2) ** 2;
+  return 12742 * Math.asin(Math.sqrt(h));
+}

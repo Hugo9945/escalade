@@ -45,6 +45,31 @@ function tableauSecteurs(voie) {
   return `<div class="defile"><table class="longueurs"><thead><tr><th>Secteur</th><th>Voies</th><th>Cotations</th><th>Remarques</th></tr></thead><tbody>${lignes}</tbody></table></div>`;
 }
 
+/* ---------- Voies à proximité : les 5 plus proches, à vol d'oiseau (100 km au plus) ---------- */
+const PROCHES_MAX = 5;
+const PROCHES_KM = 100;
+
+function blocProches(voie, voies) {
+  const c = voie.coordonnees;
+  if (c?.lat == null) return "";
+  const proches = voies
+    .filter((v) => v.id !== voie.id && v.coordonnees?.lat != null)
+    .map((v) => ({ v, km: distanceKm(c, v.coordonnees) }))
+    .filter((p) => p.km <= PROCHES_KM)
+    .sort((a, b) => a.km - b.km || (b.v.envie || 0) - (a.v.envie || 0) || a.v.nom.localeCompare(b.v.nom, "fr"))
+    .slice(0, PROCHES_MAX);
+  if (!proches.length) return "";
+  const lignes = proches.map(({ v, km }) => {
+    const details = [cotationDe(v)?.texte, hauteurDe(v)?.texte].filter(Boolean).join(" · ");
+    return `<li><a href="${lienVoie(v)}">
+      <span><span class="nom">${echapper(v.nom)}</span> <span class="distance">${km < 1 ? "à moins de 1 km" : `à ${Math.round(km)} km`}</span></span>
+      <span class="infos-proche">${details ? `<span class="details">${echapper(details)}</span>` : ""}${etoiles(v.envie)}${estCouenne(v) ? badgeCouenne() : badgeStatut(v.statut)}</span>
+    </a></li>`;
+  });
+  return `<ul class="liste-voies proches">${lignes.join("")}</ul>
+    <p class="meteo-note">Distances à vol d'oiseau, d'après le point de chaque fiche (parfois approximatif) : la route peut être bien plus longue.</p>`;
+}
+
 function section(titre, contenu) {
   if (!contenu) return "";
   return `<section class="section"><h2>${echapper(titre)}</h2>${contenu}</section>`;
@@ -164,7 +189,7 @@ document.addEventListener("click", (e) => {
 });
 
 /* ---------- Affichage écran ---------- */
-function afficherFiche(voie) {
+function afficherFiche(voie, voies) {
   document.title = `${voie.nom} – Sac à topos`;
   const c = voie.coordonnees || {};
   const liensC2C = (voie.camptocamp || [])
@@ -236,6 +261,7 @@ function afficherFiche(voie) {
       "Position",
       c.lat != null ? `<p>${echapper(c.lat)}, ${echapper(c.lon)}${c.repere ? ` – ${echapper(c.repere)}` : ""}</p>` : ""
     )}
+    ${section("Voies à proximité", blocProches(voie, voies))}
     ${section("Sources", vide(voie.sources) ? "" : `<div class="sources">${blocTexte(voie.sources)}</div>`)}
   `;
 }
@@ -380,7 +406,7 @@ chargerVoies()
   .then((voies) => {
     const voie = voies.find((v) => v.id === id);
     if (!voie) throw new Error("Voie introuvable. Retourne à la carte pour en choisir une.");
-    afficherFiche(voie);
+    afficherFiche(voie, voies);
     if (voie.coordonnees && voie.coordonnees.lat != null) afficherMeteo(voie.coordonnees);
     afficherA4(voie);
     ajusterA4();

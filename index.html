@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
-  <script src="js/verrou.js?v=34"></script>
+  <script src="js/verrou.js?v=35"></script>
   <title>Carte des voies – Sac à topos</title>
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -16,109 +16,27 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap">
-  <link rel="stylesheet" href="css/style.css?v=34">
+  <link rel="stylesheet" href="css/style.css?v=35">
 </head>
 <body class="page-carte">
   <header class="entete">
     <a class="logo" href="index.html">Sac à topos</a>
     <nav>
       <a href="index.html" class="actif">Carte</a>
+      <a href="liste.html">Liste</a>
       <a href="meteo.html">Météo</a>
       <a href="projets.html">Projets</a>
       <a href="materiel.html">Matériel</a>
     </nav>
   </header>
   <main>
-    <details class="filtres" id="filtres" open>
-      <summary>Filtres</summary>
-      <div class="filtres-contenu">
-      <label class="projet recherche">🔍
-        <input type="search" id="filtre-recherche" placeholder="Chercher une voie, un secteur…" autocomplete="off">
-      </label>
-      <span class="nb-visibles" id="nb-visibles"></span>
-      <fieldset id="filtre-statuts"><legend>Statut</legend></fieldset>
-      <details class="plus-filtres" id="plus-filtres">
-        <summary>Plus de filtres <span id="nb-filtres-actifs"></span></summary>
-        <div class="plus-filtres-contenu">
-      <label class="projet">Type
-        <select id="filtre-type">
-          <option value="">Tout</option>
-          <option value="gv">Grandes voies</option>
-          <option value="couenne">Sites de couenne</option>
-        </select>
-      </label>
-      <label class="projet">Équipement
-        <select id="filtre-equipement">
-          <option value="">Tous</option>
-          <option value="equipee">● Équipée</option>
-          <option value="semi">◆ Semi-équipée</option>
-          <option value="trad">▲ Trad</option>
-        </select>
-      </label>
-      <label class="projet">Envie
-        <select id="filtre-envie">
-          <option value="0">Toutes</option>
-          <option value="1">★ et plus</option>
-          <option value="2">★★ et plus</option>
-          <option value="3">★★★</option>
-        </select>
-      </label>
-      <label class="projet">Projet
-        <select id="filtre-projet"><option value="">Tous</option></select>
-      </label>
-      <label class="projet">Zone
-        <select id="filtre-zone"><option value="">Toutes</option></select>
-      </label>
-      <label class="projet">Cotation
-        <select id="filtre-cotation">
-          <option value="">Toutes</option>
-          <option value="4a">jusqu'à 4a</option>
-          <option value="4b">jusqu'à 4b</option>
-          <option value="4c">jusqu'à 4c</option>
-          <option value="5a">jusqu'à 5a</option>
-          <option value="5b">jusqu'à 5b</option>
-          <option value="5c">jusqu'à 5c</option>
-          <option value="6a">jusqu'à 6a</option>
-        </select>
-      </label>
-      <label class="projet">Orientation
-        <select id="filtre-orientation">
-          <option value="">Toutes</option>
-          <option value="N">Nord</option>
-          <option value="E">Est</option>
-          <option value="S">Sud</option>
-          <option value="O">Ouest</option>
-        </select>
-      </label>
-      <label class="projet">Durée
-        <select id="filtre-duree">
-          <option value="">Toutes</option>
-          <option value="demi">½ journée</option>
-          <option value="jour">1 jour</option>
-          <option value="plusieurs">Plusieurs jours</option>
-        </select>
-      </label>
-      <div class="filtre-meteo">
-        <label class="projet">Météo
-          <select id="filtre-meteo-jour"><option value="">Sans filtre</option></select>
-        </label>
-        <select id="filtre-meteo-condition" aria-label="Condition météo" disabled>
-          <option value="beau">☀️ Beau</option>
-          <option value="sec">🌤 Sec</option>
-          <option value="toutes">🌧 Toutes</option>
-        </select>
-        <label class="projet sec-veille"><input type="checkbox" id="filtre-meteo-veille" disabled> Sec depuis 24 h</label>
-        <span class="meteo-etat" id="meteo-etat"></span>
-      </div>
-        </div>
-      </details>
-      </div>
-    </details>
+    <details class="filtres" id="filtres" open></details>
     <div id="carte"></div>
   </main>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-  <script src="js/commun.js?v=34"></script>
-  <script src="js/carte.js?v=34"></script>
-  <script src="js/hors-ligne.js?v=34"></script>
+  <script src="js/commun.js?v=35"></script>
+  <script src="js/filtres.js?v=35"></script>
+  <script src="js/carte.js?v=35"></script>
+  <script src="js/hors-ligne.js?v=35"></script>
 </body>
 </html>
