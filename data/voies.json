@@ -34818,9 +34818,7 @@
     "ambiance": "Tuf en dalles à prises, dièdre raide, grandes vires et vue du sommet. Rocher par endroits friable, pierres sur les vires. Ombre le matin (MP).",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "engagee",
-    "raison_suggestion": "Difficulté dans le niveau, mais passages faciles peu protégés, blocs creux, relais au ras du sol et sortie exposée au-dessus du dièdre.",
+    "statut": "faisable",
     "projet": "Road trip USA",
     "approche": "Env. 1 h, raide (env. 7,5 km aller-retour selon un retour). Du parking principal, descendre, passer le pont, à droite le long de la rivière, puis lacets jusqu'à la Burma Road. Prendre la sente de grimpeurs au virage, monter vers Brogan Spire puis la brèche entre Brogan et le Marsupial Wall, et traverser vers le haut de Koala Rock et le Wombat. Éviter les sentes très érodées de chaque côté de Koala Rock à la montée (MP). Au pied, monter à gauche env. 5 min : dalle spitée près d'un petit genévrier.",
     "descente": "Un rappel d'une longueur versant arrière, depuis des chaînes, puis à pied vers la brèche N du Wombat et le pied de la voie (MP et retours). Une désescalade remplace le rappel : surtout 4e classe (≈ 2), avec un dernier pas de bloc.",
@@ -34891,7 +34889,8 @@
       "SmithRock.com, fermetures saisonnières 2026 (https://smithrock.com/seasonal-closures), consulté le 29/12/2026 ; site indiqué par le parc",
       "Camptocamp : aucune fiche trouvée (29/12/2026)",
       "Première ascension : Ryan Lawson, Darin Chadwick, 1998 (MP)"
-    ]
+    ],
+    "envie": 1
   },
   {
     "id": "koala-rock-round-river",
@@ -34918,9 +34917,7 @@
     "ambiance": "Dalle de tuf à grosses prises, rampe puis mur facile. Ambiance plus calme que le centre du parc. Ombre le matin selon un retour : prévoir une couche chaude.",
     "equipement": "semi",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "engagee",
-    "raison_suggestion": "Très facile pour le niveau, mais longues sections sans protection dans L2 et L3 et premier point haut.",
+    "statut": "faisable",
     "projet": "Road trip USA",
     "approche": "Du parking principal, descendre, passer le pont et prendre à droite. Aux colonnes de basalte, monter à gauche par les lacets jusqu'à la Burma Road ; presque à mi-hauteur de celle-ci, une sente de grimpeurs mène aux blocs du pied. Compter env. 1 h pour les Marsupials (MP). Départ près du grand arbre.",
     "descente": "Depuis le sommet, descendre facilement vers le relais visible sur l'arrière, puis un rappel sur corde simple ; ou désescalade en 4e classe (≈ 2). Retour dans les éboulis, prendre des chaussures. Rappel dans la voie déconseillé (retours MP).",
@@ -34973,7 +34970,8 @@
       "SmithRock.com, fermetures saisonnières 2026 (https://smithrock.com/seasonal-closures), consulté le 29/12/2026 ; site indiqué par le parc",
       "Camptocamp : aucune fiche trouvée (29/12/2026)",
       "Première ascension : inconnue (MP)"
-    ]
+    ],
+    "envie": 1
   },
   {
     "id": "red-wall-moscow",
@@ -35000,9 +34998,7 @@
     "ambiance": "Tuf raide et fissuré, du 5.6 à l'ancienne. Rocher mobile signalé dans L1, L2 et la sortie. Soleil le matin, ombre dès le début d'après-midi.",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "materiel",
-    "raison_suggestion": "La fissure large du haut se protège avec un friend #4, absent du rack ; de plus, tous les relais sont à construire et du rocher bouge.",
+    "statut": "materiel",
     "projet": "Road trip USA",
     "approche": "Du parking principal, passer le pont puis suivre le sentier à droite (nord) jusqu'au rocher rougeâtre : env. 30 min (MP). La voie est tout à droite du Red Wall, juste à côté de Chouinard's Crack ; départ dans un angle en blocs.",
     "descente": "À pied. Sortie en 4e classe (≈ 2) avec rocher mobile, puis partir à gauche et descendre un peu ; un cairn sur une vire indique la montée vers le bon sentier, celui de Misery Ridge (retour 2010, à vérifier). Suivre ensuite le sentier à droite. Emporter des chaussures.",
@@ -35056,7 +35052,8 @@
       "SmithRock.com, fermetures saisonnières 2026 (https://smithrock.com/seasonal-closures), consulté le 29/12/2026 ; site indiqué par le parc",
       "Camptocamp : aucune fiche trouvée (29/12/2026)",
       "Première ascension : Pat Callis, Mickey Schurr, 1965 (MP)"
-    ]
+    ],
+    "envie": 1
   },
   {
     "id": "red-wall-super-slab",
@@ -35083,9 +35080,7 @@
     "ambiance": "Tuf globalement bon pour Smith Rock, un peu de lichen. Fissures, bonnes prises, belle position. Soleil le matin d'après la page du secteur ; un retour d'octobre l'a trouvée longtemps à l'ombre et froide.",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "Difficulté sous le niveau et bonnes protections dans L1 et L3 ; seules la traversée et la descente demandent de l'attention.",
+    "statut": "faisable",
     "projet": "Road trip USA",
     "approche": "Du parking principal, passer le pont puis suivre le sentier à droite (nord) jusqu'au rocher rougeâtre : env. 30 min (MP). Départ dans un dièdre-rampe orienté à gauche.",
     "descente": "Au choix. À pied : petite dalle vers une cuvette herbeuse, puis remonter une dalle raide d'env. 9 m et continuer vers l'ouest jusqu'au sentier, à suivre à droite (MP) ; un retour de 2025 conseille de s'encorder pour cette dalle (un pas estimé 5.7). En rappel : relais au nord du sommet, deux cordes nécessaires, jusqu'au premier relais puis au sol (retours) ; approche du relais exposée.",
@@ -35138,7 +35133,8 @@
       "SmithRock.com, fermetures saisonnières 2026 (https://smithrock.com/seasonal-closures), consulté le 29/12/2026 ; site indiqué par le parc",
       "Camptocamp : aucune fiche pour cette voie (29/12/2026) ; le « Super slab » de C2C est dans les Pyrénées",
       "Première ascension : inconnue (MP)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "spiderman-buttress-spiderman",
@@ -35165,9 +35161,7 @@
     "ambiance": "Fissures à main et à doigts, dièdre, toit. Versant calme du parc, vue sur les sommets des Cascades. Voie très fréquentée : attente possible au pied.",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "Dans le niveau, fissures bien protégeables et relais spités remplacés en 2026.",
+    "statut": "faisable",
     "projet": "Road trip USA",
     "approche": "Du parking principal, descendre, passer le pont, dépasser les Dihedrals et le secteur central. Monter le sentier d'Asterisk Pass, franchir le col par quelques pas faciles, puis prendre à droite (nord) les sentes de grimpeurs fléchées jusqu'à la paroi ouest (MP). Temps de marche non décrit.",
     "descente": "À pied par la droite (en regardant la paroi), avec un peu de désescalade : jugée plus simple par MP. Rappel dans la voie possible à deux cordes, mais elles se coincent. Un retour de 2025 passe juste à gauche du sommet : un rappel jusqu'au relais d'Explosive Energy Child, puis un second au sol ; fait en 80 m, il pense qu'une 70 m suffit (non vérifié). Nœuds en bout de corde.",
@@ -35220,7 +35214,8 @@
       "SmithRock.com, fermetures saisonnières 2026 (https://smithrock.com/seasonal-closures), consulté le 29/12/2026 ; site indiqué par le parc",
       "Camptocamp : aucune fiche trouvée (29/12/2026)",
       "Première ascension : Steve Strauch, Danny Gates, 1969 (MP)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "the-thumb-northwest-ridge",
@@ -35247,9 +35242,7 @@
     "ambiance": "Granite d'altitude (les Sandia culminent vers 3250 m), entre le canyon de La Cueva et la vallée du Rio Grande. Le passage le plus facile est celui qui a le moins de lichen. Un peu de rocher douteux.",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "engagee",
-    "raison_suggestion": "Escalade facile, mais longue arête exposée à parcourir en 3e-4e classe, retraite difficile et accès compliqué par la fermeture de Sandia Crest.",
+    "statut": "engagee",
     "projet": "Road trip USA",
     "approche": "Par le sentier de La Luz. Accès habituel depuis Sandia Crest : descendre env. 1 h jusqu'au dernier lacet orienté à l'ouest avant que le sentier passe du sud au nord du canyon. Petite sente vers l'ouest (tuyaux rouillés dans les 10 premiers mètres), rampe jusqu'à une grande vire avec un arbre sur l'arête, puis env. 5 m faciles vers une vire plus petite (MP). ACTUELLEMENT : route et parkings du sommet fermés ; passer par le Sandia Peak Tramway (La Luz rejointe à pied) ou monter La Luz depuis le bas, bien plus long.",
     "descente": "Du sommet S, suivre l'arête au sud sur env. 45 m ; avant le vide, désescalader à l'ouest vers un arbre, puis vires à gauche sous l'arête S jusqu'au col. Descendre à gauche (nord), rester à droite au-dessus des éboulis, puis trace en forêt jusqu'à La Luz (MP). Un retour de 2023 rappelle versant arrière : une 70 m arrive tout juste ; sangles à contrôler.",
@@ -35321,7 +35314,8 @@
       "Presse locale (KOB, Albuquerque Journal) et Sandia Peak Tramway (https://sandiapeak.com/), consultés le 29/12/2026",
       "Camptocamp : aucune fiche trouvée (29/12/2026)",
       "Première ascension : inconnue (MP)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "pilon-de-lolita-1697",
@@ -35348,9 +35342,7 @@
     "ambiance": "Basalte : fissures, murs, une cheminée. Rocher en général bon sur les voies parcourues, douteux à côté. Mélange de soleil et d'ombre grâce aux tours. Vue sur la mer de Cortés.",
     "equipement": "semi",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "bientot",
-    "raison_suggestion": "Les deux premières longueurs sont en 5.8 (≈ 5b), à votre maximum, en partie sur coinceurs, et le rack conseillé va jusqu'au friend #4, que vous n'avez pas.",
+    "statut": "bientot",
     "projet": null,
     "approche": "De Loreto, route 1 puis route de San Javier vers l'ouest. Se garer 10,8 miles (17,4 km) après l'embranchement, derrière la glissière ou juste en dessous ; la petite chapelle est 100 m trop loin et il est interdit de s'y garer. Remonter le ravin balisé de cairns. Au tiers du trajet, à un très gros cairn, prendre le ravin de droite sur env. 100 m, puis en sortir à droite et traverser la pente ouverte. Compter 1 h 15 à 1 h 30 la première fois (MP).",
     "descente": "En rappel dans la voie, relais équipés. Avec une seule corde, le dernier rappel (L1, 38 m) se coupe au relais de la voie voisine « No Pasa Nada », à 23 m du sol. Aucune descente à pied sur ce sommet (MP).",
@@ -35424,7 +35416,8 @@
       "Mountain Project, secteur Loreto (https://www.mountainproject.com/area/116212536/loreto-area), consulté le 29/12/2026",
       "Camptocamp : aucune fiche trouvée (recherches « Pilon de Lolita » et « 1697 » le 29/12/2026)",
       "Accès actuel : recherche web du 29/12/2026, rien de plus récent que Mountain Project"
-    ]
+    ],
+    "envie": 1
   },
   {
     "id": "bon-echo-knob-hill",
@@ -35464,9 +35457,7 @@
     "ambiance": "Granite métamorphique à bandes noires : bon sur les voies classiques, friable par endroits, lichen glissant. Lac au pied, peintures rupestres autochtones à proximité.",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "bientot",
-    "raison_suggestion": "5.7 (≈ 5a) sur le papier, mais le club local prévient que beaucoup de voies sont sous-cotées d'un ou deux degrés, et le crux est une traversée très exposée.",
+    "statut": "bientot",
     "projet": "Canada",
     "approche": "Falaise au bord de l'eau, rive est du lac Mazinaw. Départ dans une clairière, env. 5 m au nord du détroit (« narrows »), sous un arbre bien visible à 20 m de haut. Accès en canot, avec le bateau de l'ACC, ou par le bateau de promenade du parc, qui dépose au sud de la falaise d'où l'on rejoint le pied par les éboulis (topo de 2009, à vérifier).",
     "descente": "À pied, pas de rappel : du belvédère au sommet de Knob Hill, aller au nord, descendre une petite barre, puis tourner deux fois à gauche vers « Easy Way Down » (n° 97, 3rd class, plus délicat s'il est mouillé).",
@@ -35517,7 +35508,8 @@
       "Ontario Alliance of Climbers, fiche Bon Echo (mise à jour le 26/06/2025) ; Ontario Parks, page et alertes du parc ; consultées le 29/12/2026",
       "Camptocamp : pas de fiche pour cette voie, seulement le site « Mazinaw rock » (102915), consulté le 29/12/2026",
       "Parking : OpenStreetMap, consulté le 29/12/2026"
-    ]
+    ],
+    "envie": 1
   },
   {
     "id": "bon-echo-front-of-the-pinnacle",
@@ -35557,9 +35549,7 @@
     "ambiance": "Granite métamorphique au-dessus de l'eau : arête, dalle lisse contournée par la gauche, pinacle détaché. Qualité du rocher variable, lichen glissant.",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "engagee",
-    "raison_suggestion": "Facile sur le papier (5.4), mais un retour décrit des pas plus durs, des blocs instables et une protection parfois douteuse, avec un pas très exposé en haut du pinacle.",
+    "statut": "faisable",
     "projet": "Canada",
     "approche": "Falaise au bord de l'eau, rive est du lac Mazinaw. Bateau indispensable pour cette voie : canot ou bateau de l'ACC. Départ à l'angle extérieur de la rampe qui monte vers le pinacle depuis le sud.",
     "descente": "Pas de rappel dans la voie. Suivre la sente peu marquée du haut de la falaise jusqu'à une descente, par exemple « Easy Way Down » (n° 97, 3rd class), au nord du belvédère de Knob Hill. Seul rappel autorisé depuis le haut : Saucer Lucy (n° 73), à deux cordes ; notre double 2 × 60 m convient. Convenir du point de reprise avec le bateau.",
@@ -35610,7 +35600,8 @@
       "Ontario Alliance of Climbers, fiche Bon Echo (mise à jour le 26/06/2025) ; Ontario Parks, page et alertes du parc ; consultées le 29/12/2026",
       "Camptocamp : pas de fiche pour cette voie, seulement le site « Mazinaw rock » (102915), consulté le 29/12/2026",
       "Parking : OpenStreetMap, consulté le 29/12/2026"
-    ]
+    ],
+    "envie": 1
   },
   {
     "id": "bugaboo-spire-northeast-ridge",
@@ -35649,9 +35640,7 @@
     "ambiance": "Granite alpin excellent : fissures, dièdres, cheminée côté N plus longue à sécher, puis fil d'arête très aérien entre les sommets.",
     "equipement": "trad",
     "cote_equipement": "P3",
-    "statut": "a_etudier",
-    "statut_suggere": "materiel",
-    "raison_suggestion": "Piolet nécessaire et crampons souvent indispensables pour les glaciers et le col de descente, matériel que vous n'avez pas, sur une course en 5b de 12 à 19 h.",
+    "statut": "materiel",
     "projet": "Canada",
     "approche": "Parking, puis refuge Conrad Kain (5 km, 700 m, 1 h 30 à 3 h) et camping Applebee (1 km et 200 m de plus). De là, vers le col Crescent-Bugaboo : glacier Crescent, puis escalade facile (4th class), « effrayante de nuit » (MP) : la repérer la veille. Encore env. 60 m faciles jusqu'au pied. Pas de fermeture en vigueur trouvée : celle d'août 2025 (crue) n'est plus affichée, mais des passerelles manquaient encore en juillet 2026 (BC Parks).",
     "descente": "Par la Kain Route. De la brèche sous le sommet S : rappel de 20 m, vire à droite, court rappel jusqu'au gendarme. Rappel de 30 m (versant O selon C2C, E selon des retours MP : à vérifier), vire, 2 rappels de 30 m décalés vers l'arête, courts rappels, désescalade jusqu'au col Snowpatch-Bugaboo. Sous le col : 2 rappels de 50 m sur chaînes (C2C), pierres instables. Si le col est impraticable : contourner le Snowpatch Spire par 5 à 6 rappels (Pigeon Icefall), très long.",
@@ -35728,7 +35717,8 @@
       "BC Parks, Bugaboo Park : page, avis en cours (07/2026) et arrêté de fermeture du 17/08/2025 (https://bcparks.ca/bugaboo-park/), consultés le 29/12/2026",
       "Mountain Conditions Report (guides ACMG), rapports des 08, 13 et 22/07/2026, consultés le 29/12/2026",
       "Première ascension : Craft, Isles, Sykes et Turner, 08/1958 (MP, C2C)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "devils-lake-turks-head-ridge",
@@ -35762,9 +35752,7 @@
     "ambiance": "Quartzite solide mais lisse, cotations réputées sévères. Tour, dièdre large, fissures, cheminée. Début un peu sale et végétal ; moins de monde qu'au Cleo Amphitheater voisin. Env. 3 à 9 m de marche entre les longueurs.",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "Longueurs courtes en 5.7 maximum si on évite la fissure en 5.8, retraite facile et descente à pied.",
+    "statut": "faisable",
     "projet": "Road trip USA",
     "approche": "Du parking sud-ouest, longer le lac vers le nord par la route des chalets, puis le Tumbled Rocks Trail. Env. 90 m après les chalets, quitter le sentier vers la marque blanche « S18 » peinte au sol et monter dans les blocs : la première tour est env. 45 m au-dessus (MP). Temps de marche non donné.",
     "descente": "À pied, aucun rappel. Du haut du Wiessner Wall, rejoindre le West Bluff Trail, goudronné, et le descendre vers le sud jusqu'au parking (MP).",
@@ -35851,7 +35839,8 @@
       "Wisconsin DNR, Devil's Lake State Park : pages escalade, état du parc et tarifs (https://dnr.wisconsin.gov/topic/parks/devilslake), consultées le 29/12/2026",
       "Camptocamp : aucune fiche trouvée (recherches « Turk's Head » et « Devil's Lake » le 29/12/2026)",
       "Parking : OpenStreetMap, consulté le 29/12/2026"
-    ]
+    ],
+    "envie": 3
   },
   {
     "id": "blackfoot-dome-southeast-face",
@@ -35878,9 +35867,7 @@
     "ambiance": "Dalles peu raides coupées de grandes vires arborées. Bon rocher dans le haut du dôme (MP, secteur) ; le canyon a aussi des écailles et des blocs instables.",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "engagee",
-    "raison_suggestion": "Cotation bien dans votre niveau, mais départ peut-être mal protégé, approche et descente en brousse très longues, et presque aucun retour.",
+    "statut": "engagee",
     "projet": "Road trip USA",
     "approche": "De Hamilton, Main Street vers l'O, pont sur la Bitterroot, Ricketts Road à droite (0,8 km), Blodgett Camp Road à gauche, puis à droite au croisement de la FS 735 (env. 4 km) jusqu'au camping et parking (2,4 km). Suivre le Blodgett Creek Trail (n° 19) au-delà du Prow et du Drip Buttress. À un petit camp avec un gros bloc, quitter le sentier à droite, traverser le torrent sur des troncs (ou à gué si l'eau est basse), monter le pierrier vers la gauche, passer les buissons denses au plus étroit, puis l'arête raide jusqu'au pied (MP). Moins d'1 h de sentier, puis jusqu'à 2 h de brousse et d'éboulis (un retour).",
     "descente": "À pied vers le NE depuis le sommet, jusqu'à une dalle de 3e-4e classe : la descendre au plus facile, ou en rappel sur un arbre avec sangles et deux maillons (longueur non précisée ; un retour conseille de ne pas compter dessus). Puis ravin jusqu'au départ ou au sentier, en restant haut pour limiter la brousse. Un retour parle de 5 h de descente très pénible.",
@@ -35941,7 +35928,8 @@
       "Commentaire Mountain Project (11/08/2021)",
       "Bitterroot National Forest (alertes, camping Blodgett, stockage de nourriture n° 25-BRF-01) : extraits lus via une recherche web du 29/12/2026 (le site du Forest Service bloque la lecture directe)",
       "Camptocamp : aucune fiche trouvée (« Blackfoot Dome », « Blodgett », 29/12/2026)"
-    ]
+    ],
+    "envie": 1
   },
   {
     "id": "leggat-spire-legacy",
@@ -35968,9 +35956,7 @@
     "ambiance": "Roche métamorphique sombre, d'assez bonne à franchement mauvaise selon les endroits (MP). Fissures, couloir à lichen, puis belle arête avec brèches et passages de marche.",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "engagee",
-    "raison_suggestion": "Difficulté dans votre niveau, mais L3 est peu protégée dans du rocher douteux, la longueur clé d'origine est inconnue et la course est isolée.",
+    "statut": "engagee",
     "projet": "Road trip USA",
     "approche": "De Sheridan, Mill Creek Road (FS 111) jusqu'aux Branham Lakes ; piste caillouteuse et lente. Deux options (MP) : traverser le barrage du lac supérieur, suivre le sentier et ses lacets, puis env. 800 m hors sentier assez plats ; ou, sans doute plus rapide, se garer au bas du premier lac et monter droit vers l'aiguille. Approche courte, forêt clairsemée (env. 1,5 km), un peu de brousse ; temps non donné. Départ juste à droite du surplomb, côté gauche de la face N, au sommet du pierrier.",
     "descente": "Continuer l'arête jusqu'à la jonction avec la montagne principale : désescalade de 4e classe si l'on trouve bien le passage, corde possible dans les parties exposées. Puis l'un des deux ravins ; les auteurs ont pris celui de gauche (dos à la pente), moins raide mais plus long. Retour en brousse.",
@@ -36037,7 +36023,8 @@
       "Beaverhead-Deerlodge National Forest, alerte Mill Creek Road (FS 111, 2026) : extraits lus via une recherche web du 29/12/2026 (le site du Forest Service bloque la lecture directe)",
       "Camping Branham Lakes (saison, état de la piste) : visitmt.com et southwestmt.com, extraits d'une recherche web du 29/12/2026",
       "Camptocamp : aucune fiche trouvée (« Leggat Spire », 29/12/2026)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "the-bone-saw-original-route",
@@ -36064,9 +36051,7 @@
     "ambiance": "Arête très sculptée, fissure à mains, puis crête déchiquetée. Rocher cassant par endroits, dernière longueur « très péteuse » selon un retour. Ambiance alpine, vers 2750 m.",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "engagee",
-    "raison_suggestion": "5.5 avec relais spités, facile pour vous, mais rocher instable, chutes de pierres signalées et protection des deux premières longueurs inconnue.",
+    "statut": "engagee",
     "projet": "Road trip USA",
     "approche": "De Bozeman, Highway 86 vers le N (34 km), à gauche Fairy Lake Road, rester à droite à la bifurcation, dépasser le Shafthouse Trailhead d'env. 400 m et une barrière : parking à gauche près de deux emplacements de camp. En face, sentier le long du ruisseau, puis grande prairie. Un peu après les 3/4 de la montée, avant la bande d'arbres du col, partir à gauche hors sentier par une trouée dans la petite crête. Traverser le bassin, remonter le pierrier et contourner par derrière la petite lame boisée. 1 h à 1 h 30 (MP).",
     "descente": "À pied : du dernier relais, crête facile jusqu'au sommet du Hardscrabble, puis arête vers le S et Bridger Ridge Trail. Passer encore deux bosses sans descendre trop tôt (env. 1,6 km), puis Sacajawea Trail à gauche au grand col (env. 2,4 km) et retour par la route.",
@@ -36123,7 +36108,8 @@
       "Montana Outdoor, ouverture de la Fairy Lake Road retardée par la neige (14/06/2025, https://montanaoutdoor.com/?p=138870), consulté le 29/12/2026",
       "Custer Gallatin National Forest, stockage de nourriture : extraits lus via une recherche web du 29/12/2026 (le site du Forest Service bloque la lecture directe)",
       "Camptocamp : aucune fiche trouvée (« Bone Saw », « Hardscrabble », 29/12/2026)"
-    ]
+    ],
+    "envie": 1
   },
   {
     "id": "the-incisor-direct-west-arete",
@@ -36157,9 +36143,7 @@
     "ambiance": "Rocher surtout solide sur l'arête, de bon à médiocre dans le cirque (MP). Fissures intermittentes, vires, grand dièdre qui devient une énorme cheminée. Cadre magnifique, avec un petit glacier au pied.",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "bientot",
-    "raison_suggestion": "Cinq longueurs sur six en 5.7, blocs instables et près de 10 km d'approche : mieux vaut d'abord une course alpine plus courte.",
+    "statut": "bientot",
     "projet": "Road trip USA",
     "approche": "Du Cottonwood Creek Trailhead (versant O), passer la barrière et suivre la piste, puis le sentier. Plusieurs passages de ruisseau, difficiles en hautes eaux. Env. 8,4 km jusqu'au lac (5.2 mi), puis 1,3 km (0.8 mi) et env. 300 m de montée ; total env. 9,7 km et 1070 m. Du lac, suivre la rive N, monter dans les creux de la moraine et rester à gauche jusqu'au pied, à gauche du grand col Incisor-Dogtooth. Départ un peu au-dessus de la pointe arrondie de l'arête O, à gauche : premier dièdre avec une fissure à doigts, à 3 m du sol.",
     "descente": "Vers le col Incisor-Dogtooth, basculer au SE dès que possible et traverser la face E en terrain brisé (quelques pas de 4e classe). Au col, court rappel sur un bloc sanglé (anneaux et sangles récentes en 07/2025), puis désescalade du col et pierrier.",
@@ -36230,7 +36214,8 @@
       "Outside Bozeman, « Crazy Heart », sur les accès du massif (https://outsidebozeman.com/culture/conservation/crazy-heart), consulté le 29/12/2026",
       "Custer Gallatin et Helena-Lewis and Clark National Forests, stockage de nourriture : extraits lus via une recherche web du 29/12/2026 (le site du Forest Service bloque la lecture directe)",
       "Camptocamp : aucune fiche trouvée (« Incisor », 29/12/2026)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "teton-canyon-tears-of-a-clown",
@@ -36257,9 +36242,7 @@
     "ambiance": "Dalle calcaire, traversée sous un toit, passage de surplombs, puis dalle régulière. Soleil l'après-midi, belle vue, relais plutôt confortables.",
     "equipement": "equipee",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "engagee",
-    "raison_suggestion": "Le 5.7 est dans votre niveau et la voie est équipée, mais les points sont espacés, d'un type ancien, et il faut bien repérer le contournement du surplomb.",
+    "statut": "engagee",
     "projet": "Road trip USA",
     "approche": "De Choteau, US 89 vers le N, puis Teton Canyon Road à gauche jusqu'à l'embranchement de Cave Mountain. Passer le pont, se garer au camping sauvage à gauche, puis descendre le long de la rivière au-delà d'une barrière métallique jusqu'au pied (MP). Le sentier emporté par l'eau a été retracé (retour 2019), parfois peu visible. Traverser la rivière depuis la route n'est possible qu'en basses eaux, avec prudence. Départ près d'une mare dans l'ancien lit ; pour éviter le 5.9, contourner la base à droite et monter un ravin jusqu'à la rampe.",
     "descente": "À pied : du dernier relais, monter à droite puis suivre un ravin jusqu'à la base. En rappel : deux cordes de 60 m (MP), notre double convient. Avec une simple de 70 m, un retour y est arrivé de justesse, 0,5 à 1,5 m trop court au relais du double surplomb : déconseillé.",
@@ -36322,7 +36305,8 @@
       "Commentaires Mountain Project (voie jusqu'au 15/10/2022, secteur 31/07/2019)",
       "Helena-Lewis and Clark National Forest (route 8998, stockage de nourriture) : extraits lus via une recherche web du 29/12/2026 (le site du Forest Service bloque la lecture directe)",
       "Camptocamp : aucune fiche trouvée (« Tears of a Clown », 29/12/2026)"
-    ]
+    ],
+    "envie": 1
   },
   {
     "id": "ojibway-peak-standard-route",
@@ -36349,9 +36333,7 @@
     "ambiance": "Quartzite surtout solide, plein de prises franches. Ombre le matin, soleil l'après-midi. Lieu très sauvage, peu de cordées, beaucoup de faune (MP).",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "bientot",
-    "raison_suggestion": "Le 5.7 est bien protégé avec des relais spités, mais l'approche de 3 à 4 h, le ravin en 4e classe et l'isolement en font une très grosse journée.",
+    "statut": "bientot",
     "projet": "Road trip USA",
     "approche": "Env. 3 km à l'E de Noxon (borne 17), Highway 200 puis Rock Creek Road n° 150 vers le N, rester à droite, env. 10 km, puis n° 150A sur 2,4 km (véhicule haut conseillé). Rock Lake Trail n° 935 sur 6,4 km jusqu'au lac, dernier point d'eau sûr. À l'E, monter par le pierrier jusqu'au ravin qui coupe les barres, puis le ravin (4e classe par endroits) jusqu'au pied du mur ; longer vers le N jusqu'au grand dièdre évident. 3 à 4 h (MP).",
     "descente": "À pied, sans rappel décrit : désescalader l'arête N par une trace peu marquée, jusqu'à ce qu'elle bascule versant O et revienne au départ. Quelques passages à parer (MP).",
@@ -36414,7 +36396,8 @@
       "Commentaires Mountain Project (voie jusqu'au 04/07/2016, secteur jusqu'au 13/11/2019)",
       "Kootenai National Forest (alertes, sentier 935, stockage de nourriture) : extraits lus via une recherche web du 29/12/2026 (le site du Forest Service bloque la lecture directe)",
       "Camptocamp : aucune fiche trouvée (« Ojibway », 29/12/2026)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "frazier-cirque-east-buttress-ridge",
@@ -36441,9 +36424,7 @@
     "ambiance": "Lame calcaire très sculptée, étroite et exposée, dans un beau cirque. Très bon rocher dans l'ensemble, mais prises et pierres instables, surtout dans les ravins et sur les vires.",
     "equipement": "semi",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "engagee",
-    "raison_suggestion": "5.5 facile pour vous et marche agréable, mais points espacés, relais mal placés et retraite difficile : à faire avec un petit jeu de coinceurs.",
+    "statut": "faisable",
     "projet": "Road trip USA",
     "approche": "De Bozeman, Highway 86 vers le N (env. 34 km), Fairy Lake Road à gauche, rester à droite, dépasser le Shafthouse Trailhead d'env. 400 m : parking à gauche, sentier non signalé à droite. Monter la prairie et rester à gauche de la bande d'arbres du col ; y laisser les sacs. Descendre la pente raide dans le bassin, puis à gauche moins de 400 m, jusqu'au couloir qui monte à gauche vers le pilier. Temps non donné. Départ de droite : env. 5 m au-dessus du ravin principal qui coupe l'arête.",
     "descente": "À pied, facile et peu exposée (retours) : de l'arbre du dernier relais, 6 m à gauche, rampe herbeuse, remonter à droite un ravin sur env. 15 m, passer à gauche sur le versant herbeux et le descendre jusqu'aux arbres où sont les sacs. Pas besoin de remonter du cirque.",
@@ -36498,7 +36479,8 @@
       "Montana Outdoor, ouverture de la Fairy Lake Road retardée par la neige (14/06/2025, https://montanaoutdoor.com/?p=138870), consulté le 29/12/2026",
       "Custer Gallatin National Forest, stockage de nourriture : extraits lus via une recherche web du 29/12/2026 (le site du Forest Service bloque la lecture directe)",
       "Camptocamp : aucune fiche trouvée (« Frazier », « Bridger Range », 29/12/2026)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "the-wedge-southwest-face",
@@ -36532,9 +36514,7 @@
     "ambiance": "Granite blanc du Boulder Batholith, très varié et bien pourvu en prises. Site sauvage, vieux matériel ici et là. Rocher sableux dès qu'on sort un peu de l'itinéraire dans L3.",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "bientot",
-    "raison_suggestion": "5.8 assez soutenu, à la limite de ton niveau, avec une L3 jugée peu protégée par plusieurs grimpeurs et une descente exposée.",
+    "statut": "bientot",
     "projet": "Road trip USA",
     "approche": "Autoroute I-15, sortie 99 (Moose Creek), puis env. 5 km de piste jusqu'au parking. Sentier de Moose Creek : petit pont après les toilettes, suivre le ruisseau env. 2,4 km, le retraverser, continuer 10 à 15 min, puis virage raide à droite vers un autre vallon et une prairie d'où l'on voit enfin le Wedge. Dépasser la cabane en ruine. Env. 6,5 km, presque plat ; un retour compte 1 h à 1 h 30 (MP). Départ : grande écaille au milieu de la face, un spit visible à env. 18 m sous un petit toit. Piste fermée aux véhicules du 02/12 au 15/05 (MP ; dates non retrouvées au BLM : bureau de Butte, 406-533-7600).",
     "descente": "Exposée. Du sommet, suivre l'arête vers le N, fine lame d'env. 1 m de large, jusqu'à un groupe de spits : rester encordés et la protéger. Puis rappel : une corde de 70 m arrive tout juste au sol, relais intermédiaire équipé sinon (MP). Avec notre double 2 × 60 m, il y a de la marge. Bien dégager la corde avant de quitter le relais : elle s'est déjà coincée (retour 2016). Retraite : 2 cordes de 60 m depuis le relais de L2 mènent tout juste à un terrain facile (retour 2020).",
@@ -36600,7 +36580,8 @@
       "Parking : point GPS du secteur Humbug Spires, qui est celui du départ du sentier d'après un commentaire MP",
       "Camptocamp : aucune fiche trouvée (recherches « Humbug Spires » et « The Wedge Montana » le 29/12/2026)",
       "Première ascension : J. Kanzler et B. Antonioli, 1968 (MP)"
-    ]
+    ],
+    "envie": 1
   },
   {
     "id": "the-wedge-the-mutt-and-jeff",
@@ -36634,9 +36615,7 @@
     "ambiance": "Granite blanc très adhérent, avec des prises là où il faut. Fissures, fissure large, bloc coincé suspendu, cheminée, dalle finale. Nids de rongeurs dans les cheminées.",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "bientot",
-    "raison_suggestion": "Bien protégée, mais deux longueurs en 5.8 dont une fissure large, à la limite de ton niveau, dans un site isolé avec une descente exposée.",
+    "statut": "bientot",
     "projet": "Road trip USA",
     "approche": "Autoroute I-15, sortie 99 (Moose Creek), puis env. 5 km de piste jusqu'au parking. Sentier de Moose Creek : petit pont après les toilettes, suivre le ruisseau env. 2,4 km, le retraverser, continuer 10 à 15 min, puis virage raide à droite vers un autre vallon et une prairie d'où l'on voit enfin le Wedge. Dépasser la cabane en ruine. Env. 6,5 km, presque plat ; un retour compte 1 h à 1 h 30 (MP). Départ : grande écaille au milieu de la face, un spit visible à env. 18 m sous un petit toit. Piste fermée aux véhicules du 02/12 au 15/05 (MP ; dates non retrouvées au BLM : bureau de Butte, 406-533-7600).",
     "descente": "Exposée. Du sommet, suivre l'arête vers le N, fine lame d'env. 1 m de large, jusqu'à un groupe de spits : rester encordés et la protéger. Puis rappel : une corde de 70 m arrive tout juste au sol, relais intermédiaire équipé sinon (MP). Avec notre double 2 × 60 m, il y a de la marge. Bien dégager la corde avant de quitter le relais : elle s'est déjà coincée (retour 2016).",
@@ -36701,7 +36680,8 @@
       "Parking : point GPS du secteur Humbug Spires, qui est celui du départ du sentier d'après un commentaire MP",
       "Camptocamp : aucune fiche trouvée (recherches « Humbug Spires » et « Mutt and Jeff » le 29/12/2026)",
       "Ouvreurs : inconnus sur MP"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "mill-creek-no-sweat-arete",
@@ -36728,9 +36708,7 @@
     "ambiance": "Granite alpin dans une vallée sauvage. Bas de la voie plus dur et plus délité, haut plus propre et plus beau. À l'ombre jusqu'à env. 11 h d'après un retour. Beaucoup de tiques, surtout en mai-juin.",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "engagee",
-    "raison_suggestion": "5.7 protégeable et dans ton niveau, mais plusieurs retours signalent des blocs instables en L1-L2 et un itinéraire à chercher.",
+    "statut": "faisable",
     "projet": "Road trip USA",
     "approche": "De Missoula, US 93 sud env. 56 km, puis Mill Creek Trail Road jusqu'au parking (toilettes). Sentier env. 1,2 km, pont, à gauche. Env. 10 min plus loin, à une petite bosse avec un arbre coupé, trace à droite ; monter jusqu'au couloir et le remonter à moitié jusqu'à une grande vire (friend .5 coincé, vu en 2015). 45 min (MP) à 1 h 30 (retours), raide, dans la terre et les éboulis. Ne pas passer par l'ancien accès de Cow Creek.",
     "descente": "À pied, sans rappel : de la vire du haut, sentier vers l'E jusqu'à un collet, puis trace en descente ; 1 h à 1 h 30 jusqu'à la voiture (retours). Rappel dans le couloir possible mais déconseillé (MP). Un nid d'aigle proche du bord a déjà été signalé (2017-2018) : rester à l'écart de la crête.",
@@ -36759,7 +36737,8 @@
       "Bitterroot National Forest, alerte du 01/02/2026 (https://www.fs.usda.gov/r01/bitterroot/alerts), vue via une recherche web du 29/12/2026 (page non accessible directement) ; levée 2026 non trouvée",
       "Camptocamp : aucune fiche trouvée (recherches « No Sweat Arete » le 29/12/2026)",
       "Ouvreurs : inconnus (MP)"
-    ]
+    ],
+    "envie": 1
   },
   {
     "id": "waltz-formation-the-waltz",
@@ -36793,9 +36772,7 @@
     "ambiance": "Gneiss, en forme d'aileron pointé vers la rivière. Murs à fissures et grosses prises ; très belle fissure en L2. Rocher de qualité inégale. Surtout au soleil : en été, y aller tôt ou en soirée.",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "engagee",
-    "raison_suggestion": "Les trois premières longueurs en 5.6 sont dans ton niveau, mais L4 en 5.8 est peu commode à protéger ; en s'arrêtant avant, la voie devient faisable.",
+    "statut": "bientot",
     "projet": "Road trip USA",
     "approche": "US 191 au sud de Bozeman ; grand parking près du pont limité à 35 mph, face au départ de Lava Lake. Passer sous le pont vers le N, longer la rivière un peu moins de 800 m, puis monter dans le bois : à la fourche, à gauche (la droite va à Skyline). MP parle du 2e sentier, avec un petit panneau d'accès grimpeurs. Pierrier jusqu'au pied ; départ env. 3 m plus haut, côté droit. Temps non donné.",
     "descente": "À pied par l'arrière, vers la droite (S). Échappatoires : à pied par la droite après L1, rappel à droite après L2. Entre L2 et L3 : rappel ou désescalade de l'arête à l'arrière du ressaut (MP).",
@@ -36853,7 +36830,8 @@
       "Custer Gallatin National Forest et MDT (US 191) : recherches web du 29/12/2026, aucune fermeture d'escalade trouvée pour Gallatin Canyon",
       "Camptocamp : aucune fiche trouvée (recherches « The Waltz » et « Gallatin Canyon » le 29/12/2026)",
       "Première ascension : P. Callis et B. Leo, 18/07/1975 (MP)"
-    ]
+    ],
+    "envie": 1
   },
   {
     "id": "skyline-buttress-skyline-arete",
@@ -36887,9 +36865,7 @@
     "ambiance": "Bon gneiss, vue dégagée sur le canyon. Étroiture amusante en haut de la 2e cheminée. Face nord en altitude : frais en été, et vent possible. Voie très fréquentée, y compris par des grimpeurs sans corde.",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "5.6 bien protégeable sur bon rocher, avec de bonnes vires et une descente à pied : largement dans ton niveau.",
+    "statut": "faisable",
     "projet": "Road trip USA",
     "approche": "US 191 au sud de Bozeman ; grand parking près du pont limité à 35 mph, face au départ de Lava Lake (peu ou pas de réseau). Passer sous le pont, rester sur la même rive, chemin env. 1 km jusqu'à une fourche avec panneau grimpeurs : à droite. Lacets raides ; à la fourche suivante, encore à droite (la gauche va à Sparerib). Quelques centaines de mètres plus haut, courte escalade à gauche vers une proue, puis contourner l'angle. Env. 40 min (MP).",
     "descente": "Du haut, petit sentier jusqu'au col derrière l'arête ; si on finit au sommet, rappel d'env. 24 m jusqu'à une grande vire (MP). Puis monter vers l'E au-delà d'une petite falaise à gauche et continuer env. 30 m : sentier en lacets à droite (S), refait en 2014, qui ramène au pied. Ne pas prendre l'ancienne trace sableuse qui longe la paroi.",
@@ -36948,7 +36924,8 @@
       "Custer Gallatin National Forest et MDT (US 191) : recherches web du 29/12/2026, aucune fermeture d'escalade trouvée pour Gallatin Canyon",
       "Camptocamp : aucune fiche trouvée (recherches « Skyline Arete » et « Gallatin Canyon » le 29/12/2026)",
       "Première ascension : P. Callis, M. Schurr, C. Caughlan et D. McCarty, 06/1971 (MP)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "enchanted-rock-easier-than-it-looks",
@@ -36975,9 +36952,7 @@
     "ambiance": "Dalle d'adhérence sur granite, petites vires et cuvettes, vue vers le N et l'O. Un retour signale une fine couche friable. Fréquenté le week-end.",
     "equipement": "trad",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "engagee",
-    "raison_suggestion": "La cotation est facile, mais L2 et le début de L3 se grimpent presque sans protection et un retour signale un pas de 5.7 où il ne faut pas tomber.",
+    "statut": "faisable",
     "projet": "Road trip USA",
     "approche": "Parc à env. 27 km de Fredericksburg par la RR 965 ; passage obligatoire au bureau d'accueil pour les grimpeurs (TPWD). Du belvédère au bout de la route, descendre au ruisseau, sentier d'Echo Canyon par le col entre les deux dômes, descente du vallon, puis sentier qui fait le tour du dôme : dépasser la trace bleue, prendre la jaune à droite, puis à gauche vers Devil's Slide. Départ en haut d'un énorme bloc appuyé sur la dalle : monter env. 8 m de 4e classe, 15 m à gauche de Harder Than It Looks. Temps non donné.",
     "descente": "À pied par le dôme après L3 (MP). Rappels : depuis R2, 2 cordes de 60 m arrivent tout juste en bas ; depuis R1, env. 43 m, 2 cordes nécessaires : prendre notre double 2 × 60 m. Pour l'arrière du dôme, le parc conseille le rappel de Beer Can Alley (News Wall) ; prévoir 70 m et faire un nœud en bout de corde.",
@@ -37029,7 +37004,8 @@
       "Texas Parks & Wildlife (TPWD) : alertes et fermetures (https://tpwd.texas.gov/state-parks/enchanted-rock/alert), tarifs, et règles d'escalade (https://tpwd.texas.gov/state-parks/enchanted-rock/more-info/rock-climb), consultés le 29/12/2026",
       "Camptocamp : aucune fiche trouvée (recherches « Enchanted Rock » et « Easier Than It Looks » le 29/12/2026)",
       "Première ascension : Dennis et David Davis (MP)"
-    ]
+    ],
+    "envie": 2
   },
   {
     "id": "dardanelle-rock-the-knee-skinner-direct",
@@ -37056,9 +37032,7 @@
     "ambiance": "Grès dur et anguleux, au-dessus de la route et de la rivière Arkansas. Site urbain : graffitis, ancienne main courante en métal, falaise sportive très fréquentée à côté.",
     "equipement": "equipee",
     "cote_equipement": "",
-    "statut": "a_etudier",
-    "statut_suggere": "faisable",
-    "raison_suggestion": "5.6 équipé, accès et descente très courts : largement dans ton niveau, avec un peu d'attention sur les vires exposées de L2 et L4.",
+    "statut": "faisable",
     "projet": "Road trip USA",
     "approche": "De l'I-40 à Russellville, Highway 7 sud, traverser la rivière jusqu'à Dardanelle, 2nd Street à droite, puis Dam Road à droite. Du parking, longer la route vers la droite : grand dièdre ouvert à gauche, env. 15 m à droite de la Dardanelle Mountaineer's Route ; moins de 5 min pour la plupart des voies du site (MP). Attention : l'ancien parking du bas-côté est devenu une piste cyclable (12/2025), avertissements pour stationnement ; se garer hors de la route et hors du nouveau revêtement.",
     "descente": "À pied, env. 10 min : sentier du sommet le long de la crête, puis à gauche vers le sentier principal au pied des voies. Rappel possible par la ligne de la Dardanelle Mountaineer's Route (MP).",
@@ -37120,6 +37094,7 @@
       "Arkansas Natural Heritage Commission (ANHC), Dardanelle Rock Natural Area (https://www.arkansasheritage.com/arkansas-natural-heritage/naturalareas/find-a-natural-area/dardanelle-rock-natural-area), consultée le 29/12/2026",
       "Camptocamp : aucune fiche trouvée (recherches « Dardanelle » et « Knee Skinner » le 29/12/2026)",
       "Équipement : J. et M. Larson (L1), A. Childs et S. Ligon (L2 à L5), d'après MP"
-    ]
+    ],
+    "envie": 2
   }
 ]
